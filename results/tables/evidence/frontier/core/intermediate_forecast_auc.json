@@ -1,0 +1,20 @@
+{
+ "source": "artifact/data/core/forecast_rows.csv",
+ "n_intermediate": 18,
+ "positives": 10,
+ "auc": 0.975,
+ "brier": 0.12434895833333333,
+ "n_positive_negative_pairs": 80,
+ "forecast_values": [
+  0.0625,
+  0.125,
+  0.1875,
+  0.375,
+  0.4375,
+  0.625,
+  0.6875,
+  0.75,
+  0.875,
+  0.9375
+ ]
+}

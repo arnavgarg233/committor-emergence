@@ -1,0 +1,26 @@
+{
+  "parents_not_yet_acquired": 107,
+  "pulse_acquired": {
+    "k": 107,
+    "n": 107
+  },
+  "sham_acquired": {
+    "k": 5,
+    "n": 107
+  },
+  "pulse_minus_sham": {
+    "diff": 102.0,
+    "ci": [
+      97.0,
+      106.0
+    ]
+  },
+  "first_cohort": {
+    "n": 72,
+    "pulsed": 61,
+    "acquired_by_step": {
+      "1100": 71.0,
+      "1400": 72.0
+    }
+  }
+}

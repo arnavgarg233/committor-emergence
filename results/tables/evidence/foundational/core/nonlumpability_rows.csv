@@ -1,0 +1,5 @@
+# Observable-cell occupancy of the modular-arithmetic anchor cohort; a cell holding both outcomes means the observables do not determine the outcome.
+# source: core/x16_lumpability_certificate.json sha256=2a3de89ae18f397d052541a661af17852e57541b3b0e2779e26bf8bbf0cf1e3e
+microstate,n,grok,doom
+3,17,9,8
+5,14,9,5

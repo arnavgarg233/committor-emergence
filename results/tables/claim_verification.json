@@ -1,0 +1,1089 @@
+{
+  "all_pass": true,
+  "breakdown": {
+    "carry_reset": 1,
+    "foundational": 33,
+    "frontier": 60
+  },
+  "claims": [
+    {
+      "checked": true,
+      "checks": 5,
+      "evidence_sha256": {
+        "core/forecast_rows.csv": "a8f1b504ae24cbab8c5e03067d307a9d5ad1fcf2b02fa3c464b8419c029fd686",
+        "core/x30_committor_validity.json": "f2ac3c5198bddcae02193d92dba5cf5b680980f46055f76e615217fbd556609b"
+      },
+      "id": "C-PRED-CAL",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 3,
+      "evidence_sha256": {
+        "core/forecast_rows.csv": "a8f1b504ae24cbab8c5e03067d307a9d5ad1fcf2b02fa3c464b8419c029fd686"
+      },
+      "id": "C-PRED-BASELINE",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 2,
+      "evidence_sha256": {
+        "core/forecast_rows.csv": "a8f1b504ae24cbab8c5e03067d307a9d5ad1fcf2b02fa3c464b8419c029fd686"
+      },
+      "id": "C-PRED-SYSTEMS",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 3,
+      "evidence_sha256": {
+        "core/loss_falsification_results.json": "4ba9077fa493d5c247a724d2ba67a3a34e6e09d67c6b9a58b045a42e0df90d9d",
+        "core/loss_rows.csv": "3e9620bcc9921dffd183c7416dbd097fc5e4682823e4dbb4a175772fb5fb730a"
+      },
+      "id": "C-LOSS-MODADD",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 3,
+      "evidence_sha256": {
+        "core/loss_falsification_results.json": "4ba9077fa493d5c247a724d2ba67a3a34e6e09d67c6b9a58b045a42e0df90d9d",
+        "core/loss_rows.csv": "3e9620bcc9921dffd183c7416dbd097fc5e4682823e4dbb4a175772fb5fb730a"
+      },
+      "id": "C-LOSS-ICL",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 8,
+      "evidence_sha256": {
+        "core/loss_falsification_results.json": "4ba9077fa493d5c247a724d2ba67a3a34e6e09d67c6b9a58b045a42e0df90d9d",
+        "core/loss_rows.csv": "3e9620bcc9921dffd183c7416dbd097fc5e4682823e4dbb4a175772fb5fb730a"
+      },
+      "id": "C-LOSS-POOLED",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 10,
+      "evidence_sha256": {
+        "core/hardening_metrics.json": "f4227c34400f4943ddbbbf76e24e2bc39c919901eba3870d1633dd62ec77e890"
+      },
+      "id": "C-WHETHER-PARITY",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 3,
+      "evidence_sha256": {
+        "core/hardening_metrics.json": "f4227c34400f4943ddbbbf76e24e2bc39c919901eba3870d1633dd62ec77e890"
+      },
+      "id": "C-WHETHER-MODADD",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 1,
+      "evidence_sha256": {
+        "core/hardening_metrics.json": "f4227c34400f4943ddbbbf76e24e2bc39c919901eba3870d1633dd62ec77e890"
+      },
+      "id": "C-WHETHER-STABLE",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 5,
+      "evidence_sha256": {
+        "core/nonlumpability_rows.csv": "c5493501ebf0e0f30da1fa5b0e0f818edd7fca8629ef399c068da6ecbf9b41cb",
+        "core/x16_lumpability_certificate.json": "b033fb692732404a138aa6bdcaaf26dff60957e1f294d84caed3ee5ef27ca2bf"
+      },
+      "id": "C-DYN-CELL",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 2,
+      "evidence_sha256": {
+        "core/x16_lumpability_certificate.json": "b033fb692732404a138aa6bdcaaf26dff60957e1f294d84caed3ee5ef27ca2bf"
+      },
+      "id": "C-DYN-SIBLING",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 6,
+      "evidence_sha256": {
+        "released/polypythias_committor_stats.json": "656d479b4ea15265b3c3e7f6f799651b5a4236b89ca8c0ba389b9bbc17f1827b"
+      },
+      "id": "C-POP-INCIDENCE",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 5,
+      "evidence_sha256": {
+        "released/onset_scaling_metrics.json": "47b65605d44faba2036582cedb8bbcb6ef32a8c2fda009fa3881b80363cf944a"
+      },
+      "id": "C-SCALE-PYTHIA",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 4,
+      "evidence_sha256": {
+        "released/onset_scaling_metrics.json": "47b65605d44faba2036582cedb8bbcb6ef32a8c2fda009fa3881b80363cf944a"
+      },
+      "id": "C-SCALE-DEDUP",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 3,
+      "evidence_sha256": {
+        "released/onset_scaling_metrics.json": "47b65605d44faba2036582cedb8bbcb6ef32a8c2fda009fa3881b80363cf944a"
+      },
+      "id": "C-SCALE-SEED",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 9,
+      "evidence_sha256": {
+        "released/datadecide_onset_results.json": "1e543edec375b05b0d3af7c682743299d5e80e4dc8e6fc81f6b9de534c58384e"
+      },
+      "id": "C-SCALE-DD",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 6,
+      "evidence_sha256": {
+        "released/k2_analysis.json": "7d2091fe5180e75b69538829e0eadf591d79c88f672b5dbd823a3e0b52c38d48",
+        "released/rescale_fits.json": "ab699c466edd925d1c4756a74b081d686fcd8efd93b3dd803a51f1eeada8e48c"
+      },
+      "id": "C-65B-BREADTH",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 3,
+      "evidence_sha256": {
+        "released/rescale_fits.json": "ab699c466edd925d1c4756a74b081d686fcd8efd93b3dd803a51f1eeada8e48c"
+      },
+      "id": "C-65B-RESCALE",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 3,
+      "evidence_sha256": {
+        "released/loso_metrics.json": "ae71d2b8ba95da4e28e853ea54ecc0d51eada014ada584c44088d09e31cbe41c"
+      },
+      "id": "C-MASTER-LOSO",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 4,
+      "evidence_sha256": {
+        "intervention/pico_branches.csv": "b7faff9fa2703aa24d0f1ded8610b95b129291ac303f9262130c84ae7445b50c",
+        "intervention/pico_native_curve_summary.json": "f6abbf1145125425165f0cafac18d6ef01b1deadd28d3c62c8cb5559948ff5de"
+      },
+      "id": "C-PICO-CURVE",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 6,
+      "evidence_sha256": {
+        "intervention/pico_branches.csv": "b7faff9fa2703aa24d0f1ded8610b95b129291ac303f9262130c84ae7445b50c"
+      },
+      "id": "C-PICO-INT",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 2,
+      "evidence_sha256": {
+        "intervention/pico_branches.csv": "b7faff9fa2703aa24d0f1ded8610b95b129291ac303f9262130c84ae7445b50c",
+        "intervention/pico_native_curve_summary.json": "f6abbf1145125425165f0cafac18d6ef01b1deadd28d3c62c8cb5559948ff5de"
+      },
+      "id": "C-PICO-SCOPE",
+      "passed": true,
+      "status": "scope",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 8,
+      "evidence_sha256": {
+        "intervention/pico_loss_null_n6.json": "64fdae7ed43fb3202d6aa85ae381f19ad0318ee58937cdbac87fd58d1cda8f17"
+      },
+      "id": "C-PICO-LOSSNULL",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 6,
+      "evidence_sha256": {
+        "intervention/parity_branches.csv": "294e7b0c9a661fd6e3dd5901ecf08c657a7d9a19da158126ba879209d5d2aba5",
+        "intervention/parity_intervention.json": "27ade1b1f567b9d52c95c54a847d971bb0baddb3dce6d7067757766923fea6e8"
+      },
+      "id": "C-PARITY-INT-EXIST",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 7,
+      "evidence_sha256": {
+        "estimator/reduced_committor_results.json": "182fbfd3b5507aca74661e5682c4d613f92ccf288427ce590a4bb68d4a67dcde"
+      },
+      "id": "C-COST-FRONTIER",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 4,
+      "evidence_sha256": {
+        "estimator/reduced_committor_results.json": "182fbfd3b5507aca74661e5682c4d613f92ccf288427ce590a4bb68d4a67dcde"
+      },
+      "id": "C-COST-HORIZON",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 7,
+      "evidence_sha256": {
+        "representation/llps_results.json": "c5df52de506d1b86f0c12eb1345541ba8338a4a74d2af78b257889f0aeaa1165",
+        "representation/llps_run_features.csv": "6238973e18eafc47d825861c8c7c97c3763840e1eb4b8b45ee74f0d37792dc45"
+      },
+      "id": "C-REP-LLPS",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 8,
+      "evidence_sha256": {
+        "representation/llps_results.json": "c5df52de506d1b86f0c12eb1345541ba8338a4a74d2af78b257889f0aeaa1165",
+        "representation/llps_run_features.csv": "6238973e18eafc47d825861c8c7c97c3763840e1eb4b8b45ee74f0d37792dc45"
+      },
+      "id": "C-REP-CONFOUND",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 6,
+      "evidence_sha256": {
+        "core/forecast_rows.csv": "a8f1b504ae24cbab8c5e03067d307a9d5ad1fcf2b02fa3c464b8419c029fd686"
+      },
+      "id": "C-PRED-INTERMEDIATE",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 4,
+      "evidence_sha256": {
+        "core/forecast_rows.csv": "a8f1b504ae24cbab8c5e03067d307a9d5ad1fcf2b02fa3c464b8419c029fd686"
+      },
+      "id": "C-CAL-FEWER-BRANCHES",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 6,
+      "evidence_sha256": {
+        "released/onset_scaling_metrics.json": "47b65605d44faba2036582cedb8bbcb6ef32a8c2fda009fa3881b80363cf944a"
+      },
+      "id": "C-SCALE-SUBBILLION",
+      "passed": true,
+      "status": "main",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 10,
+      "evidence_sha256": {
+        "core/hardening_metrics.json": "f4227c34400f4943ddbbbf76e24e2bc39c919901eba3870d1633dd62ec77e890",
+        "core/s5_second_cohort.csv": "d7f190b3a4940ee00c311018b4252bc27f0a7529706171e6dde3f4395094cbc4"
+      },
+      "id": "C-PRED-S5-SECOND",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 14,
+      "evidence_sha256": {
+        "released/datadecide_run_triples.csv": "a231b137a179093cf9734b6e6ece442063694d10c5592b31edfa0763fb1ee499"
+      },
+      "id": "C-POP-DATADECIDE-SPLIT",
+      "passed": true,
+      "status": "appendix",
+      "version": "foundational"
+    },
+    {
+      "checked": true,
+      "checks": 12,
+      "evidence_sha256": {
+        "configs/carry_reset_protocol.json": "099faf079d5b3edee916f1d496b72e5f541e95cd209aec21dd419381dd567701",
+        "results/tables/evidence/carry_reset/carry_reset_results.json": "01f91a3ff1bd23894a50bf68a89c814ea46315923bc00178553dd7dd05d37fa0",
+        "results/tables/evidence/carry_reset/carry_reset_snapshot.json": "26c2af1753adc36579ce9e37cf093c970f6136ce0f9bb15db49cf072bf624110"
+      },
+      "id": "C-CARRY-RESET",
+      "passed": true,
+      "status": "main",
+      "version": "carry_reset"
+    },
+    {
+      "checked": true,
+      "checks": 17,
+      "evidence_sha256": {
+        "frontier:core/icl_mps_full_prospective_analysis.json": "2446b45c6f5aca39d64ff2ccb336f440264d95ec699a7a332911c11af257b861",
+        "frontier:core/icl_mps_replication_prospective_analysis.json": "f944763d0af1a1996ca41f9633cf6a0bf24c55a9e452d9cffcd39b6f25453d3b"
+      },
+      "id": "C-FRONTIER-ICL-REPL",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 16,
+      "evidence_sha256": {
+        "frontier:core/x22_qt_trajectories.csv": "9e1bea5b4f7a31371e4472b87a0a52fcbbed2ce093463e9693715ee586ce6384"
+      },
+      "id": "C-FRONTIER-COMMIT-TIME",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 18,
+      "evidence_sha256": {
+        "frontier:core/modadd_field_cache.json": "9276000c90695d679849757dee97e5c8de2d261d8e8de6a81f7af769119874ad",
+        "frontier:core/prior_cohort_prospective_analysis.json": "7292ec61760c9504357b65ac98f3d7d1892c08083bf622a70f95bd627c9e55ec"
+      },
+      "id": "C-FRONTIER-FIELD-GAP",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 15,
+      "evidence_sha256": {
+        "frontier:core/cohort_stats.json": "264f4ee03050f4b9cfd010c100b7c4661be09f1eac0dcf9aad6b1b7e498380c3"
+      },
+      "id": "C-FRONTIER-ICL-CONTROL",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 19,
+      "evidence_sha256": {
+        "frontier:released/polypythias_blimp_committor_data.csv": "1ad09fae524a6e490901a3f84378be1745973f4488b2497fdbf56d989b477634",
+        "frontier:released/polypythias_committor_stats.json": "656d479b4ea15265b3c3e7f6f799651b5a4236b89ca8c0ba389b9bbc17f1827b"
+      },
+      "id": "C-FRONTIER-POP-SPLIT",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 17,
+      "evidence_sha256": {
+        "frontier:intervention/action_selection_cohort1.json": "fb697f03d37e6b6cd7eccef1148e6fc2ce69522884c390cc0689d6eb9d1734bc"
+      },
+      "id": "C-FRONTIER-ACTION-SELECT-1",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 17,
+      "evidence_sha256": {
+        "frontier:intervention/action_selection_cohort2_screened.json": "905251d6c4951a9bf954347a298af917d38cc4098e9e4c8005353744dfdb2f8c"
+      },
+      "id": "C-FRONTIER-ACTION-SELECT-2R",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 17,
+      "evidence_sha256": {
+        "frontier:intervention/action_selection_cohort2_unscreened.json": "4fc3bae350ed002cb843052b8e5e3513ef61121a4a373dbb544248a5a032dab6"
+      },
+      "id": "C-FRONTIER-ACTION-SELECT-2U",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 12,
+      "evidence_sha256": {
+        "frontier:released/pythia14m_restarts_wave1.json": "c486b34286dd1f8f0a2571f7f461a488e1b4294eec531e4e3562c4a3446697c4"
+      },
+      "id": "C-FRONTIER-PYTHIA14M-W1",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 18,
+      "evidence_sha256": {
+        "frontier:released/pythia14m_restarts_wave1.json": "c486b34286dd1f8f0a2571f7f461a488e1b4294eec531e4e3562c4a3446697c4",
+        "frontier:released/pythia14m_restarts_wave2.json": "a881fc427aaba15af39a959c5f0efe4e5950f1b031fa91a930bddc247efe9722"
+      },
+      "id": "C-FRONTIER-PYTHIA14M-W2",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 27,
+      "evidence_sha256": {
+        "frontier:calibration/carry_reset_parents.csv": "d84cd3781c05179939d184eee4fa01c0dad3896e374f48d80e79ee5275777d6e",
+        "frontier:cascade/panel_readout_branches.json": "b2351234b2f25cd1083791e5306c86bf5f52053950bf3feb391fcdca1e628de9",
+        "frontier:cascade/readout_features.csv": "5d8252444ae2254b607734be4098ce4dc09581de427c59b53235d39830123e6f"
+      },
+      "id": "C-FRONTIER-CASCADE",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 14,
+      "evidence_sha256": {
+        "frontier:dosing/dose_results.json": "4a1c0ffedf17ecfbaadf4f275950bd129bbff1427ed8cfa2737fc6c9cbf34af9"
+      },
+      "id": "C-FRONTIER-DOSING",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 7,
+      "evidence_sha256": {
+        "frontier:dosing/dose_results.json": "4a1c0ffedf17ecfbaadf4f275950bd129bbff1427ed8cfa2737fc6c9cbf34af9"
+      },
+      "id": "C-FRONTIER-DOSE-RESPONSE",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 11,
+      "evidence_sha256": {
+        "frontier:steering/branch_endpoints.csv": "ab6015277c18908403af1aa64fa904346d3b0ad90a3f67b1c2ddd32cac26f21c"
+      },
+      "id": "C-FRONTIER-STEER-SCREEN",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 17,
+      "evidence_sha256": {
+        "frontier:steering/RECOVERY_RESULTS.json": "bdc36e470e98494083f705f96535acc0d7834276d29266e6be7451befde15767",
+        "frontier:steering/branch_endpoints.csv": "ab6015277c18908403af1aa64fa904346d3b0ad90a3f67b1c2ddd32cac26f21c"
+      },
+      "id": "C-FRONTIER-STEER-DOSE-30-50",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 15,
+      "evidence_sha256": {
+        "frontier:steering/RECOVERY_RESULTS.json": "bdc36e470e98494083f705f96535acc0d7834276d29266e6be7451befde15767"
+      },
+      "id": "C-FRONTIER-STEER-DOSE-100-50",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 16,
+      "evidence_sha256": {
+        "frontier:steering/RECOVERY_RESULTS.json": "bdc36e470e98494083f705f96535acc0d7834276d29266e6be7451befde15767"
+      },
+      "id": "C-FRONTIER-STEER-DOSE-30-250",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 15,
+      "evidence_sha256": {
+        "frontier:prefix_targeting/RESULTS.json": "77d2950291d3d817f542d9059fa7dd86eef97334b3fbb2983692f358ce52abc8"
+      },
+      "id": "C-FRONTIER-PANEL-ALLOCATION",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 1,
+      "evidence_sha256": {
+        "frontier:prefix_targeting/DEADLINE_CURVE.json": "148234cbc9e2bea49bd299dde04cc0580f8583f2152abc7a0d7cd387ea0b3b54"
+      },
+      "id": "C-FRONTIER-PANEL-DEADLINES",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 13,
+      "evidence_sha256": {
+        "frontier:budget_replay/results.json": "97f463d0359fb1f428a5ecc34737b87c0c744688c935368cae29aec90af10f3c"
+      },
+      "id": "C-FRONTIER-BRANCH-BUDGET",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 1,
+      "evidence_sha256": {
+        "frontier:intervention/allocation_budget_sweep.json": "3e8deb66e98bd1f5c1e2a50a83ff0d43cddb8afad3451ce41d3b2bab8935320f"
+      },
+      "id": "C-FRONTIER-BUDGET-SWEEP",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 10,
+      "evidence_sha256": {
+        "frontier:intervention/freshcohort_results.json": "c880be60980b8ad22e6b15dc167bf6e3a69d691a0d82023a9af830118738d1e9"
+      },
+      "id": "C-FRONTIER-FRESH-COHORT",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 13,
+      "evidence_sha256": {
+        "frontier:intervention/factorial_arm_rates.json": "bb64c2691fd9d656be951ae9e166dcb73aa3b31b0bbea103a0e0b79ec514ebb4",
+        "frontier:intervention/factorial_parents.csv": "0fad3aaf8eff0d627b62b5a6487025e874c35e49671a0f7f280edacdb4c4a1ef"
+      },
+      "id": "C-FRONTIER-FACTORIAL",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 9,
+      "evidence_sha256": {
+        "frontier:intervention/parity_parents.csv": "aaf57547331955050c94544b3b17be0cffa3d6b7218eadfb86b040c0bf50fdbe"
+      },
+      "id": "C-FRONTIER-PARITY-MATCHED",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 6,
+      "evidence_sha256": {
+        "frontier:intervention/replication_parents.csv": "6bab47d717cec6046614a2cd07ef8bd7f75a9450bd135117dc63fbaf7d4dcb26"
+      },
+      "id": "C-FRONTIER-REPLICATION16",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 14,
+      "evidence_sha256": {
+        "frontier:intervention/block_parents.csv": "36a0dcc3b681f34e4d0b218137f690f4f92b77a5c47f332af03c6e40e57e1808",
+        "frontier:intervention/freshcohort_results.json": "c880be60980b8ad22e6b15dc167bf6e3a69d691a0d82023a9af830118738d1e9"
+      },
+      "id": "C-INT-BLOCKS",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 10,
+      "evidence_sha256": {
+        "frontier:intervention/block_parents.csv": "36a0dcc3b681f34e4d0b218137f690f4f92b77a5c47f332af03c6e40e57e1808",
+        "frontier:intervention/factorial_parents.csv": "0fad3aaf8eff0d627b62b5a6487025e874c35e49671a0f7f280edacdb4c4a1ef"
+      },
+      "id": "C-INT-FACTORIAL-CONTROLS",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 10,
+      "evidence_sha256": {
+        "frontier:intervention/horizon_parents.csv": "79cf5bcc822a418f847290e8e046b02cddc107fd179e4f51ff39f5cf12e91eda",
+        "frontier:intervention/replication_parents.csv": "6bab47d717cec6046614a2cd07ef8bd7f75a9450bd135117dc63fbaf7d4dcb26"
+      },
+      "id": "C-INT-HORIZON-100K",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 12,
+      "evidence_sha256": {
+        "frontier:intervention/modadd_parents.csv": "ace06ed5423a73bc3e2371d1c579530f5495ce8a8895b8ab36b603adce4ae3d3"
+      },
+      "id": "C-INT-MODADD",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 6,
+      "evidence_sha256": {
+        "frontier:calibration/carry_reset_parents.csv": "d84cd3781c05179939d184eee4fa01c0dad3896e374f48d80e79ee5275777d6e"
+      },
+      "id": "C-CAL-CARRY",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 24,
+      "evidence_sha256": {
+        "frontier:comparators/fourier_scores.csv": "a5b94ea56eb80d0337ea6928ccc096fc0f59c889ccdab29bda7a35bc4af56225",
+        "frontier:comparators/panel_scores.csv": "f6a6d2aaa47f3109762764b0300c29bb78b46e2387d17ec058bba4b3de0c5dc2",
+        "frontier:comparators/source_variant_scores.csv": "b4b75f0d9b908d9b5a9f7066c4aaf3310b01bc29be6c3eb068ef926dc28c1048"
+      },
+      "id": "C-CMP-CHECKPOINT",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 11,
+      "evidence_sha256": {
+        "frontier:comparators/lcpfn_prior_curves.csv": "4c97bf1521ceabecb69246317fcef7a1e6d86f01095e37248b0857946d086fb7",
+        "frontier:comparators/panel_scores.csv": "f6a6d2aaa47f3109762764b0300c29bb78b46e2387d17ec058bba4b3de0c5dc2"
+      },
+      "id": "C-CMP-LCPFN",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 23,
+      "evidence_sha256": {
+        "frontier:comparators/fourier_scores.csv": "a5b94ea56eb80d0337ea6928ccc096fc0f59c889ccdab29bda7a35bc4af56225"
+      },
+      "id": "C-CMP-FOURIER",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 9,
+      "evidence_sha256": {
+        "frontier:cost/decision_time_scores.csv": "9fa83d9b0f16fb1150f1891b2d139ff0c3db15971b10b21416fcce7e48161cdf"
+      },
+      "id": "C-COST-DECISION-TIME",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 4,
+      "evidence_sha256": {
+        "frontier:comparators/panel_scores.csv": "f6a6d2aaa47f3109762764b0300c29bb78b46e2387d17ec058bba4b3de0c5dc2"
+      },
+      "id": "C-COST-TRACE",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 10,
+      "evidence_sha256": {
+        "frontier:cost/fitted_td_scores.csv": "a81828f9be618e41e3a9a6b12b1c4384ca7032bdbb18abae6ebf7dce706bb4bf"
+      },
+      "id": "C-COST-FITTED-TD",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 12,
+      "evidence_sha256": {
+        "frontier:cascade/panel_readout_branches.json": "b2351234b2f25cd1083791e5306c86bf5f52053950bf3feb391fcdca1e628de9",
+        "frontier:prefix_targeting/RESULTS.json": "77d2950291d3d817f542d9059fa7dd86eef97334b3fbb2983692f358ce52abc8"
+      },
+      "id": "C-ALLOC-COST-REPLAY",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 15,
+      "evidence_sha256": {
+        "frontier:calibration/oof_predictions.csv": "5e1d5f0e863d96034bd07eaa838917dc6d0a28e80e346386a36a7581d79de1f5",
+        "frontier:comparators/panel_scores.csv": "f6a6d2aaa47f3109762764b0300c29bb78b46e2387d17ec058bba4b3de0c5dc2",
+        "frontier:cost/decision_time_scores.csv": "9fa83d9b0f16fb1150f1891b2d139ff0c3db15971b10b21416fcce7e48161cdf"
+      },
+      "id": "C-CAL-FORECAST-MAPS",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 6,
+      "evidence_sha256": {
+        "frontier:comparators/survey_inventory.csv": "e494b41dfabe12e532dbac060f423bad3e3c4d0dbe8a897afc16b51cd5ac2ed6"
+      },
+      "id": "C-CMP-SURVEY-INVENTORY",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 2,
+      "evidence_sha256": {
+        "frontier:comparators/panel_scores.csv": "f6a6d2aaa47f3109762764b0300c29bb78b46e2387d17ec058bba4b3de0c5dc2"
+      },
+      "id": "C-PRED-COHORT-SCORES",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 5,
+      "evidence_sha256": {
+        "frontier:dosing/dose_results.json": "4a1c0ffedf17ecfbaadf4f275950bd129bbff1427ed8cfa2737fc6c9cbf34af9"
+      },
+      "id": "C-FRONTIER-DOSE-STRATA",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 10,
+      "evidence_sha256": {
+        "frontier:calibration/carry_reset_parents.csv": "d84cd3781c05179939d184eee4fa01c0dad3896e374f48d80e79ee5275777d6e"
+      },
+      "id": "C-CAL-CARRY-SCORES",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 10,
+      "evidence_sha256": {
+        "frontier:calibration/carrier_factorial_parents.csv": "58675c155920942d1338528109989dab209a24ace70cde7b59e1834b48f86ab2",
+        "frontier:core/icl_mps_replication_prospective_analysis.json": "f944763d0af1a1996ca41f9633cf6a0bf24c55a9e452d9cffcd39b6f25453d3b"
+      },
+      "id": "C-CAL-MATCHED-PROTOCOL",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 6,
+      "evidence_sha256": {
+        "frontier:intervention/action_selection_cohort1.json": "fb697f03d37e6b6cd7eccef1148e6fc2ce69522884c390cc0689d6eb9d1734bc",
+        "frontier:intervention/action_selection_cohort2_screened.json": "905251d6c4951a9bf954347a298af917d38cc4098e9e4c8005353744dfdb2f8c",
+        "frontier:intervention/action_selection_cohort2_unscreened.json": "4fc3bae350ed002cb843052b8e5e3513ef61121a4a373dbb544248a5a032dab6"
+      },
+      "id": "C-FRONTIER-ACTION-ORACLE",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 11,
+      "evidence_sha256": {
+        "frontier:comparators/panel_scores.csv": "f6a6d2aaa47f3109762764b0300c29bb78b46e2387d17ec058bba4b3de0c5dc2"
+      },
+      "id": "C-PRED-PANEL-EXACT",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 15,
+      "evidence_sha256": {
+        "frontier:core/icl_mps_full_prospective_analysis.json": "2446b45c6f5aca39d64ff2ccb336f440264d95ec699a7a332911c11af257b861",
+        "frontier:core/icl_mps_replication_prospective_analysis.json": "f944763d0af1a1996ca41f9633cf6a0bf24c55a9e452d9cffcd39b6f25453d3b"
+      },
+      "id": "C-FRONTIER-ICL-EXACT",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 12,
+      "evidence_sha256": {
+        "frontier:core/icl_mps_full_prospective_analysis.json": "2446b45c6f5aca39d64ff2ccb336f440264d95ec699a7a332911c11af257b861",
+        "frontier:core/icl_mps_replication_prospective_analysis.json": "f944763d0af1a1996ca41f9633cf6a0bf24c55a9e452d9cffcd39b6f25453d3b",
+        "frontier:core/icl_panel_mps_frozen_prospective_analysis.json": "b250f35027b4c5dd57f2d991eea5137a310e9917d5e3dea8fda615684f356415"
+      },
+      "id": "C-FRONTIER-VISIBLE-ACCURACY",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 9,
+      "evidence_sha256": {
+        "frontier:core/modadd_field_cache.json": "9276000c90695d679849757dee97e5c8de2d261d8e8de6a81f7af769119874ad",
+        "frontier:core/prior_cohort_prospective_analysis.json": "7292ec61760c9504357b65ac98f3d7d1892c08083bf622a70f95bd627c9e55ec"
+      },
+      "id": "C-FRONTIER-LEAD-TIME",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 13,
+      "evidence_sha256": {
+        "frontier:intervention/reversed_target_results.json": "415775641f163ac5385563b450e538169c8105825d4b4639ce461de940a9ed3d"
+      },
+      "id": "C-INT-REVERSED-TARGET",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 8,
+      "evidence_sha256": {
+        "frontier:heldout/wider_model_parents.csv": "b03f00a66695b61e4f2aa5811500850aed5dee6efd9cedb320b8dc725279766b",
+        "frontier:heldout/wider_model_pulse.csv": "b646180a15f7e8b9c34d9b4e03e623d59e423afcf2609b1760cfd5ed81288994"
+      },
+      "id": "C-HELDOUT-WIDER-MODEL",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 8,
+      "evidence_sha256": {
+        "frontier:heldout/key40_parents.csv": "b33f98bc947585fa8e614fd4f50f7766a3d14365e4a2f3f9ffd5b57093eaa0ea",
+        "frontier:heldout/key40_pulse.csv": "c44269d0d877daf1e175ec284fb36794aed3b5423dc7dc2416c1925d962b3fc1"
+      },
+      "id": "C-HELDOUT-KEY40-TASK",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 12,
+      "evidence_sha256": {
+        "frontier:heldout/attention_actions.csv": "49724b481c7bf3b549255046a8be660a438b79a2239bea0add970449d84aba75",
+        "frontier:heldout/attention_gaps.csv": "400f22481b0798f3e009b792dcf8fef70435c9cedf0fd90d9aaa5397faf48d6d"
+      },
+      "id": "C-ATTN-FREEZING",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 12,
+      "evidence_sha256": {
+        "frontier:heldout/attention_suppression.csv": "4c868290cd7b7069600803b9ee25e734c0b08d66d1b4b5638639676e5c4657b1"
+      },
+      "id": "C-ATTN-SUPPRESSION",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 11,
+      "evidence_sha256": {
+        "frontier:heldout/attention_actions.csv": "49724b481c7bf3b549255046a8be660a438b79a2239bea0add970449d84aba75",
+        "frontier:heldout/attention_suppression.csv": "4c868290cd7b7069600803b9ee25e734c0b08d66d1b4b5638639676e5c4657b1"
+      },
+      "id": "C-ATTN-ACTION-KINDS",
+      "passed": true,
+      "status": "appendix",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 14,
+      "evidence_sha256": {
+        "frontier:heldout/new_seeds_parents.csv": "7fe362107de1494b0a7466b282104dc4d74ff2984e400c50fc74dacbb1f52628"
+      },
+      "id": "C-NEW-SEEDS-COHORT",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 10,
+      "evidence_sha256": {
+        "frontier:heldout/d30_parents.csv": "7e3d8c835b2490c19a6bb10b914ad0d4ede06883511daf629a7595a95a527f3b"
+      },
+      "id": "C-D30-COHORT",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 7,
+      "evidence_sha256": {
+        "frontier:heldout/sparse_parity_new_parents.csv": "55ee2845c1da4aa60fe6f757bc81056c90f73d7d6d63d8da14a99c874630f0b1"
+      },
+      "id": "C-PARITY-NEW-COHORT",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 14,
+      "evidence_sha256": {
+        "frontier:heldout/attention_strength.csv": "491e57b0c7be066a96d69c9c6469b050b8d1429408092928a95db700e4fc0a99"
+      },
+      "id": "C-ATTN-STRENGTH",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 8,
+      "evidence_sha256": {
+        "frontier:heldout/step1000_pulse_summary.json": "38c39036d99dbe9cb09407e5a3ba52152836c46daeffd65773f181dc66400c3f"
+      },
+      "id": "C-STEP1000-PULSE",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    },
+    {
+      "checked": true,
+      "checks": 6,
+      "evidence_sha256": {
+        "frontier:heldout/sequential_estimate_summary.json": "ea9af88c74dffc14a1bbb2ccb0377049142facb806e3dc20570493e833dc180c"
+      },
+      "id": "C-SEQUENTIAL-ESTIMATE",
+      "passed": true,
+      "status": "main",
+      "version": "frontier"
+    }
+  ],
+  "n_claims": 94,
+  "n_passing": 94,
+  "schema": "committor-emergence-claim-verification/1"
+}

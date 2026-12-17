@@ -1,0 +1,1117 @@
+{
+  "arm_acquisition_counts": {
+    "baseline_w50": 0,
+    "diversity_k10_w50": 7,
+    "n_parents": 9,
+    "sham_normdir_w50": 1
+  },
+  "arms": {
+    "control": "baseline_w50",
+    "sham": "sham_normdir_w50",
+    "treatment": "diversity_k10_w50"
+  },
+  "attainability": {
+    "A1_risk_difference": {
+      "attainable_maximum_at_design_time": 1.0,
+      "attainable_maximum_conditional_on_realized_control_arm": 1.0,
+      "attainable_minimum_at_design_time": -1.0,
+      "attainable_minimum_conditional_on_realized_control_arm": 0.0,
+      "comparison_point": 0.0,
+      "granularity": 0.1111111111111111,
+      "observed": 0.7777777777777778
+    },
+    "A2_interval_lower_endpoint": {
+      "attainable_maximum": 1.0,
+      "comparison_point": 0.0,
+      "observed": 0.4444444444444444
+    },
+    "A3_one_sided_exact_sign_probability": {
+      "attainable_maximum": 1.0,
+      "attainable_minimum": 0.001953125,
+      "comparison_point": 0.05,
+      "observed": 0.0078125
+    },
+    "A4_against_stage_a": {
+      "attainable_values_inside_stage_a_interval": [
+        1.0,
+        0.8888888889,
+        0.7777777778,
+        0.6666666667
+      ],
+      "comparison_interval": [
+        0.5714285714285714,
+        1.0
+      ],
+      "comparison_point": 0.8571428571428571,
+      "observed": 0.7777777777777778,
+      "observed_inside_comparison_interval": true
+    },
+    "A5_against_stage_b": {
+      "attainable_values_inside_stage_b_interval": [
+        1.0,
+        0.8888888889,
+        0.7777777778
+      ],
+      "comparison_interval": [
+        0.7368421052631579,
+        1.0
+      ],
+      "comparison_point": 0.8947368421052632,
+      "observed": 0.7777777777777778,
+      "observed_inside_comparison_interval": true
+    },
+    "A6_against_replication_16xx": {
+      "attainable_values_inside_replication_interval": [
+        1.0,
+        0.8888888889,
+        0.7777777778
+      ],
+      "comparison_interval": [
+        0.6875,
+        1.0
+      ],
+      "comparison_point": 0.875,
+      "observed": 0.7777777777777778,
+      "observed_inside_comparison_interval": true
+    },
+    "A8_sham_risk_difference": {
+      "attainable_maximum_at_design_time": 1.0,
+      "attainable_maximum_conditional_on_realized_control_arm": 1.0,
+      "attainable_minimum_conditional_on_realized_control_arm": 0.0,
+      "banked_comparison": {
+        "acquisitions": 0,
+        "interval": [
+          -0.11904761904761904,
+          0.0
+        ],
+        "n": 42,
+        "rd": -0.047619047619047616
+      },
+      "comparison_point": 0.0,
+      "granularity": 0.1111111111111111,
+      "observed": 0.1111111111111111,
+      "observed_sham_acquisitions": 1
+    },
+    "A9_treatment_minus_sham": {
+      "attainable_maximum": 1.0,
+      "attainable_minimum": -1.0,
+      "banked_42_parent_value": 0.9285714285714286,
+      "comparison_point": 0.0,
+      "observed": 0.6666666666666666
+    },
+    "degeneracy_check": {
+      "contrast_is_degenerate": false,
+      "control_acquisition_rate": 0.0,
+      "control_acquisitions": 0,
+      "sham_acquisitions": 1,
+      "treatment_acquisitions": 7
+    }
+  },
+  "cohort": [
+    "seed_1300",
+    "seed_1301",
+    "seed_1306",
+    "seed_1307",
+    "seed_1308",
+    "seed_1309",
+    "seed_1310",
+    "seed_1311",
+    "seed_1312"
+  ],
+  "cohort_is_disjoint_from_every_prior_committor_cohort": true,
+  "cohort_is_outside_the_72_parent_forecast_panel": true,
+  "cohort_size": 9,
+  "cohort_source_block": "seed_1300 to seed_1323, outside the 72-parent forecast panel",
+  "comparators": {
+    "pooled_26": {
+      "contrast": "seed_140x and seed_15xx cohorts pooled",
+      "independent_unit": "recipient parent",
+      "interval_95": [
+        0.7692307692307693,
+        1.0
+      ],
+      "interval_method": "exact parent-cluster percentile bootstrap, level 0.95",
+      "monte_carlo_resamples": 0,
+      "monte_carlo_standard_error": 0.0,
+      "n_independent_parents": 26,
+      "n_negative_parents": 0,
+      "n_positive_parents": 23,
+      "n_tied_parents": 3,
+      "one_sided_exact_sign_probability": 1.1920928955078125e-07,
+      "ordered_resamples": 6156119580207157310796674288400203776,
+      "resample_distribution_counts": {
+        "0": 2541865828329,
+        "0.0384615384615": 506678588446914,
+        "0.0769230769231": 48556698059495925,
+        "0.115384615385": 2978144147649083400,
+        "0.153846153846": 131286521175530426550,
+        "0.192307692308": 4428731980987893055620,
+        "0.230769230769": 118837641489841796992470,
+        "0.269230769231": 2603110242158439362692200,
+        "0.307692307692": 47398298992634916729020475,
+        "0.346153846154": 726773917887068723178313950,
+        "0.384615384615": 9472286729794795692090691815,
+        "0.423076923077": 105630348986802570142102260240,
+        "0.461538461538": 1012290844456857963861813327300,
+        "0.5": 8357888510643801650346253625400,
+        "0.538461538462": 59500206301964206986988805571300,
+        "0.576923076923": 364934598652047136186864674170640,
+        "0.615384615385": 1923509447061831780318265886774415,
+        "0.653846153846": 8674650447533751166141199097217950,
+        "0.692307692308": 33252826715546046136874596539335475,
+        "0.730769230769": 107342458169481973494472381811188200,
+        "0.769230769231": 288035596088109962210167557860021670,
+        "0.807692307692": 630935115240621821984176555312428420,
+        "0.846153846154": 1099356640191992568608792482741352550,
+        "0.884615384615": 1465808853589323424811723310321803400,
+        "0.923076923077": 1404733484689768282111234839058394925,
+        "0.961538461538": 861569870609724546361557367955815554,
+        "1": 254052654154149545721997685422868689
+      },
+      "risk_difference": 0.8846153846153846
+    },
+    "pooled_42": {
+      "contrast": "42 promotion parents",
+      "independent_unit": "recipient parent",
+      "interval_95": [
+        0.7857142857142857,
+        0.9761904761904762
+      ],
+      "interval_method": "exact parent-cluster percentile bootstrap, level 0.95",
+      "monte_carlo_resamples": 0,
+      "monte_carlo_standard_error": 0.0,
+      "n_independent_parents": 42,
+      "n_negative_parents": 0,
+      "n_positive_parents": 37,
+      "n_tied_parents": 5,
+      "one_sided_exact_sign_probability": 7.275957614183426e-12,
+      "ordered_resamples": 150130937545296572356771972164254457814047970568738777235893533016064,
+      "resample_distribution_counts": {
+        "0": 227373675443232059478759765625,
+        "0.0238095238095": 70667738327756524085998535156250,
+        "0.047619047619": 10720295904320664703845977783203125,
+        "0.0714285714286": 1057735862559638917446136474609375000,
+        "0.0952380952381": 76315642483677947893738746643066406250,
+        "0.119047619048": 4291991733282047789543867111206054687500,
+        "0.142857142857": 195857889428770780796185135841369628906250,
+        "0.166666666667": 7453791677689219429157674312591552734375000,
+        "0.190476190476": 241316505565188479018979705870151519775390625,
+        "0.214285714286": 6746136977800157924575032666325569152832031250,
+        "0.238095238095": 164740664997879856518122297711670398712158203125,
+        "0.261904761905": 3546417224681631820317396372556686401367187500000,
+        "0.285714285714": 67795675945163861631734227322041988372802734375000,
+        "0.309523809524": 1157741543063567483249615266576409339904785156250000,
+        "0.333333333333": 17746523938674398707526245443378388881683349609375000,
+        "0.357142857143": 245138650672889027479962537057866811752319335937500000,
+        "0.380952380952": 3061168900277701730656032181510111811757087707519531250,
+        "0.404761904762": 34645229200789988998718858336620324269533157348632812500,
+        "0.428571428571": 356075966785897109153499377348597777214646339416503906250,
+        "0.452380952381": 3328373247430280346613762600900577117543220520019531250000,
+        "0.47619047619": 28324456335631685749683119733663911270292806625366210937500,
+        "0.5": 219581975782897068573733899649546893085888996124267578125000,
+        "0.52380952381": 1551047228939191111652647636615435781161234090805053710937500,
+        "0.547619047619": 9980651734043490631503993487786282417907071540832519531250000,
+        "0.571428571429": 58469984741938115949560895182614637831572260776710510253906250,
+        "0.595238095238": 311528078705046281779260449532970790366617005418313598632812500,
+        "0.619047619048": 1507316626965185471070421713509527901081554587754763488769531250,
+        "0.642857142857": 6609862541951035547212515958501040869928002340376444335937500000,
+        "0.666666666667": 26203383648448748062163902549771983448643152135063761474609375000,
+        "0.690476190476": 93609329171699665491040700143323361561359674523882954785156250000,
+        "0.714285714286": 300173915543916927341270511792923579406760022973251341677734375000,
+        "0.738095238095": 859853022590316875738865207974568188752267420645958681967187500000,
+        "0.761904761905": 2187251126214118552660738372785307830138580251268157397254033203125,
+        "0.785714285714": 4904744949692265845360443623821599376674392078601322648387832031250,
+        "0.809523809524": 9607529813220732508853104274897603484897485659848473187724400390625,
+        "0.833333333333": 16250450426933353272117250659255375037312318601800846077522414375000,
+        "0.857142857143": 23382592558754102763768710670817456303688280654813439633768362906250,
+        "0.880952380952": 28059111070504923316522452804980947564425936785776127560522035487500,
+        "0.904761904762": 27320713410754793755561335625902501575888412133518861045771455606250,
+        "0.928571428571": 20735720947649792183708090628890103760161461516722007357816284255000,
+        "0.952380952381": 11508325125945634661957990299034007586889611141780714083588037761525,
+        "0.97619047619": 4154224679609643731633616010383007616730884021911087035051291679770,
+        "1": 731934824502651514621160916115101341995441470527191525223322819769
+      },
+      "risk_difference": 0.8809523809523809
+    },
+    "replication_16xx": {
+      "contrast": "seed_16xx replication",
+      "independent_unit": "recipient parent",
+      "interval_95": [
+        0.6875,
+        1.0
+      ],
+      "interval_method": "exact parent-cluster percentile bootstrap, level 0.95",
+      "monte_carlo_resamples": 0,
+      "monte_carlo_standard_error": 0.0,
+      "n_independent_parents": 16,
+      "n_negative_parents": 0,
+      "n_positive_parents": 14,
+      "n_tied_parents": 2,
+      "one_sided_exact_sign_probability": 6.103515625e-05,
+      "ordered_resamples": 18446744073709551616,
+      "parents": [
+        "seed_1600",
+        "seed_1602",
+        "seed_1603",
+        "seed_1604",
+        "seed_1605",
+        "seed_1606",
+        "seed_1607",
+        "seed_1608",
+        "seed_1612",
+        "seed_1613",
+        "seed_1615",
+        "seed_1619",
+        "seed_1620",
+        "seed_1621",
+        "seed_1622",
+        "seed_1623"
+      ],
+      "resample_distribution_counts": {
+        "0": 65536,
+        "0.0625": 7340032,
+        "0.125": 385351680,
+        "0.1875": 12588154880,
+        "0.25": 286380523520,
+        "0.3125": 4811192795136,
+        "0.375": 61743640870912,
+        "0.4375": 617436408709120,
+        "0.5": 4862311718584320,
+        "0.5625": 30254384026746880,
+        "0.625": 148246481731059712,
+        "0.6875": 566032021154955264,
+        "0.75": 1650926728368619520,
+        "0.8125": 3555842184178565120,
+        "0.875": 5333763276267847680,
+        "0.9375": 4978179057849991168,
+        "1": 2177953337809371136
+      },
+      "risk_difference": 0.875
+    },
+    "sham_normdir_42": {
+      "contrast": "42-parent random change of the same size",
+      "independent_unit": "recipient parent",
+      "interval_95": [
+        -0.11904761904761904,
+        0.0
+      ],
+      "interval_method": "exact parent-cluster percentile bootstrap, level 0.95",
+      "monte_carlo_resamples": 0,
+      "monte_carlo_standard_error": 0.0,
+      "n_independent_parents": 42,
+      "n_negative_parents": 2,
+      "n_positive_parents": 0,
+      "n_tied_parents": 40,
+      "one_sided_exact_sign_probability": 1.0,
+      "ordered_resamples": 150130937545296572356771972164254457814047970568738777235893533016064,
+      "resample_distribution_counts": {
+        "-0.0238095238095": 40619907539051540270127513600000000000000000000000000000000000000000,
+        "-0.047619047619": 41635405227527828776880701440000000000000000000000000000000000000000,
+        "-0.0714285714286": 27756936818351885851253800960000000000000000000000000000000000000000,
+        "-0.0952380952381": 13531506698946544352486227968000000000000000000000000000000000000000,
+        "-0.119047619048": 5141972545599686853944766627840000000000000000000000000000000000000,
+        "-0.142857142857": 1585441534893236779966303043584000000000000000000000000000000000000,
+        "-0.166666666667": 407684966115403743419906496921600000000000000000000000000000000000,
+        "-0.190476190476": 89181086337744568873104546201600000000000000000000000000000000000,
+        "-0.214285714286": 16845316308240640787141969838080000000000000000000000000000000000,
+        "-0.238095238095": 2779477190859705729878425023283200000000000000000000000000000000,
+        "-0.261904761905": 404287591397775378891407276113920000000000000000000000000000000,
+        "-0.285714285714": 52220480555545986440140106498048000000000000000000000000000000,
+        "-0.309523809524": 6025440064101459973862319980544000000000000000000000000000000,
+        "-0.333333333333": 624063435210508354435740283699200000000000000000000000000000,
+        "-0.357142857143": 58245920619647446414002426478592000000000000000000000000000,
+        "-0.380952380952": 4914499552282753291181454734131200000000000000000000000000,
+        "-0.404761904762": 375814671645151722266817126727680000000000000000000000000,
+        "-0.428571428571": 26098241086468869601862300467200000000000000000000000000,
+        "-0.452380952381": 1648309963355928606433408450560000000000000000000000000,
+        "-0.47619047619": 94777822892965894869920985907200000000000000000000000,
+        "-0.5": 4964552627726784969376813547520000000000000000000000,
+        "-0.52380952381": 236944557232414737174802464768000000000000000000000,
+        "-0.547619047619": 10301937270974553790208802816000000000000000000000,
+        "-0.571428571429": 407785016976076087529098444800000000000000000000,
+        "-0.595238095238": 14680260611138739151047544012800000000000000000,
+        "-0.619047619048": 479931596902612626091938938880000000000000000,
+        "-0.642857142857": 14220195463781114847168561152000000000000000,
+        "-0.666666666667": 380898092779851290549157888000000000000000,
+        "-0.690476190476": 9194091894686065633945190400000000000000,
+        "-0.714285714286": 199205324384864755402145792000000000000,
+        "-0.738095238095": 3855586923578027523912499200000000000,
+        "-0.761904761905": 66267900248997348067246080000000000,
+        "-0.785714285714": 1004059094681778001018880000000000,
+        "-0.809523809524": 13289017429611767660544000000000,
+        "-0.833333333333": 151874484909848773263360000000,
+        "-0.857142857143": 1476557492179085295616000000,
+        "-0.880952380952": 11972087774425015910400000,
+        "-0.904761904762": 78763735358059315200000,
+        "-0.928571428571": 403916591579791360000,
+        "-0.952380952381": 1514687218424217600,
+        "-0.97619047619": 3694359069327360,
+        "-1": 4398046511104,
+        "0": 19342813113834066795298816000000000000000000000000000000000000000000
+      },
+      "risk_difference": -0.047619047619047616
+    },
+    "stage_a_140x": {
+      "contrast": "seed_140x cohort",
+      "independent_unit": "recipient parent",
+      "interval_95": [
+        0.5714285714285714,
+        1.0
+      ],
+      "interval_method": "exact parent-cluster percentile bootstrap, level 0.95",
+      "monte_carlo_resamples": 0,
+      "monte_carlo_standard_error": 0.0,
+      "n_independent_parents": 7,
+      "n_negative_parents": 0,
+      "n_positive_parents": 6,
+      "n_tied_parents": 1,
+      "one_sided_exact_sign_probability": 0.015625,
+      "ordered_resamples": 823543,
+      "parents": [
+        "seed_1400",
+        "seed_1401",
+        "seed_1402",
+        "seed_1403",
+        "seed_1404",
+        "seed_1407",
+        "seed_1408"
+      ],
+      "resample_distribution_counts": {
+        "0": 1,
+        "0.142857142857": 42,
+        "0.285714285714": 756,
+        "0.428571428571": 7560,
+        "0.571428571429": 45360,
+        "0.714285714286": 163296,
+        "0.857142857143": 326592,
+        "1": 279936
+      },
+      "risk_difference": 0.8571428571428571
+    },
+    "stage_b_15xx": {
+      "contrast": "seed_15xx cohort",
+      "independent_unit": "recipient parent",
+      "interval_95": [
+        0.7368421052631579,
+        1.0
+      ],
+      "interval_method": "exact parent-cluster percentile bootstrap, level 0.95",
+      "monte_carlo_resamples": 0,
+      "monte_carlo_standard_error": 0.0,
+      "n_independent_parents": 19,
+      "n_negative_parents": 0,
+      "n_positive_parents": 17,
+      "n_tied_parents": 2,
+      "one_sided_exact_sign_probability": 7.62939453125e-06,
+      "ordered_resamples": 1978419655660313589123979,
+      "parents": [
+        "seed_1501",
+        "seed_1502",
+        "seed_1503",
+        "seed_1504",
+        "seed_1507",
+        "seed_1508",
+        "seed_1509",
+        "seed_1510",
+        "seed_1511",
+        "seed_1512",
+        "seed_1513",
+        "seed_1514",
+        "seed_1515",
+        "seed_1516",
+        "seed_1517",
+        "seed_1519",
+        "seed_1520",
+        "seed_1521",
+        "seed_1522"
+      ],
+      "resample_distribution_counts": {
+        "0": 524288,
+        "0.0526315789474": 84672512,
+        "0.105263157895": 6477447168,
+        "0.157894736842": 311997038592,
+        "0.210526315789": 10607899312128,
+        "0.263157894737": 270501432459264,
+        "0.315789473684": 5364945077108736,
+        "0.368421052632": 84689490145787904,
+        "0.421052631579": 1079790999358795776,
+        "0.473684210526": 11217828715560822784,
+        "0.526315789474": 95351544082266993664,
+        "0.578947368421": 663126647481220455936,
+        "0.631578947368": 3757717669060249250304,
+        "0.684210526316": 17198784716083448491776,
+        "0.736842105263": 62652715751446848077184,
+        "0.789473684211": 177516027962432736218688,
+        "0.842105263158": 377221559420169564464712,
+        "0.894736842105": 565832339130254346697068,
+        "0.947368421053": 534397209178573549658342,
+        "1": 239072435685151324847153
+      },
+      "risk_difference": 0.8947368421052632
+    },
+    "treatment_minus_sham_42": {
+      "contrast": "42-parent treatment minus random change of the same size",
+      "independent_unit": "recipient parent",
+      "interval_95": [
+        0.8333333333333334,
+        1.0
+      ],
+      "interval_method": "exact parent-cluster percentile bootstrap, level 0.95",
+      "monte_carlo_resamples": 0,
+      "monte_carlo_standard_error": 0.0,
+      "n_independent_parents": 42,
+      "n_negative_parents": 0,
+      "n_positive_parents": 39,
+      "n_tied_parents": 3,
+      "one_sided_exact_sign_probability": 1.8189894035458565e-12,
+      "ordered_resamples": 150130937545296572356771972164254457814047970568738777235893533016064,
+      "resample_distribution_counts": {
+        "0": 109418989131512359209,
+        "0.0238095238095": 59742768065805748128114,
+        "0.047619047619": 15921447689537231876142381,
+        "0.0714285714286": 2759717599519786858531346040,
+        "0.0952380952381": 349794205739132984318848110570,
+        "0.119047619048": 34559667527026338850702193324316,
+        "0.142857142857": 2770533346749944831197959164832666,
+        "0.166666666667": 185229943754139168714377841305955384,
+        "0.190476190476": 10534953051016665220630239724276212465,
+        "0.214285714286": 517383249838818447502062884236676212170,
+        "0.238095238095": 22195741418085311397838497733753409502093,
+        "0.261904761905": 839402584538499049227346823385583486624608,
+        "0.285714285714": 28189936797417926403218397485365845425809752,
+        "0.309523809524": 845698103922537792096551924560975362774292560,
+        "0.333333333333": 22773441798485481972885719682820550840422021080,
+        "0.357142857143": 552635520976581029208693464303112033727574378208,
+        "0.380952380952": 12123441741423746328265712873149520239898662921938,
+        "0.404761904762": 241042547564778015232577114772031637710926356918532,
+        "0.428571428571": 4352157108808491941699309016717237903113948111029050,
+        "0.452380952381": 71467000944644709779483390169251485566923779507424400,
+        "0.47619047619": 1068431664122438411203276683030309709225510503635994780,
+        "0.5": 14551021711381780266863672921269932230404571620947357480,
+        "0.52380952381": 180564951236692091493353759432122340859111275114483117820,
+        "0.547619047619": 2041169013979997556011825106623991679276910066511548288400,
+        "0.571428571429": 21007031102210808180621700055671914365891532767848017801450,
+        "0.595238095238": 196625811116693164570619112521089118464744746707057446621572,
+        "0.619047619048": 1671319394491891898850262456429257506950330347009988296283362,
+        "0.642857142857": 12875349409419019072624244108788354127617359710299169097294048,
+        "0.666666666667": 89667611958453882827204557186204609103049469411012070499012120,
+        "0.690476190476": 562741564704779540501766531306525477819138049407041270028282960,
+        "0.714285714286": 3170110814503591411493284793026760191714477678326332487825994008,
+        "0.738095238095": 15952815711695492264288787990715309351853500574803479616156615008,
+        "0.761904761905": 71289145211639231056040521333509038666095330693653049534699873317,
+        "0.785714285714": 280836026591306061735917205253217425048254333035602922409423743370,
+        "0.809523809524": 966406326799494388914773912194895256783698734269574762408899352185,
+        "0.833333333333": 2871607371061354755632471053379117334442990524686736436872158075064,
+        "0.857142857143": 7258785299071757854515412940486102150953114937402583770982399578634,
+        "0.880952380952": 15302304143989111152762221874538269399306566624794636057746680192796,
+        "0.904761904762": 26174993930507690129724853206447039761971758700306614309303531908730,
+        "0.928571428571": 34899991907343586839633137608596053015962344933742152412404709211640,
+        "0.952380952381": 34027492109659997168642309168381151690563286310398598602094591481349,
+        "0.97619047619": 21578409630516095765480488740924632779381596196838135698889253134514,
+        "1": 6679031552302601070267770324571910145999065489497518192513340255921
+      },
+      "risk_difference": 0.9285714285714286
+    }
+  },
+  "differences_against_banked_cohorts": {
+    "sham_vs_banked_sham_42": {
+      "attainable_maximum": 1.0476190476190477,
+      "attainable_minimum": -0.9523809523809523,
+      "comparison_point": 0.0,
+      "difference": 0.15873015873015872,
+      "interval_95": [
+        0.0,
+        0.40476190476190477
+      ],
+      "monte_carlo_resamples": 0,
+      "monte_carlo_standard_error": 0.0,
+      "ordered_resamples": 58163801237827257712484479917369850366748335827198385189991940913021159735296
+    },
+    "vs_pooled_42": {
+      "attainable_maximum": 0.11904761904761907,
+      "attainable_minimum": -1.880952380952381,
+      "comparison_point": 0.0,
+      "difference": -0.10317460317460317,
+      "interval_95": [
+        -0.4126984126984127,
+        0.15079365079365079
+      ],
+      "monte_carlo_resamples": 0,
+      "monte_carlo_standard_error": 0.0,
+      "ordered_resamples": 58163801237827257712484479917369850366748335827198385189991940913021159735296
+    },
+    "vs_replication_16xx": {
+      "attainable_maximum": 0.125,
+      "attainable_minimum": -1.875,
+      "comparison_point": 0.0,
+      "difference": -0.09722222222222222,
+      "interval_95": [
+        -0.4305555555555556,
+        0.2013888888888889
+      ],
+      "monte_carlo_resamples": 0,
+      "monte_carlo_standard_error": 0.0,
+      "ordered_resamples": 7146646609494406531041460224
+    },
+    "vs_stage_a": {
+      "attainable_maximum": 0.1428571428571429,
+      "attainable_minimum": -1.8571428571428572,
+      "comparison_point": 0.0,
+      "difference": -0.07936507936507936,
+      "interval_95": [
+        -0.4444444444444444,
+        0.31746031746031744
+      ],
+      "monte_carlo_resamples": 0,
+      "monte_carlo_standard_error": 0.0,
+      "ordered_resamples": 319057431772527
+    },
+    "vs_stage_b": {
+      "attainable_maximum": 0.10526315789473684,
+      "attainable_minimum": -1.8947368421052633,
+      "comparison_point": 0.0,
+      "difference": -0.11695906432748537,
+      "interval_95": [
+        -0.4444444444444444,
+        0.15789473684210525
+      ],
+      "monte_carlo_resamples": 0,
+      "monte_carlo_standard_error": 0.0,
+      "ordered_resamples": 766480310443130308591757025805731
+    }
+  },
+  "endpoint": "one continuation per arm; ICL accuracy >= 0.90 for 5 evals by step 10000",
+  "estimator_validation": {
+    "all_banked_figures_reproduced": true,
+    "banked": {
+      "pooled_42": {
+        "interval": [
+          0.7857142857142857,
+          0.9761904761904762
+        ],
+        "n": 42,
+        "rd": 0.8809523809523809
+      },
+      "replication_16xx": {
+        "interval": [
+          0.6875,
+          1.0
+        ],
+        "n": 16,
+        "rd": 0.875
+      },
+      "sham_normdir_42": {
+        "acquisitions": 0,
+        "interval": [
+          -0.11904761904761904,
+          0.0
+        ],
+        "n": 42,
+        "rd": -0.047619047619047616
+      },
+      "stage_a_140x": {
+        "interval": [
+          0.5714285714285714,
+          1.0
+        ],
+        "n": 7,
+        "rd": 0.8571428571428571
+      },
+      "stage_b_15xx": {
+        "interval": [
+          0.7368421052631579,
+          1.0
+        ],
+        "n": 19,
+        "rd": 0.8947368421052632
+      }
+    },
+    "banked_sham_acquisitions_of_42": 0,
+    "recomputed": {
+      "pooled_26": {
+        "interval_95": [
+          0.7692307692307693,
+          1.0
+        ],
+        "n": 26,
+        "risk_difference": 0.8846153846153846
+      },
+      "pooled_42": {
+        "interval_95": [
+          0.7857142857142857,
+          0.9761904761904762
+        ],
+        "n": 42,
+        "risk_difference": 0.8809523809523809
+      },
+      "replication_16xx": {
+        "interval_95": [
+          0.6875,
+          1.0
+        ],
+        "n": 16,
+        "risk_difference": 0.875
+      },
+      "sham_normdir_42": {
+        "interval_95": [
+          -0.11904761904761904,
+          0.0
+        ],
+        "n": 42,
+        "risk_difference": -0.047619047619047616
+      },
+      "stage_a_140x": {
+        "interval_95": [
+          0.5714285714285714,
+          1.0
+        ],
+        "n": 7,
+        "risk_difference": 0.8571428571428571
+      },
+      "stage_b_15xx": {
+        "interval_95": [
+          0.7368421052631579,
+          1.0
+        ],
+        "n": 19,
+        "risk_difference": 0.8947368421052632
+      },
+      "treatment_minus_sham_42": {
+        "interval_95": [
+          0.8333333333333334,
+          1.0
+        ],
+        "n": 42,
+        "risk_difference": 0.9285714285714286
+      }
+    },
+    "reproduces_pooled_26": true,
+    "reproduces_pooled_42": true,
+    "reproduces_replication_16xx": true,
+    "reproduces_sham_42": true,
+    "reproduces_stage_a": true,
+    "reproduces_stage_b": true
+  },
+  "horizon_realized": {
+    "acquisitions_after_absolute_step_2000": 0,
+    "acquisitions_in_this_cohort": 8,
+    "continuation_budget_updates": 9850,
+    "latest_absolute_event_step_in_the_three_panel_blocks": 1700,
+    "latest_absolute_event_step_in_this_cohort": 1400,
+    "latest_updates_after_endpoint": 1250
+  },
+  "independent_unit": "recipient parent",
+  "integrity": {
+    "deployment_replay_passed": true,
+    "deployments_complete_sha256": "8daf2d610727c16abf7d500ac0c244c716b9f70d5c9b01a9421afe34b14de444",
+    "endpoint_replay_passed": true,
+    "endpoints_complete_sha256": "b5c50008e9f7c020d987d230c8a97cbc94880470290fb030ed3c944240d07e26",
+    "known_answer_controls_all_match": true,
+    "predeployment_seal_sha256": "e409c62990caf4f708575e09ca70990c2161e4bfbc57af729d5b0cbb09613ac7",
+    "screen_census_sha256": "2f2522189b878045f8cbf36045358ed6e538eb4aa3e4a8c600c666e2116f7a56",
+    "screen_known_answer_all_match": true,
+    "screen_known_answer_sha256": "fb482100cc9d585fcd0982ba3625f397bb2a3c8cbb3ba88a71f6b054a1dccf12"
+  },
+  "parent_rows": [
+    {
+      "deployment_result_sha256": {
+        "baseline_w50": "f7e2ed58dd41f32f1d389f39fbf7a37b04fe646e6acd10a842e4760f8f8127c1",
+        "diversity_k10_w50": "5fc0c3114efced08ab6496458ada2fd0a14b0b3f6cfe143f3cc5b15a6fa047f3",
+        "sham_normdir_w50": "22f867b32abbb7a2c1f66e4095f0618e1e3a60f281da4b6f453efde77290d4d7"
+      },
+      "deployment_seed": 8707712029904551612,
+      "event_steps_absolute": {
+        "baseline_w50": null,
+        "diversity_k10_w50": 700,
+        "sham_normdir_w50": null
+      },
+      "outcomes": {
+        "baseline_w50": 0,
+        "diversity_k10_w50": 1,
+        "sham_normdir_w50": 0
+      },
+      "own_icl_acquired_at": null,
+      "paired_sham_minus_control": 0,
+      "paired_treatment_minus_control": 1,
+      "parent": "seed_1300",
+      "prospective_k_of_B": "0/16",
+      "prospective_q": 0.0,
+      "realization_class": "treatment_only",
+      "screen_source": "banked_viability_screen",
+      "sham_displacement": {
+        "normdir_seed": 7267540135382999121,
+        "ratio_to_treatment_displacement": 0.9999992924438795,
+        "realized_l2_from_baseline_endpoint": 0.9266411662101746,
+        "relative_deviation": 7.075561204716863e-07,
+        "target_l2_from_baseline_endpoint": 0.9266418218612671
+      }
+    },
+    {
+      "deployment_result_sha256": {
+        "baseline_w50": "52634a2a6938b87277be8560ba5e79a86ac786c1ffac1f1629830e487f412c94",
+        "diversity_k10_w50": "2202b9ff8486d3ac4627151f94b2e8f6041cabbf9ab19e8a0eae9135d6a6c918",
+        "sham_normdir_w50": "49d303afc95914b1c60caaebd423d7cb3b1c664a266b8c996d17a75054810f73"
+      },
+      "deployment_seed": 6712876344329808433,
+      "event_steps_absolute": {
+        "baseline_w50": null,
+        "diversity_k10_w50": null,
+        "sham_normdir_w50": null
+      },
+      "outcomes": {
+        "baseline_w50": 0,
+        "diversity_k10_w50": 0,
+        "sham_normdir_w50": 0
+      },
+      "own_icl_acquired_at": null,
+      "paired_sham_minus_control": 0,
+      "paired_treatment_minus_control": 0,
+      "parent": "seed_1301",
+      "prospective_k_of_B": "0/16",
+      "prospective_q": 0.0,
+      "realization_class": "neither",
+      "screen_source": "banked_viability_screen",
+      "sham_displacement": {
+        "normdir_seed": 3042652562892700409,
+        "ratio_to_treatment_displacement": 0.999999694577517,
+        "realized_l2_from_baseline_endpoint": 0.9757733941078186,
+        "relative_deviation": 3.054224829712737e-07,
+        "target_l2_from_baseline_endpoint": 0.9757736921310425
+      }
+    },
+    {
+      "deployment_result_sha256": {
+        "baseline_w50": "5ad87bb6ecdb06b6f6ade6a1324e22a22f2cd54fc58032fbe4a8966c323edbe6",
+        "diversity_k10_w50": "e58c0aa2a0636a9bff3b5894608267ef38ea52cf34c775b0ec7b641ec98405fe",
+        "sham_normdir_w50": "c8235a835282a5656dd490cfa9769e8f5c4f64c73d1d0f0f945dd3e803a4d751"
+      },
+      "deployment_seed": 1018025254561266804,
+      "event_steps_absolute": {
+        "baseline_w50": null,
+        "diversity_k10_w50": 1200,
+        "sham_normdir_w50": null
+      },
+      "outcomes": {
+        "baseline_w50": 0,
+        "diversity_k10_w50": 1,
+        "sham_normdir_w50": 0
+      },
+      "own_icl_acquired_at": null,
+      "paired_sham_minus_control": 0,
+      "paired_treatment_minus_control": 1,
+      "parent": "seed_1306",
+      "prospective_k_of_B": "0/16",
+      "prospective_q": 0.0,
+      "realization_class": "treatment_only",
+      "screen_source": "screened_in_this_lane",
+      "sham_displacement": {
+        "normdir_seed": 47127935728805928,
+        "ratio_to_treatment_displacement": 0.9999997762344418,
+        "realized_l2_from_baseline_endpoint": 1.065483570098877,
+        "relative_deviation": 2.237655581938114e-07,
+        "target_l2_from_baseline_endpoint": 1.065483808517456
+      }
+    },
+    {
+      "deployment_result_sha256": {
+        "baseline_w50": "7f81be052816d77f1382151c94c1d4d775f7350e4317d10069a3c910888edefe",
+        "diversity_k10_w50": "618400954cd74cea1c6411997c1026a849af792d9518b803fc91af3f3fe0b9f6",
+        "sham_normdir_w50": "34a42663efd4347d4e7ee73c77d3d105a3db9d059bf5cbf89aea5a65991a400d"
+      },
+      "deployment_seed": 56380641699276502,
+      "event_steps_absolute": {
+        "baseline_w50": null,
+        "diversity_k10_w50": null,
+        "sham_normdir_w50": null
+      },
+      "outcomes": {
+        "baseline_w50": 0,
+        "diversity_k10_w50": 0,
+        "sham_normdir_w50": 0
+      },
+      "own_icl_acquired_at": null,
+      "paired_sham_minus_control": 0,
+      "paired_treatment_minus_control": 0,
+      "parent": "seed_1307",
+      "prospective_k_of_B": "0/16",
+      "prospective_q": 0.0,
+      "realization_class": "neither",
+      "screen_source": "screened_in_this_lane",
+      "sham_displacement": {
+        "normdir_seed": 7145191672349511599,
+        "ratio_to_treatment_displacement": 1.0,
+        "realized_l2_from_baseline_endpoint": 1.0633928775787354,
+        "relative_deviation": 0.0,
+        "target_l2_from_baseline_endpoint": 1.0633928775787354
+      }
+    },
+    {
+      "deployment_result_sha256": {
+        "baseline_w50": "8cb5468230747cb413ca8877ad33e677fde73bace17541727716b05426fd6d21",
+        "diversity_k10_w50": "a7a35ff211cd3f8114767c6e3f61cb0de0a7b6becd05c09a3aa081ec42d8b61e",
+        "sham_normdir_w50": "c5890d2bcadebabf7189c899c7fa4236522ac108aacd79236f9147adf4b481a0"
+      },
+      "deployment_seed": 1414833367565006143,
+      "event_steps_absolute": {
+        "baseline_w50": null,
+        "diversity_k10_w50": 200,
+        "sham_normdir_w50": null
+      },
+      "outcomes": {
+        "baseline_w50": 0,
+        "diversity_k10_w50": 1,
+        "sham_normdir_w50": 0
+      },
+      "own_icl_acquired_at": null,
+      "paired_sham_minus_control": 0,
+      "paired_treatment_minus_control": 1,
+      "parent": "seed_1308",
+      "prospective_k_of_B": "0/16",
+      "prospective_q": 0.0,
+      "realization_class": "treatment_only",
+      "screen_source": "screened_in_this_lane",
+      "sham_displacement": {
+        "normdir_seed": 5954280575756999620,
+        "ratio_to_treatment_displacement": 1.0000001079310312,
+        "realized_l2_from_baseline_endpoint": 1.1044951677322388,
+        "relative_deviation": 1.0793103122352932e-07,
+        "target_l2_from_baseline_endpoint": 1.1044950485229492
+      }
+    },
+    {
+      "deployment_result_sha256": {
+        "baseline_w50": "2ba111fb4d923b6d34597a9a9fab78fcecb041aeba55625d58d6079df05470d6",
+        "diversity_k10_w50": "58bcc9edf90f19a746c0d9e290f8b3adef6999a05eb0ac88494dbf7ab10688f9",
+        "sham_normdir_w50": "1750d42e6f75a8a2d6ffbf315c37c9b2c340e50253f766396cdbf6fa1d0112ae"
+      },
+      "deployment_seed": 4782707548862762324,
+      "event_steps_absolute": {
+        "baseline_w50": null,
+        "diversity_k10_w50": 200,
+        "sham_normdir_w50": 1400
+      },
+      "outcomes": {
+        "baseline_w50": 0,
+        "diversity_k10_w50": 1,
+        "sham_normdir_w50": 1
+      },
+      "own_icl_acquired_at": null,
+      "paired_sham_minus_control": 1,
+      "paired_treatment_minus_control": 1,
+      "parent": "seed_1309",
+      "prospective_k_of_B": "0/16",
+      "prospective_q": 0.0,
+      "realization_class": "treatment_only",
+      "screen_source": "screened_in_this_lane",
+      "sham_displacement": {
+        "normdir_seed": 4124841598860498623,
+        "ratio_to_treatment_displacement": 1.0000000620213734,
+        "realized_l2_from_baseline_endpoint": 0.9610339999198914,
+        "relative_deviation": 6.202137337041336e-08,
+        "target_l2_from_baseline_endpoint": 0.9610339403152466
+      }
+    },
+    {
+      "deployment_result_sha256": {
+        "baseline_w50": "f5f21fc2c2e0edc7a4788215a70796e9a381b2e4e69877374d641a1450e06094",
+        "diversity_k10_w50": "f943ba9e657d975c57786affd47bafe93045ebd2c1a5f843cbbb92a78c11a4cd",
+        "sham_normdir_w50": "213fd89b2501eae1676a0c063d8459c244c2b5e7bc20e3e573aaaff9a1ea01d2"
+      },
+      "deployment_seed": 3180584495472116971,
+      "event_steps_absolute": {
+        "baseline_w50": null,
+        "diversity_k10_w50": 500,
+        "sham_normdir_w50": null
+      },
+      "outcomes": {
+        "baseline_w50": 0,
+        "diversity_k10_w50": 1,
+        "sham_normdir_w50": 0
+      },
+      "own_icl_acquired_at": null,
+      "paired_sham_minus_control": 0,
+      "paired_treatment_minus_control": 1,
+      "parent": "seed_1310",
+      "prospective_k_of_B": "0/16",
+      "prospective_q": 0.0,
+      "realization_class": "treatment_only",
+      "screen_source": "screened_in_this_lane",
+      "sham_displacement": {
+        "normdir_seed": 431032141416662440,
+        "ratio_to_treatment_displacement": 1.0000005471256264,
+        "realized_l2_from_baseline_endpoint": 1.0894148349761963,
+        "relative_deviation": 5.471256263600566e-07,
+        "target_l2_from_baseline_endpoint": 1.0894142389297485
+      }
+    },
+    {
+      "deployment_result_sha256": {
+        "baseline_w50": "adc5fe6af8fdf91a056027c2e9ff2358e1bc5e49cb5aa830583c97631b8957ac",
+        "diversity_k10_w50": "589625dda0bdd8ef6529449ac06548bb67d8e4539623f4e5f2686766e4db65b4",
+        "sham_normdir_w50": "99f323eca953d90045d76d637c60c3d1e1378e7b0aaf8bc103f1208aa10fd453"
+      },
+      "deployment_seed": 3527744817346812344,
+      "event_steps_absolute": {
+        "baseline_w50": null,
+        "diversity_k10_w50": 300,
+        "sham_normdir_w50": null
+      },
+      "outcomes": {
+        "baseline_w50": 0,
+        "diversity_k10_w50": 1,
+        "sham_normdir_w50": 0
+      },
+      "own_icl_acquired_at": null,
+      "paired_sham_minus_control": 0,
+      "paired_treatment_minus_control": 1,
+      "parent": "seed_1311",
+      "prospective_k_of_B": "0/16",
+      "prospective_q": 0.0,
+      "realization_class": "treatment_only",
+      "screen_source": "screened_in_this_lane",
+      "sham_displacement": {
+        "normdir_seed": 3882327420046128529,
+        "ratio_to_treatment_displacement": 0.9999998166319581,
+        "realized_l2_from_baseline_endpoint": 0.9751639366149902,
+        "relative_deviation": 1.8336804186169786e-07,
+        "target_l2_from_baseline_endpoint": 0.9751641154289246
+      }
+    },
+    {
+      "deployment_result_sha256": {
+        "baseline_w50": "edd9e78a579611366c23448792f06832e385add5bbb5e8f66d0df1717ebaf73e",
+        "diversity_k10_w50": "42406dae78a6eddfbdfd276021bde2e2a142343d70b9174b5b69169ce6487cbe",
+        "sham_normdir_w50": "5606f2b868498fe64ebd2626638ec5d8b439338f56241309b2d6252ac5e7f72b"
+      },
+      "deployment_seed": 1687879391084353846,
+      "event_steps_absolute": {
+        "baseline_w50": null,
+        "diversity_k10_w50": 200,
+        "sham_normdir_w50": null
+      },
+      "outcomes": {
+        "baseline_w50": 0,
+        "diversity_k10_w50": 1,
+        "sham_normdir_w50": 0
+      },
+      "own_icl_acquired_at": null,
+      "paired_sham_minus_control": 0,
+      "paired_treatment_minus_control": 1,
+      "parent": "seed_1312",
+      "prospective_k_of_B": "0/16",
+      "prospective_q": 0.0,
+      "realization_class": "treatment_only",
+      "screen_source": "screened_in_this_lane",
+      "sham_displacement": {
+        "normdir_seed": 5426377949019844890,
+        "ratio_to_treatment_displacement": 1.0000004583493374,
+        "realized_l2_from_baseline_endpoint": 1.0403361320495605,
+        "relative_deviation": 4.583493373733205e-07,
+        "target_l2_from_baseline_endpoint": 1.0403356552124023
+      }
+    }
+  ],
+  "plan_sha256": "a3a2040dfcd7afd5e3740705f65ec3bd4d5a01ea526992eb63f6539dfea04b24",
+  "primary": {
+    "contrast": "diversity_k10_w50 minus baseline_w50",
+    "independent_unit": "recipient parent",
+    "interval_95": [
+      0.4444444444444444,
+      1.0
+    ],
+    "interval_method": "exact parent-cluster percentile bootstrap, level 0.95",
+    "monte_carlo_resamples": 0,
+    "monte_carlo_standard_error": 0.0,
+    "n_independent_parents": 9,
+    "n_negative_parents": 0,
+    "n_positive_parents": 7,
+    "n_tied_parents": 2,
+    "one_sided_exact_sign_probability": 0.0078125,
+    "ordered_resamples": 387420489,
+    "resample_distribution_counts": {
+      "0": 512,
+      "0.111111111111": 16128,
+      "0.222222222222": 225792,
+      "0.333333333333": 1843968,
+      "0.444444444444": 9680832,
+      "0.555555555556": 33882912,
+      "0.666666666667": 79060128,
+      "0.777777777778": 118590192,
+      "0.888888888889": 103766418,
+      "1": 40353607
+    },
+    "risk_difference": 0.7777777777777778
+  },
+  "schema": "committor-freshcohort-results/1",
+  "screen_plan_sha256": "8ea4d0659adb0b3d0aefeaeb86fc0115879e70aa52aa77d4a8fdf35736a947c4",
+  "sham_arm": {
+    "contrast": "sham_normdir_w50 minus baseline_w50",
+    "independent_unit": "recipient parent",
+    "interval_95": [
+      0.0,
+      0.3333333333333333
+    ],
+    "interval_method": "exact parent-cluster percentile bootstrap, level 0.95",
+    "monte_carlo_resamples": 0,
+    "monte_carlo_standard_error": 0.0,
+    "n_independent_parents": 9,
+    "n_negative_parents": 0,
+    "n_positive_parents": 1,
+    "n_tied_parents": 8,
+    "one_sided_exact_sign_probability": 0.5,
+    "ordered_resamples": 387420489,
+    "resample_distribution_counts": {
+      "0": 134217728,
+      "0.111111111111": 150994944,
+      "0.222222222222": 75497472,
+      "0.333333333333": 22020096,
+      "0.444444444444": 4128768,
+      "0.555555555556": 516096,
+      "0.666666666667": 43008,
+      "0.777777777778": 2304,
+      "0.888888888889": 72,
+      "1": 1
+    },
+    "risk_difference": 0.1111111111111111
+  },
+  "sham_norm_match": {
+    "declared_tolerance": 0.0001,
+    "maximum_relative_deviation": 7.075561204716863e-07,
+    "ratio_to_treatment_displacement_max": 1.0000005471256264,
+    "ratio_to_treatment_displacement_median": 1.0,
+    "ratio_to_treatment_displacement_min": 0.9999992924438795,
+    "what_is_matched": "L2 displacement from baseline, set equal to the treatment's",
+    "what_is_removed": "the data intervention entirely",
+    "within_tolerance_on_every_parent": true
+  },
+  "treatment_minus_sham": {
+    "contrast": "diversity_k10_w50 minus sham_normdir_w50",
+    "independent_unit": "recipient parent",
+    "interval_95": [
+      0.3333333333333333,
+      1.0
+    ],
+    "interval_method": "exact parent-cluster percentile bootstrap, level 0.95",
+    "monte_carlo_resamples": 0,
+    "monte_carlo_standard_error": 0.0,
+    "n_independent_parents": 9,
+    "n_negative_parents": 0,
+    "n_positive_parents": 6,
+    "n_tied_parents": 3,
+    "one_sided_exact_sign_probability": 0.015625,
+    "ordered_resamples": 387420489,
+    "resample_distribution_counts": {
+      "0": 19683,
+      "0.111111111111": 354294,
+      "0.222222222222": 2834352,
+      "0.333333333333": 13226976,
+      "0.444444444444": 39680928,
+      "0.555555555556": 79361856,
+      "0.666666666667": 105815808,
+      "0.777777777778": 90699264,
+      "0.888888888889": 45349632,
+      "1": 10077696
+    },
+    "risk_difference": 0.6666666666666666
+  }
+}

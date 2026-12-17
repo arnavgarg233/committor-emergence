@@ -1,0 +1,87 @@
+{
+  "schema": "committor-iclr2027-frontier-protocol/1",
+  "polypythias_split": {
+    "artifact": "released/polypythias_blimp_committor_data.csv",
+    "unit": "one released reseeded run, keyed by (size, seed)",
+    "trajectory": "rows sorted by increasing step; accuracy column blimp_acc",
+    "acquisition_rule": "sustained crossing: the first step whose accuracy is at least theta and whose accuracy stays at least theta at every later logged step; a run with no such step never acquires within released training",
+    "threshold_grid": [
+      0.68,
+      0.7,
+      0.72,
+      0.74,
+      0.75,
+      0.76,
+      0.78,
+      0.8
+    ],
+    "eligibility": "a (size, theta) pair is eligible when the size has at least eight seeds and the acquiring fraction is strictly between zero and one",
+    "selection": "per size take the eligible theta whose acquiring fraction is closest to one half; ties in that distance are broken by the smaller theta",
+    "plateau": "median of the last five logged accuracies",
+    "tail_slope": "ordinary least squares slope of accuracy on step over the last six logged checkpoints, reported per one thousand steps",
+    "flat_tail_bar": 0.002,
+    "prior_reconstruction": {
+      "stats_artifact": "released/polypythias_committor_stats.json",
+      "rule": "earlier crossing criterion: at the last logged checkpoint strictly before the size's median onset step, count seeds whose accuracy is at least the deposited absolute headline bar",
+      "published_counts": [
+        8,
+        4,
+        7,
+        8
+      ]
+    },
+    "scope": "observational seed ensemble over released runs, not a checkpoint-conditioned branched committor; never means through the end of released training; the per-size threshold is selected from the grid by the rule above and is therefore data dependent"
+  },
+  "icl_diversity_control": {
+    "artifact": "core/cohort_stats.json",
+    "selector": "patches.p8.recipients",
+    "unit": "one in-context-learning recipient parent checkpoint",
+    "pair": "strict pre-specified primary matched pair: the diversity_k10_w50 arm against the baseline_w50 arm, both read as committor estimates over sixteen branches",
+    "win_rule": "a recipient is a win when the diversity committor strictly exceeds the baseline committor, a loss when it is strictly below, and a tie otherwise",
+    "primary_test": "one-sided exact sign probability over the non-tied recipients under a fair-sign null",
+    "conservative_test": "one-sided exact sign probability over all complete recipients with ties counted against the intervention",
+    "scope": "a lift in the committor of the treated parent, not a natural acquisition rate; the incomplete recipient directory is excluded before the test and its exclusion is reported"
+  },
+  "modadd_field_gap": {
+    "artifacts": [
+      "core/modadd_field_cache.json",
+      "core/prior_cohort_prospective_analysis.json"
+    ],
+    "unit": "one modular-addition state; the sixteen initialization seeds 400 to 415 each contribute a primary state and one sibling state",
+    "field": "the six cheap panel observables and the seven 2026 competitor observables declared in the cache metadata, thirteen in total",
+    "metric_orientation": "free, that is max(auc, 1 - auc) recomputed inside every resample, which is the multiplicity-honest choice for the field",
+    "committor_orientation": "fixed, higher committor predicts acquisition",
+    "resampling": "paired cluster bootstrap; whole initialization clusters are resampled with replacement and the committor and the field maximum are scored on the identical resampled index set",
+    "n_boot": 20000,
+    "seed": 20260716,
+    "generator": "numpy.random.default_rng(seed).integers",
+    "interval": "linear-interpolation percentiles at 2.5 and 97.5 of the resampled gap distribution, rounded to four decimals",
+    "scope": "pooled modular addition only; the replication half alone is an exact tie because a cheap panel observable also separates it perfectly"
+  },
+  "commitment_time": {
+    "artifact": "core/x22_qt_trajectories.csv",
+    "cohort": "system modadd, cohort prior_cohort",
+    "grid": [
+      500,
+      2500,
+      5000,
+      10000
+    ],
+    "seal_rule": "a parent is sealed at grid time t when the Jeffreys 95 percent interval of its committor excludes one half at t and at every later grid time, on the side matching the parent's recorded fate label",
+    "headline_time": 2500,
+    "normalizer": "the parent's own recorded capability-event step",
+    "lead": "the recorded capability-event step minus the headline time",
+    "scope": "six branched parents from one modular-addition cohort, of which two are labelled acquirers; the percentage statement rests on those two parents and is reported next to the reversals in the same cohort"
+  },
+  "icl_replication": {
+    "artifacts": [
+      "core/icl_mps_full_prospective_analysis.json",
+      "core/icl_mps_replication_prospective_analysis.json"
+    ],
+    "unit": "one in-context-learning parent checkpoint",
+    "recompute": "AUC by the tie-corrected rank-sum identity and the Brier score directly from the per-state committor and outcome fields, never from the stored analysis block",
+    "sharpening_bar": "the committor Brier must be below the Brier of the cohort's own base-rate forecast",
+    "independence": "the two cohorts use disjoint initialization-seed blocks and are compared only after both are scored",
+    "scope": "two prospective cohorts of twenty-four parents each under the reset protocol at branch horizon 9900"
+  }
+}

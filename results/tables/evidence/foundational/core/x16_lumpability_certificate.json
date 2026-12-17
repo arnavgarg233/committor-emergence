@@ -1,0 +1,70 @@
+{
+  "decision": {
+    "alpha_tail": 1e-06,
+    "auc_min": 0.99,
+    "non_lumpable_certified": true
+  },
+  "finite_horizon_note": "finite horizon gives a lower bound on absorption",
+  "grok_fraction": 0.59375,
+  "lumpable_markov_null_tail": {
+    "P_conservative_max": 1.3692837115683213e-15,
+    "P_poisson_binomial": 2.0285005580811772e-22,
+    "P_pooled": 2.494965710019189e-22,
+    "conservative_max_p": 0.06108603283717611,
+    "n": 32,
+    "observed_groks": 19,
+    "pooled_p": 0.02636465609892311
+  },
+  "n_anchors": 32,
+  "n_grok": 19,
+  "provenance": {
+    "anchor_step": 10000,
+    "input_sha256": "35821cc55bf1d2d0b3e794dd259b1eb4a460abf790ac58d5dff22324cfbacccd",
+    "n_anchors": 32
+  },
+  "q_msm": {
+    "max": 0.06108603283717611,
+    "mean": 0.02636465609892311,
+    "min": 0.02524461168801172,
+    "n_distinct_values": 2
+  },
+  "robustness_loto": {
+    "P_conservative_max": 0.0018797683571735943,
+    "P_poisson_binomial": 6.3730285803749375e-18,
+    "P_pooled": 4.051795849014454e-15,
+    "available": true,
+    "max_p": 0.32912418813564015,
+    "pooled_p": 0.06484332452634668
+  },
+  "robustness_sibling_collapse": {
+    "P_poisson_binomial": 1.027749511208588e-16,
+    "inits_with_any_grok": 14,
+    "n_independent_inits": 16,
+    "per_init_null_p_max": 0.0847885513466522,
+    "per_init_null_p_mean": 0.05203547160611415
+  },
+  "within_microstate_information": {
+    "mi_fate_microstate_all_bits": 0.03319106872105887,
+    "mi_fate_microstate_mixed_bits": 0.009489437113984506,
+    "mixed_microstates": [
+      {
+        "doom": 8,
+        "grok": 9,
+        "microstate": 3,
+        "n": 17
+      },
+      {
+        "doom": 5,
+        "grok": 9,
+        "microstate": 5,
+        "n": 14
+      }
+    ],
+    "n_mixed_microstates": 2,
+    "within_cell_committor_auc": 1.0,
+    "within_cell_concordant": 117,
+    "within_cell_discordant": 0,
+    "within_cell_pairs": 117,
+    "within_cell_ties": 0
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schema": "committor-iclr2027-carry-reset-protocol/1",
+  "title": "Eight-state carry-full versus reset-full optimizer protocol validation",
+  "source_revision": "submission-v1",
+  "source_prediction_sidecar": "runs/icl_prospective/mps_replication/predictions.json",
+  "source_prediction_sidecar_sha256": "f1766bc535d30a2b9e7bd685a0b3150b65ae50c8d3babdbf931138c35f3b05aa",
+  "selection": {
+    "rule": "Use every state in the 24-state replication sidecar whose original reset-protocol committor estimate is strictly between zero and one.",
+    "selection_outcome": "original reset-protocol q_hat only; no carry-full or reset-full endpoint outcome enters selection",
+    "required_parent_count": 8,
+    "parent_step": 100,
+    "parents": [
+      {
+        "parent_id": "seed_1500",
+        "selection_q_hat": 0.4375,
+        "source_file_sha256": "c12dacbc268b95ac32fbb71ca57868e8e115bf0a4ec7922ec4b22ff73fc2cb8b",
+        "source_checkpoint_sha256": "d2e9ab2a22a5bf4417ae7aaf4927a3dcb78fc92ddfd7c046b34e58cbee96f0c3",
+        "endpoint_namespace": "X28"
+      },
+      {
+        "parent_id": "seed_1505",
+        "selection_q_hat": 0.125,
+        "source_file_sha256": "49a8b83b1dc225ed50217525344a20e8187c832053966f165643dcaa8ac23966",
+        "source_checkpoint_sha256": "5b3906f61f760f52412d7585965d75ab973ea019ccabd2e6e4f4caa0e788bb64",
+        "endpoint_namespace": "X28B"
+      },
+      {
+        "parent_id": "seed_1506",
+        "selection_q_hat": 0.625,
+        "source_file_sha256": "18e6b5ee9882824a6a55b87b4b941130eb3adf43cdec9c8d7fcf64c8d6464408",
+        "source_checkpoint_sha256": "eb0b51641fec62545fe43fec842c55194bfdfcee9c7455d8c5fece6109d01027",
+        "endpoint_namespace": "X28B"
+      },
+      {
+        "parent_id": "seed_1507",
+        "selection_q_hat": 0.0625,
+        "source_file_sha256": "27229953a77cab601587ddce9a08a334ce1c56eb2dc58c9585ac872ecb37a108",
+        "source_checkpoint_sha256": "a6043e419dfe984856c679e373a953c315d771f92b315f393bdf2eeabc8fad79",
+        "endpoint_namespace": "X28B"
+      },
+      {
+        "parent_id": "seed_1512",
+        "selection_q_hat": 0.0625,
+        "source_file_sha256": "4dd1631a509e48727b3942854144388513cd06e1d5f78b050955430b983e04c5",
+        "source_checkpoint_sha256": "9a24fe897492d508a55f83b70c713775798140549adc878e11b2640901579a16",
+        "endpoint_namespace": "X28B"
+      },
+      {
+        "parent_id": "seed_1513",
+        "selection_q_hat": 0.0625,
+        "source_file_sha256": "ac9cd27a44480724c6cb8a229171b2797141d26a02034bd73ce238a7bbe63945",
+        "source_checkpoint_sha256": "0b4bf302d93cfde63e033502f7c465932d076174434ce6a16906be9d187270bb",
+        "endpoint_namespace": "X28B"
+      },
+      {
+        "parent_id": "seed_1514",
+        "selection_q_hat": 0.0625,
+        "source_file_sha256": "80effc8d6b5dd27570bf1dc77d8492f48f975356a4b45593562bc45cb5c35076",
+        "source_checkpoint_sha256": "2f03a3631333a0cfea2f4dc8f0e709d8b7e9cbd76f70dbf270af3ab370a2b123",
+        "endpoint_namespace": "X28B"
+      },
+      {
+        "parent_id": "seed_1523",
+        "selection_q_hat": 0.6875,
+        "source_file_sha256": "50dc71b9adaf93158a23b0717ce97148e741fc8d87bcbc762ddc2b78465e1091",
+        "source_checkpoint_sha256": "a0a0abe7122e7e49178d07bf0a14d0b79946d5f3bb6fa617d6f01fad1024d839",
+        "endpoint_namespace": "X28B"
+      }
+    ]
+  },
+  "design": {
+    "arms": [
+      "carry_full",
+      "reset_full"
+    ],
+    "carry_full": "Keep exp_avg, exp_avg_sq, and Adam step from the source checkpoint.",
+    "reset_full": "Zero exp_avg, exp_avg_sq, and Adam step while preserving model, sampler, RNG, top-level step, and optimizer hyperparameters.",
+    "branch_protocol": "carry",
+    "branches_per_arm": 16,
+    "horizon": 9900,
+    "parent_unit": "one independently trained state",
+    "pairing": "Pair arms at the parent level. Branch streams are independent across endpoint checkpoints because checkpoint identity determines disjoint seed blocks; branch rows are not headline units.",
+    "source_manifests": [
+      {
+        "path": "runs/icl_moment_decomp/manifest.json",
+        "sha256": "e35ee3f48a564cd6f9dd1465e3f46fffc4241f745c24b8d28cf092ab40e76921"
+      },
+      {
+        "path": "analysis/x28b_moment_cube/manifest.json",
+        "sha256": "158e1bb5a390fcac5922d4d06740f8dcee08a97dc3ef93e629b2cf80f6842e26"
+      },
+      {
+        "path": "analysis/x28b_moment_cube_replication/manifest.json",
+        "sha256": "4e12fd54a962c94fb526462994c00f2b217a2b07eeccc3e3088972b1f95b0c7c"
+      }
+    ]
+  },
+  "analysis": {
+    "parent_effect": "q_hat(carry_full) minus q_hat(reset_full)",
+    "positive_rule": "A strictly positive parent effect is positive. A tie or negative effect is a failure.",
+    "test": "one-sided exact sign test over the eight fixed parent effects under a fair-sign null",
+    "descriptive_outputs": [
+      "per-parent endpoint counts and rate difference",
+      "mean and median parent effect",
+      "positive, tied, and negative parent counts"
+    ],
+    "parent_sign_test": {
+      "required_complete_parents": 8,
+      "min_positive_parents": 7,
+      "max_one_sided_sign_p": 0.05,
+      "unit": "parent"
+    }
+  }
+}

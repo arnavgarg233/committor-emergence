@@ -1,0 +1,24 @@
+{
+ "n_parents": 42,
+ "arm_rates": {
+  "ordinary_training": 0.047619047619047616,
+  "aligned_pulse": 0.9285714285714286,
+  "familiar_deranged_r0": 0.40476190476190477,
+  "familiar_deranged_r1": 0.5476190476190477,
+  "familiar_deranged_r2": 0.35714285714285715,
+  "familiar_deranged_r3": 0.5,
+  "novel_deranged_r1": 0.5,
+  "novel_deranged_r2": 0.4523809523809524,
+  "novel_deranged_r3": 0.38095238095238093,
+  "random_change_same_size": 0.0,
+  "familiar_replay": 0.07142857142857142,
+  "novel_shuffle": 0.5
+ },
+ "source_arm_names": {
+  "aligned_pulse": "diversity_k10_w50",
+  "ordinary_training": "baseline_w50",
+  "random_change_same_size": "sham_normdir_w50",
+  "familiar_replay": "sham_replay_k10_w50",
+  "novel_shuffle": "sham_shuffle_k10_w50"
+ }
+}

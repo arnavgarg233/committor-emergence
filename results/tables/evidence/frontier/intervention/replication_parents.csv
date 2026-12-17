@@ -1,0 +1,17 @@
+parent,forecast_q,treatment_outcome,control_outcome
+seed_1600,0.0,1,0
+seed_1602,0.0,1,0
+seed_1603,0.0,1,0
+seed_1604,0.0,1,0
+seed_1605,0.0,1,0
+seed_1606,0.0,1,0
+seed_1607,0.0,1,0
+seed_1608,0.0,1,0
+seed_1612,0.0625,1,1
+seed_1613,0.0,1,0
+seed_1615,0.0,1,0
+seed_1619,0.0,0,0
+seed_1620,0.0,1,0
+seed_1621,0.0,1,0
+seed_1622,0.0,1,0
+seed_1623,0.0,1,0

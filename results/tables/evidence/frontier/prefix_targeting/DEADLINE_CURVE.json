@@ -1,0 +1,39 @@
+{
+ "acquired_by_deadline": {
+  "1000": {
+   "committor_100": 60,
+   "wait_2600": 13,
+   "untreated": 13
+  },
+  "2000": {
+   "committor_100": 63,
+   "wait_2600": 16,
+   "untreated": 16
+  },
+  "2600": {
+   "committor_100": 63,
+   "wait_2600": 16,
+   "untreated": 16
+  },
+  "3000": {
+   "committor_100": 63,
+   "wait_2600": 69,
+   "untreated": 16
+  },
+  "4000": {
+   "committor_100": 63,
+   "wait_2600": 69,
+   "untreated": 16
+  },
+  "5000": {
+   "committor_100": 63,
+   "wait_2600": 69,
+   "untreated": 16
+  },
+  "10000": {
+   "committor_100": 63,
+   "wait_2600": 69,
+   "untreated": 16
+  }
+ }
+}

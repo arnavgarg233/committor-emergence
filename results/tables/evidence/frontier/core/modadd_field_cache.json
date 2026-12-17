@@ -1,0 +1,664 @@
+{
+ "meta": {
+  "cheap_panel": [
+   "weight_norm_global",
+   "embed_conc_top5",
+   "embed_ipr",
+   "embed_eff_nfreq",
+   "restricted_loss",
+   "excluded_loss"
+  ],
+  "ckpt": "ckpt_0010000.pt",
+  "competitors": [
+   "ildr_inter_intra",
+   "ildr_fisher_trace",
+   "commutator_defect",
+   "commutator_defect_normalized",
+   "wang_spectral_entropy",
+   "wang_spectral_residual",
+   "hessian_top_eig"
+  ]
+ },
+ "states": {
+  "seed_400": {
+   "grok_event_step": null,
+   "metrics": {
+    "commutator_defect": 0.3521827386622987,
+    "commutator_defect_normalized": 83.54384491059521,
+    "embed_conc_top5": 0.14407975560905822,
+    "embed_eff_nfreq": 52.24194815520043,
+    "embed_ipr": 0.01914170576160749,
+    "excluded_loss": 0.2143261879682541,
+    "hessian_top_eig": 16.40235510594448,
+    "ildr_fisher_trace": 0.2591551636142189,
+    "ildr_inter_intra": 0.7314338794162257,
+    "restricted_loss": 4.448907852172852,
+    "wang_spectral_entropy": 0.7321782997359587,
+    "wang_spectral_residual": 0.926805796948122,
+    "weight_norm_global": 82.18214515289036
+   },
+   "outcome": 0,
+   "q_hat": 0.0
+  },
+  "seed_400_sib9000": {
+   "grok_event_step": 32800,
+   "metrics": {
+    "commutator_defect": 20.014053216707275,
+    "commutator_defect_normalized": 64.10872014350808,
+    "embed_conc_top5": 0.16131807285724753,
+    "embed_eff_nfreq": 50.565734073677284,
+    "embed_ipr": 0.01977623816442456,
+    "excluded_loss": 0.2868882417678833,
+    "hessian_top_eig": 78.88928332664364,
+    "ildr_fisher_trace": 0.24733257402356137,
+    "ildr_inter_intra": 0.714367215229197,
+    "restricted_loss": 4.6472086906433105,
+    "wang_spectral_entropy": 0.7392225729869439,
+    "wang_spectral_residual": 0.9388186176123015,
+    "weight_norm_global": 79.59091404862777
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_401": {
+   "grok_event_step": null,
+   "metrics": {
+    "commutator_defect": 0.5948167623712357,
+    "commutator_defect_normalized": 124.73094889727693,
+    "embed_conc_top5": 0.14443829871641,
+    "embed_eff_nfreq": 51.85725013212284,
+    "embed_ipr": 0.019283706664973206,
+    "excluded_loss": 0.20343254506587982,
+    "hessian_top_eig": 19.70739397249963,
+    "ildr_fisher_trace": 0.24772493677331098,
+    "ildr_inter_intra": 0.7141648491796441,
+    "restricted_loss": 4.33556604385376,
+    "wang_spectral_entropy": 0.7452364675313136,
+    "wang_spectral_residual": 0.9338356712300054,
+    "weight_norm_global": 76.84350950974076
+   },
+   "outcome": 0,
+   "q_hat": 0.0
+  },
+  "seed_401_sib9000": {
+   "grok_event_step": null,
+   "metrics": {
+    "commutator_defect": 1.2726802222980633,
+    "commutator_defect_normalized": 64.33887722195725,
+    "embed_conc_top5": 0.14771465883037813,
+    "embed_eff_nfreq": 51.54208814644427,
+    "embed_ipr": 0.019401619840444646,
+    "excluded_loss": 0.23597294092178345,
+    "hessian_top_eig": 24.64139595376946,
+    "ildr_fisher_trace": 0.2503101787640946,
+    "ildr_inter_intra": 0.7197399201332548,
+    "restricted_loss": 4.5980448722839355,
+    "wang_spectral_entropy": 0.7405465050411043,
+    "wang_spectral_residual": 0.9373173899267867,
+    "weight_norm_global": 79.04573610154165
+   },
+   "outcome": 0,
+   "q_hat": 0.0
+  },
+  "seed_402": {
+   "grok_event_step": null,
+   "metrics": {
+    "commutator_defect": 0.6093024011351498,
+    "commutator_defect_normalized": 156.76885865579595,
+    "embed_conc_top5": 0.16225909469241365,
+    "embed_eff_nfreq": 49.99539879737636,
+    "embed_ipr": 0.020001840650433568,
+    "excluded_loss": 0.2911679744720459,
+    "hessian_top_eig": 21.00719907063103,
+    "ildr_fisher_trace": 0.2618945730799138,
+    "ildr_inter_intra": 0.7360159910407559,
+    "restricted_loss": 4.1402764320373535,
+    "wang_spectral_entropy": 0.7407452155261199,
+    "wang_spectral_residual": 0.9333294488097068,
+    "weight_norm_global": 77.60445703112788
+   },
+   "outcome": 0,
+   "q_hat": 0.0
+  },
+  "seed_402_sib9000": {
+   "grok_event_step": 28200,
+   "metrics": {
+    "commutator_defect": 16.644974454145174,
+    "commutator_defect_normalized": 42.4856678934299,
+    "embed_conc_top5": 0.21812780306347837,
+    "embed_eff_nfreq": 39.999518152148475,
+    "embed_ipr": 0.025000301158535018,
+    "excluded_loss": 0.8640623688697815,
+    "hessian_top_eig": 58.809296486506355,
+    "ildr_fisher_trace": 0.30113014938638527,
+    "ildr_inter_intra": 0.7828341796186241,
+    "restricted_loss": 3.539198398590088,
+    "wang_spectral_entropy": 0.7385685630314982,
+    "wang_spectral_residual": 0.9291451361702938,
+    "weight_norm_global": 79.93944387166853
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_403": {
+   "grok_event_step": 54200,
+   "metrics": {
+    "commutator_defect": 0.07218910652670807,
+    "commutator_defect_normalized": 45.93655858452022,
+    "embed_conc_top5": 0.14913806281977954,
+    "embed_eff_nfreq": 52.33834676426284,
+    "embed_ipr": 0.019106449894263956,
+    "excluded_loss": 0.18906980752944946,
+    "hessian_top_eig": 10.673703462563026,
+    "ildr_fisher_trace": 0.24607076723606153,
+    "ildr_inter_intra": 0.7145937073856908,
+    "restricted_loss": 4.455714225769043,
+    "wang_spectral_entropy": 0.7441604261971415,
+    "wang_spectral_residual": 0.9323454068995316,
+    "weight_norm_global": 80.15896809120377
+   },
+   "outcome": 1,
+   "q_hat": 0.9375
+  },
+  "seed_403_sib9000": {
+   "grok_event_step": 39000,
+   "metrics": {
+    "commutator_defect": 16.060214027058727,
+    "commutator_defect_normalized": 51.30665845114026,
+    "embed_conc_top5": 0.16286371949181486,
+    "embed_eff_nfreq": 49.32636969283611,
+    "embed_ipr": 0.020273131921671392,
+    "excluded_loss": 0.41981032490730286,
+    "hessian_top_eig": 100.62126972249825,
+    "ildr_fisher_trace": 0.25535771906345095,
+    "ildr_inter_intra": 0.7256567129818059,
+    "restricted_loss": 4.307817459106445,
+    "wang_spectral_entropy": 0.7388363762285952,
+    "wang_spectral_residual": 0.935002136291508,
+    "weight_norm_global": 79.09208565934911
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_404": {
+   "grok_event_step": 38700,
+   "metrics": {
+    "commutator_defect": 0.32494150641659414,
+    "commutator_defect_normalized": 56.23343453895491,
+    "embed_conc_top5": 0.14949484496629667,
+    "embed_eff_nfreq": 51.41869612707939,
+    "embed_ipr": 0.01944817887891473,
+    "excluded_loss": 0.23646040260791779,
+    "hessian_top_eig": 24.030871998051225,
+    "ildr_fisher_trace": 0.2521187264347004,
+    "ildr_inter_intra": 0.7224691169054048,
+    "restricted_loss": 4.27533483505249,
+    "wang_spectral_entropy": 0.7422338137908118,
+    "wang_spectral_residual": 0.931656757897728,
+    "weight_norm_global": 76.64191621605661
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_404_sib9000": {
+   "grok_event_step": null,
+   "metrics": {
+    "commutator_defect": 0.20147067192443335,
+    "commutator_defect_normalized": 75.99627478959869,
+    "embed_conc_top5": 0.1268500625097052,
+    "embed_eff_nfreq": 53.34985782580521,
+    "embed_ipr": 0.018744192407506327,
+    "excluded_loss": 0.18612709641456604,
+    "hessian_top_eig": 19.249734693984465,
+    "ildr_fisher_trace": 0.2476541342819478,
+    "ildr_inter_intra": 0.7164059844642688,
+    "restricted_loss": 4.475148677825928,
+    "wang_spectral_entropy": 0.7385318823842,
+    "wang_spectral_residual": 0.9297357369290906,
+    "weight_norm_global": 79.15207836647362
+   },
+   "outcome": 0,
+   "q_hat": 0.0
+  },
+  "seed_405": {
+   "grok_event_step": 67300,
+   "metrics": {
+    "commutator_defect": 0.8713343145479943,
+    "commutator_defect_normalized": 99.84827719840226,
+    "embed_conc_top5": 0.14524864054677192,
+    "embed_eff_nfreq": 51.98161473329222,
+    "embed_ipr": 0.01923757092061895,
+    "excluded_loss": 0.2665289342403412,
+    "hessian_top_eig": 25.670819964780094,
+    "ildr_fisher_trace": 0.24994741303092297,
+    "ildr_inter_intra": 0.7189473631776783,
+    "restricted_loss": 4.4032111167907715,
+    "wang_spectral_entropy": 0.7414247398566214,
+    "wang_spectral_residual": 0.9379867149651401,
+    "weight_norm_global": 82.18067800315637
+   },
+   "outcome": 0,
+   "q_hat": 0.0
+  },
+  "seed_405_sib9000": {
+   "grok_event_step": 35700,
+   "metrics": {
+    "commutator_defect": 0.15666696528372864,
+    "commutator_defect_normalized": 100.13793613336703,
+    "embed_conc_top5": 0.15244830797281872,
+    "embed_eff_nfreq": 50.69837898309981,
+    "embed_ipr": 0.019724496523515038,
+    "excluded_loss": 0.266271710395813,
+    "hessian_top_eig": 10.427824654600045,
+    "ildr_fisher_trace": 0.25007468601741784,
+    "ildr_inter_intra": 0.718587772093401,
+    "restricted_loss": 4.460292816162109,
+    "wang_spectral_entropy": 0.7425419447878038,
+    "wang_spectral_residual": 0.9338582460474117,
+    "weight_norm_global": 83.74090894554737
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_406": {
+   "grok_event_step": null,
+   "metrics": {
+    "commutator_defect": 0.19193213742967438,
+    "commutator_defect_normalized": 133.92555993705489,
+    "embed_conc_top5": 0.15212759998644673,
+    "embed_eff_nfreq": 50.992596154995525,
+    "embed_ipr": 0.019610690088428345,
+    "excluded_loss": 0.17753539979457855,
+    "hessian_top_eig": 12.67846635911701,
+    "ildr_fisher_trace": 0.24858673168985873,
+    "ildr_inter_intra": 0.7173391690450678,
+    "restricted_loss": 4.449531555175781,
+    "wang_spectral_entropy": 0.7447170045699872,
+    "wang_spectral_residual": 0.9420394436350319,
+    "weight_norm_global": 77.69731907985825
+   },
+   "outcome": 0,
+   "q_hat": 0.0
+  },
+  "seed_406_sib9000": {
+   "grok_event_step": 39700,
+   "metrics": {
+    "commutator_defect": 0.27309295335201467,
+    "commutator_defect_normalized": 165.26307971188928,
+    "embed_conc_top5": 0.17558366153852015,
+    "embed_eff_nfreq": 48.385877441446326,
+    "embed_ipr": 0.02066718747035516,
+    "excluded_loss": 0.2751563489437103,
+    "hessian_top_eig": 12.608463337622197,
+    "ildr_fisher_trace": 0.2560603738597164,
+    "ildr_inter_intra": 0.7268683816176363,
+    "restricted_loss": 4.102328777313232,
+    "wang_spectral_entropy": 0.7430668916847832,
+    "wang_spectral_residual": 0.9382162220627617,
+    "weight_norm_global": 78.1824210645162
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_407": {
+   "grok_event_step": 39700,
+   "metrics": {
+    "commutator_defect": 41.90367748404587,
+    "commutator_defect_normalized": 39.24411884311232,
+    "embed_conc_top5": 0.163560296696332,
+    "embed_eff_nfreq": 50.34132744788413,
+    "embed_ipr": 0.0198643947368144,
+    "excluded_loss": 0.4024166166782379,
+    "hessian_top_eig": 130.289764492205,
+    "ildr_fisher_trace": 0.24768260297694797,
+    "ildr_inter_intra": 0.7156352090530769,
+    "restricted_loss": 4.412003993988037,
+    "wang_spectral_entropy": 0.7448191796263498,
+    "wang_spectral_residual": 0.9360045437790798,
+    "weight_norm_global": 80.10878737770581
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_407_sib9000": {
+   "grok_event_step": 52200,
+   "metrics": {
+    "commutator_defect": 0.7475144968347783,
+    "commutator_defect_normalized": 225.44482596766488,
+    "embed_conc_top5": 0.15803799181036451,
+    "embed_eff_nfreq": 50.674387256481715,
+    "embed_ipr": 0.01973383506225013,
+    "excluded_loss": 0.25898444652557373,
+    "hessian_top_eig": 18.02673993791177,
+    "ildr_fisher_trace": 0.2525704077703755,
+    "ildr_inter_intra": 0.7239383808291031,
+    "restricted_loss": 4.11220121383667,
+    "wang_spectral_entropy": 0.7400544729499545,
+    "wang_spectral_residual": 0.9329848996514496,
+    "weight_norm_global": 77.96213127363907
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_408": {
+   "grok_event_step": 63900,
+   "metrics": {
+    "commutator_defect": 0.14697143224642592,
+    "commutator_defect_normalized": 103.28398816601549,
+    "embed_conc_top5": 0.17134706383447854,
+    "embed_eff_nfreq": 48.69892804263934,
+    "embed_ipr": 0.020534332893825294,
+    "excluded_loss": 0.28018105030059814,
+    "hessian_top_eig": 14.155366833578228,
+    "ildr_fisher_trace": 0.2610214886488552,
+    "ildr_inter_intra": 0.7320034167192239,
+    "restricted_loss": 4.100576400756836,
+    "wang_spectral_entropy": 0.7398350691371862,
+    "wang_spectral_residual": 0.9351553928999053,
+    "weight_norm_global": 78.63935939202364
+   },
+   "outcome": 0,
+   "q_hat": 0.0625
+  },
+  "seed_408_sib9000": {
+   "grok_event_step": 26800,
+   "metrics": {
+    "commutator_defect": 5.030411034809349,
+    "commutator_defect_normalized": 40.74941834571641,
+    "embed_conc_top5": 0.17962245605113222,
+    "embed_eff_nfreq": 48.49801363946596,
+    "embed_ipr": 0.020619401186902128,
+    "excluded_loss": 0.37286263704299927,
+    "hessian_top_eig": 46.58564924108941,
+    "ildr_fisher_trace": 0.2624729471157602,
+    "ildr_inter_intra": 0.7354562206975027,
+    "restricted_loss": 4.126539707183838,
+    "wang_spectral_entropy": 0.7394420477399292,
+    "wang_spectral_residual": 0.9391560925682726,
+    "weight_norm_global": 77.70231813596861
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_409": {
+   "grok_event_step": 65000,
+   "metrics": {
+    "commutator_defect": 0.7182155933956267,
+    "commutator_defect_normalized": 31.559443328702827,
+    "embed_conc_top5": 0.1927998165640381,
+    "embed_eff_nfreq": 40.38031136401655,
+    "embed_ipr": 0.02476454406171602,
+    "excluded_loss": 0.7366917729377747,
+    "hessian_top_eig": 31.248753812580617,
+    "ildr_fisher_trace": 0.33573088459206646,
+    "ildr_inter_intra": 0.8247904213457226,
+    "restricted_loss": 3.457794427871704,
+    "wang_spectral_entropy": 0.7282486180792058,
+    "wang_spectral_residual": 0.9119747706502775,
+    "weight_norm_global": 75.98187332720399
+   },
+   "outcome": 0,
+   "q_hat": 0.0
+  },
+  "seed_409_sib9000": {
+   "grok_event_step": 52800,
+   "metrics": {
+    "commutator_defect": 43.701243876392574,
+    "commutator_defect_normalized": 38.05883446600109,
+    "embed_conc_top5": 0.16457433430944385,
+    "embed_eff_nfreq": 49.032989665082965,
+    "embed_ipr": 0.020394432540835117,
+    "excluded_loss": 0.45475178956985474,
+    "hessian_top_eig": 113.65332236250106,
+    "ildr_fisher_trace": 0.25841861702817903,
+    "ildr_inter_intra": 0.7297669909449629,
+    "restricted_loss": 4.273679256439209,
+    "wang_spectral_entropy": 0.7393572214292369,
+    "wang_spectral_residual": 0.9367062478684831,
+    "weight_norm_global": 82.45984238751683
+   },
+   "outcome": 1,
+   "q_hat": 0.625
+  },
+  "seed_410": {
+   "grok_event_step": null,
+   "metrics": {
+    "commutator_defect": 0.35943118165077687,
+    "commutator_defect_normalized": 84.89080810213382,
+    "embed_conc_top5": 0.1458392735668834,
+    "embed_eff_nfreq": 52.294064322181114,
+    "embed_ipr": 0.019122629173342696,
+    "excluded_loss": 0.19906190037727356,
+    "hessian_top_eig": 15.28167899658456,
+    "ildr_fisher_trace": 0.2467383778399733,
+    "ildr_inter_intra": 0.7147421696285573,
+    "restricted_loss": 4.425462245941162,
+    "wang_spectral_entropy": 0.7437947411520197,
+    "wang_spectral_residual": 0.9327604798480952,
+    "weight_norm_global": 78.76476873796335
+   },
+   "outcome": 0,
+   "q_hat": 0.0
+  },
+  "seed_410_sib9000": {
+   "grok_event_step": 53600,
+   "metrics": {
+    "commutator_defect": 0.3755321742760686,
+    "commutator_defect_normalized": 34.39926065735918,
+    "embed_conc_top5": 0.15442233497054278,
+    "embed_eff_nfreq": 51.110644887378584,
+    "embed_ipr": 0.019565395862319535,
+    "excluded_loss": 0.27982455492019653,
+    "hessian_top_eig": 23.45999648595989,
+    "ildr_fisher_trace": 0.25514273686794675,
+    "ildr_inter_intra": 0.7268602519578397,
+    "restricted_loss": 4.21205472946167,
+    "wang_spectral_entropy": 0.745199810565314,
+    "wang_spectral_residual": 0.9333958172053832,
+    "weight_norm_global": 74.61925375044562
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_411": {
+   "grok_event_step": 34600,
+   "metrics": {
+    "commutator_defect": 0.07923583516520621,
+    "commutator_defect_normalized": 50.08930192961855,
+    "embed_conc_top5": 0.17243796197130745,
+    "embed_eff_nfreq": 49.5656335967405,
+    "embed_ipr": 0.020175269182189197,
+    "excluded_loss": 0.22313277423381805,
+    "hessian_top_eig": 9.780212756615583,
+    "ildr_fisher_trace": 0.24992605264236062,
+    "ildr_inter_intra": 0.7174158920974331,
+    "restricted_loss": 4.226372241973877,
+    "wang_spectral_entropy": 0.741874961358058,
+    "wang_spectral_residual": 0.9262265423742364,
+    "weight_norm_global": 79.33027591158125
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_411_sib9000": {
+   "grok_event_step": 40600,
+   "metrics": {
+    "commutator_defect": 0.15426335144663464,
+    "commutator_defect_normalized": 55.848206015233565,
+    "embed_conc_top5": 0.17399673965723345,
+    "embed_eff_nfreq": 46.73228564200831,
+    "embed_ipr": 0.02139848257499064,
+    "excluded_loss": 0.3429419696331024,
+    "hessian_top_eig": 13.222429189905597,
+    "ildr_fisher_trace": 0.2668685361744337,
+    "ildr_inter_intra": 0.7404730253659114,
+    "restricted_loss": 3.8630318641662598,
+    "wang_spectral_entropy": 0.7423559005518325,
+    "wang_spectral_residual": 0.9367872614071994,
+    "weight_norm_global": 80.51378516112497
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_412": {
+   "grok_event_step": 16500,
+   "metrics": {
+    "commutator_defect": 0.0580024409315116,
+    "commutator_defect_normalized": 37.65443644565304,
+    "embed_conc_top5": 0.3069073065617898,
+    "embed_eff_nfreq": 28.936116054664943,
+    "embed_ipr": 0.03455888821121813,
+    "excluded_loss": 1.955039143562317,
+    "hessian_top_eig": 8.5852231932422,
+    "ildr_fisher_trace": 0.49374256092311486,
+    "ildr_inter_intra": 0.9911207637389792,
+    "restricted_loss": 1.8898208141326904,
+    "wang_spectral_entropy": 0.714004886187938,
+    "wang_spectral_residual": 0.9084301088460837,
+    "weight_norm_global": 69.38348411901421
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_412_sib9000": {
+   "grok_event_step": 36800,
+   "metrics": {
+    "commutator_defect": 0.17785739652824503,
+    "commutator_defect_normalized": 141.0549600432171,
+    "embed_conc_top5": 0.18140013722609424,
+    "embed_eff_nfreq": 48.40485690876385,
+    "embed_ipr": 0.020659083899056976,
+    "excluded_loss": 0.30351683497428894,
+    "hessian_top_eig": 12.280194180280887,
+    "ildr_fisher_trace": 0.26312930068497786,
+    "ildr_inter_intra": 0.7374933019279057,
+    "restricted_loss": 4.110084533691406,
+    "wang_spectral_entropy": 0.7348700281096489,
+    "wang_spectral_residual": 0.9329287086837197,
+    "weight_norm_global": 82.94072534050754
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_413": {
+   "grok_event_step": 43100,
+   "metrics": {
+    "commutator_defect": 0.23284081662166106,
+    "commutator_defect_normalized": 120.9187306479711,
+    "embed_conc_top5": 0.16220722321635808,
+    "embed_eff_nfreq": 49.45047881784928,
+    "embed_ipr": 0.020222251106677806,
+    "excluded_loss": 0.24634499847888947,
+    "hessian_top_eig": 16.13681247979639,
+    "ildr_fisher_trace": 0.24686637661138755,
+    "ildr_inter_intra": 0.7151830961440495,
+    "restricted_loss": 4.072847843170166,
+    "wang_spectral_entropy": 0.7520153273032396,
+    "wang_spectral_residual": 0.9365500614919494,
+    "weight_norm_global": 75.21086097393098
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_413_sib9000": {
+   "grok_event_step": 33300,
+   "metrics": {
+    "commutator_defect": 4.124169537121718,
+    "commutator_defect_normalized": 78.01938904748391,
+    "embed_conc_top5": 0.16709602187379347,
+    "embed_eff_nfreq": 48.69000531936871,
+    "embed_ipr": 0.0205380959283281,
+    "excluded_loss": 0.34024304151535034,
+    "hessian_top_eig": 37.189273718999175,
+    "ildr_fisher_trace": 0.24797082831130543,
+    "ildr_inter_intra": 0.7148687909367609,
+    "restricted_loss": 4.164441108703613,
+    "wang_spectral_entropy": 0.7456098853709375,
+    "wang_spectral_residual": 0.9356141865679977,
+    "weight_norm_global": 74.77230630778158
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_414": {
+   "grok_event_step": null,
+   "metrics": {
+    "commutator_defect": 0.3094564889746463,
+    "commutator_defect_normalized": 72.0420879982904,
+    "embed_conc_top5": 0.14156042569126828,
+    "embed_eff_nfreq": 52.07147765232761,
+    "embed_ipr": 0.01920437147332038,
+    "excluded_loss": 0.2357303947210312,
+    "hessian_top_eig": 21.399498247617885,
+    "ildr_fisher_trace": 0.24402235390574362,
+    "ildr_inter_intra": 0.7100805978706755,
+    "restricted_loss": 4.4002156257629395,
+    "wang_spectral_entropy": 0.7434905286760702,
+    "wang_spectral_residual": 0.9415974417085993,
+    "weight_norm_global": 79.71409410738946
+   },
+   "outcome": 0,
+   "q_hat": 0.0
+  },
+  "seed_414_sib9000": {
+   "grok_event_step": 61300,
+   "metrics": {
+    "commutator_defect": 0.04562153955843665,
+    "commutator_defect_normalized": 30.94719637340034,
+    "embed_conc_top5": 0.1448123227552931,
+    "embed_eff_nfreq": 52.61090033380652,
+    "embed_ipr": 0.019007467913591734,
+    "excluded_loss": 0.15815524756908417,
+    "hessian_top_eig": 8.586038820611066,
+    "ildr_fisher_trace": 0.2466436981521054,
+    "ildr_inter_intra": 0.715326997775419,
+    "restricted_loss": 4.515875816345215,
+    "wang_spectral_entropy": 0.746656660897343,
+    "wang_spectral_residual": 0.9354969321613127,
+    "weight_norm_global": 79.18350003738202
+   },
+   "outcome": 0,
+   "q_hat": 0.0
+  },
+  "seed_415": {
+   "grok_event_step": 52600,
+   "metrics": {
+    "commutator_defect": 0.24130576302693843,
+    "commutator_defect_normalized": 55.945163503329944,
+    "embed_conc_top5": 0.1525857225328074,
+    "embed_eff_nfreq": 51.41844320193366,
+    "embed_ipr": 0.019448274543683454,
+    "excluded_loss": 0.24176451563835144,
+    "hessian_top_eig": 17.99054059653463,
+    "ildr_fisher_trace": 0.2547227321055687,
+    "ildr_inter_intra": 0.7237428874492439,
+    "restricted_loss": 4.335873603820801,
+    "wang_spectral_entropy": 0.7387587292970781,
+    "wang_spectral_residual": 0.9343270329099556,
+    "weight_norm_global": 84.49847665867392
+   },
+   "outcome": 1,
+   "q_hat": 1.0
+  },
+  "seed_415_sib9000": {
+   "grok_event_step": null,
+   "metrics": {
+    "commutator_defect": 29.81539177490015,
+    "commutator_defect_normalized": 67.3288519617251,
+    "embed_conc_top5": 0.15007246380436043,
+    "embed_eff_nfreq": 50.412235104190174,
+    "embed_ipr": 0.019836454343538555,
+    "excluded_loss": 0.2633230984210968,
+    "hessian_top_eig": 97.38680986093823,
+    "ildr_fisher_trace": 0.24558399935530018,
+    "ildr_inter_intra": 0.7116061682717462,
+    "restricted_loss": 4.638933181762695,
+    "wang_spectral_entropy": 0.7363243468747945,
+    "wang_spectral_residual": 0.9321134426740495,
+    "weight_norm_global": 81.31243814599512
+   },
+   "outcome": 0,
+   "q_hat": 0.0
+  }
+ }
+}

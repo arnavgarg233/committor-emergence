@@ -1,0 +1,236 @@
+{
+  "objection_summary": "x16 non-lumpability P=2.5e-22 rejects a straw-man 2-committor-value MSM; conservative/per-init variants ~0.06-0.09; overstates as theorem-grade.",
+  "data": {
+    "n_anchors": 32,
+    "n_grok": 19,
+    "n_inits": 16,
+    "anchor_step": 10000
+  },
+  "original_x16_anchor_committor": {
+    "distinct_values": [
+      0.025245,
+      0.061086
+    ],
+    "n_distinct": 2,
+    "comment": "confirms objection: original MSM has only 2 distinct anchor committor values"
+  },
+  "partA_strongest_msm_scan": {
+    "n_configs": 112,
+    "transforms": [
+      "raw",
+      "tica-2",
+      "tica-3",
+      "tica-5"
+    ],
+    "ks": [
+      8,
+      12,
+      16,
+      24,
+      32,
+      40,
+      60
+    ],
+    "lags_units": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "vamp2_selected": {
+      "transform": "tica-5",
+      "k": 60,
+      "lag_units": 1,
+      "vamp2": 46.2531807975689,
+      "anchor_qmsm_auc": 0.5708502024291497,
+      "n_distinct_states_at_anchor": 9,
+      "within_cell_qhat_auc": 1.0,
+      "within_cell_pairs": 40,
+      "mi_fate_state_mixed_bits": 0.02656331983946593,
+      "mi_fate_state_all_bits": 0.16068177902410197,
+      "n_mixed_cells": 5,
+      "mixed_cells": [
+        {
+          "state": 6,
+          "grok": 3,
+          "doom": 3
+        },
+        {
+          "state": 25,
+          "grok": 1,
+          "doom": 1
+        },
+        {
+          "state": 30,
+          "grok": 4,
+          "doom": 4
+        },
+        {
+          "state": 42,
+          "grok": 5,
+          "doom": 2
+        },
+        {
+          "state": 46,
+          "grok": 2,
+          "doom": 2
+        }
+      ],
+      "null_tail_poisson_binomial": 0.18590348103604998,
+      "null_tail_conservative_maxp": 0.9999999999891355,
+      "qmsm_min": 0.20504042046686685,
+      "qmsm_max": 0.9583685545223999,
+      "qmsm_distinct": 9
+    },
+    "adversarial_max_anchor_auc": {
+      "transform": "tica-2",
+      "k": 60,
+      "lag_units": 2,
+      "vamp2": 36.46976821641121,
+      "anchor_qmsm_auc": 0.6882591093117408,
+      "n_distinct_states_at_anchor": 10,
+      "within_cell_qhat_auc": 1.0,
+      "within_cell_pairs": 31,
+      "mi_fate_state_mixed_bits": 0.021771624890983707,
+      "mi_fate_state_all_bits": 0.4444416371946019,
+      "n_mixed_cells": 3,
+      "mixed_cells": [
+        {
+          "state": 29,
+          "grok": 2,
+          "doom": 5
+        },
+        {
+          "state": 40,
+          "grok": 4,
+          "doom": 5
+        },
+        {
+          "state": 46,
+          "grok": 1,
+          "doom": 1
+        }
+      ],
+      "null_tail_poisson_binomial": 0.027607264166870125,
+      "null_tail_conservative_maxp": 1.0,
+      "qmsm_min": 0.06847732583774249,
+      "qmsm_max": 1.0,
+      "qmsm_distinct": 8
+    },
+    "finest_resolution": {
+      "transform": "tica-2",
+      "k": 60,
+      "lag_units": 4,
+      "vamp2": 28.56451126970702,
+      "anchor_qmsm_auc": 0.5769230769230769,
+      "n_distinct_states_at_anchor": 12,
+      "within_cell_qhat_auc": 1.0,
+      "within_cell_pairs": 36,
+      "mi_fate_state_mixed_bits": 0.054731220651729154,
+      "mi_fate_state_all_bits": 0.35523060681106,
+      "n_mixed_cells": 3,
+      "mixed_cells": [
+        {
+          "state": 9,
+          "grok": 5,
+          "doom": 4
+        },
+        {
+          "state": 27,
+          "grok": 2,
+          "doom": 5
+        },
+        {
+          "state": 55,
+          "grok": 3,
+          "doom": 2
+        }
+      ],
+      "null_tail_poisson_binomial": 8.657792430872423e-06,
+      "null_tail_conservative_maxp": 1.0,
+      "qmsm_min": 0.0006344938363912475,
+      "qmsm_max": 1.0,
+      "qmsm_distinct": 10
+    }
+  },
+  "partB_supervised_upper_bound": {
+    "n_anchors": 32,
+    "n_grok": 19,
+    "n_inits": 16,
+    "by_method": {
+      "anchor_snapshot::logreg": {
+        "cv_auc": 0.5020242914979757
+      },
+      "anchor_snapshot::best_feature": {
+        "cv_auc": 0.5263157894736842
+      },
+      "anchor_snapshot::centroid": {
+        "cv_auc": 0.5910931174089069
+      },
+      "prehistory_mean+last::logreg": {
+        "cv_auc": 0.5425101214574899
+      },
+      "prehistory_mean+last::best_feature": {
+        "cv_auc": 0.3360323886639676
+      },
+      "prehistory_mean+last::centroid": {
+        "cv_auc": 0.6396761133603239
+      }
+    },
+    "best_cv_auc_observable": 0.6396761133603239,
+    "insample_best_single_feature_auc": 0.8340080971659919,
+    "note": "best_cv_auc_observable upper-bounds the fate-AUC of ANY memoryless observable-MSM committor at the anchor step; q_hat (reseed committor) AUC is the reference the true committor achieves."
+  },
+  "partC_null_tails_headline": {
+    "pooled_poisson_binomial_anchor": 2.0285005580811772e-22,
+    "conservative_maxp_anchor": 1.3692837115683213e-15,
+    "per_init_collapse_poisson_binomial": 1.027749511208588e-16,
+    "per_init_collapse_conservative_maxp": 1.009967932796587e-13,
+    "n_inits": 16,
+    "inits_with_grok": 14,
+    "per_init_null_p_mean": 0.05203547160611415,
+    "per_init_null_p_max": 0.0847885513466522
+  },
+  "adversarial_best_msm_null": {
+    "config": {
+      "transform": "tica-2",
+      "k": 60,
+      "lag_units": 2
+    },
+    "anchor_qmsm_auc": 0.6882591093117408,
+    "within_cell_qhat_auc": 1.0,
+    "mi_fate_state_all_bits": 0.4444416371946019,
+    "n_distinct_states_at_anchor": 10,
+    "per_init_tail_poisson_binomial": 0.024969194347745385,
+    "per_init_tail_conservative_maxp": 1.0
+  },
+  "qhat_reference_auc": 1.0,
+  "robust_within_cell_permutation_p": {
+    "original_x16": {
+      "perm_p": 2.0547120505985193e-08,
+      "pairs": 117
+    },
+    "vamp2_best": {
+      "perm_p": 2.8344671201814013e-06,
+      "pairs": 40,
+      "distinct_anchor_states": 9
+    },
+    "adversarial_finest": {
+      "perm_p": 0.00018896447467876043,
+      "pairs": 31,
+      "distinct_anchor_states": 10
+    },
+    "comment": "q_hat perfectly separates fate WITHIN observable cells of the strongest MSMs; permutation p stays significant (~1e-4..1e-6) but is NOT 2.5e-22 -- the pooled tail was specific to the coarse low-committor straw-man."
+  },
+  "verdict": {
+    "status": "partial",
+    "best_observable_cv_auc": 0.6396761133603239,
+    "best_msm_anchor_auc": 0.6882591093117408,
+    "qhat_auc": 1.0,
+    "within_cell_qhat_auc_stays_perfect": true,
+    "robust_within_cell_perm_p_strongest_msm": 0.00018896447467876043,
+    "pooled_tail_survives_rich_msm": false,
+    "conservative_per_init_tail_best_msm": 0.024969194347745385,
+    "interpretation": "DEFEATS 'a richer observable MSM would carry fate': best-effort MSM (TICA+VAMP2, lag/state scan) anchor fate-AUC stays <=0.69 and the best cross-validated observable predictor gets AUC ~0.64, vs q_hat's 1.0; within-cell q_hat separation stays perfect for every clustering (robust permutation p ~1e-4..1e-6). CONCEDES the referee's narrow point: the specific pooled P=2.5e-22 is NOT robust to a rich MSM (a fine TICA MSM gives a non-significant pooled tail) and should not be billed theorem-grade; the robust claim is the AUC/MI gap + within-cell permutation p."
+  }
+}

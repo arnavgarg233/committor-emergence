@@ -1,0 +1,19 @@
+# S5 permutation composition at training fraction 0.45, one row per state: branches that acquire out of 16 from the step-2,500 checkpoint (reset protocol, horizon 57,500) and the state's own outcome.
+# source: s5_cohort_score result table sha256=75dee3a6502f9c15149fd1b2eacbaaaedeac4dd9a59f0ae2237a9638a3509971 (its input sha256=dacd63017e19a509a3d5be57c542219f2163fa75a57e107fa1f0c026bdaa0be7)
+state,init,acquired_branches,branches,outcome,acquired_at
+seed_600,init_600,0,16,0,
+seed_600_sib9000,init_600,0,16,0,
+seed_601,init_601,0,16,0,
+seed_601_sib9000,init_601,0,16,0,
+seed_602,init_602,0,16,0,
+seed_602_sib9000,init_602,0,16,0,
+seed_603,init_603,0,16,0,
+seed_603_sib9000,init_603,0,16,0,
+seed_604,init_604,1,16,0,
+seed_604_sib9000,init_604,0,16,0,
+seed_605,init_605,16,16,1,27100
+seed_605_sib9000,init_605,16,16,1,18500
+seed_606,init_606,0,16,0,
+seed_606_sib9000,init_606,0,16,0,
+seed_607,init_607,0,16,0,
+seed_607_sib9000,init_607,0,16,0,

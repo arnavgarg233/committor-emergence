@@ -1,0 +1,34 @@
+{
+  "schema": "committor-iclr2027-carry_reset-claims/1",
+  "claims": [
+    {
+      "id": "C-CARRY-RESET",
+      "family": "C-CARRY-RESET-PROTOCOL",
+      "status": "main",
+      "label": "Carry versus reset of Adam state, eight parents",
+      "artifacts": [
+        "configs/carry_reset_protocol.json",
+        "results/tables/evidence/carry_reset/carry_reset_snapshot.json",
+        "results/tables/evidence/carry_reset/carry_reset_results.json"
+      ],
+      "derivation": "score_carry_reset.score_snapshot",
+      "expected": {
+        "n_parents": 8,
+        "n_positive": 7,
+        "n_tied": 1,
+        "n_negative": 0,
+        "one_sided_sign_p": 0.03515625,
+        "mean_parent_effect": 0.2109375,
+        "median_parent_effect": 0.15625,
+        "carry_acquisitions": 57,
+        "reset_acquisitions": 30,
+        "branches_per_arm": 16,
+        "horizon": 9900,
+        "passes": true
+      },
+      "locations": [
+        "Appendix A.2"
+      ]
+    }
+  ]
+}

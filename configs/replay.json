@@ -1,0 +1,30 @@
+{
+  "schema": "committor-emergence-replay/1",
+  "claim_counts": {
+    "registered": 73,
+    "retained": 73,
+    "foundational_retained": 31,
+    "carry_reset_retained": 1,
+    "frontier_retained": 41
+  },
+  "derived_tables": [
+    "claim_verification.json",
+    "summary.json"
+  ],
+  "derived_figures": [
+    "fig_carry_reset.pdf",
+    "fig_frontier.pdf"
+  ],
+  "figure": {
+    "font_family": "DejaVu Sans",
+    "pdf_font_type": 42,
+    "frontier_size_inches": [
+      6.75,
+      5.0
+    ],
+    "carry_reset_size_inches": [
+      6.7,
+      3.25
+    ]
+  }
+}

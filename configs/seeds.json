@@ -1,0 +1,15 @@
+{
+  "schema": "committor-emergence-seeds/1",
+  "policy": "Every stochastic replay seed is fixed here or inside a hash-pinned protocol that is listed here.",
+  "seeds": {
+    "representation_bootstrap": 20260802,
+    "representation_permutation": 20260720,
+    "frontier_cluster_bootstrap": 20260716,
+    "frontier_figure_jitter": 20260802,
+    "msm_unit_simulation": 7,
+    "msm_unit_bootstrap": 1
+  },
+  "protocol_seed_locations": {
+    "frontier_cluster_bootstrap": "configs/frontier_protocol.json#/modadd_field_gap/seed"
+  }
+}

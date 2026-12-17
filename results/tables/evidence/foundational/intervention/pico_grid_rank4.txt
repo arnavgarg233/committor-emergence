@@ -1,0 +1,20 @@
+[step 6000] loading Pico rev=496ea478 ...
+  branch=  0 seed=20300000 grokked=True onset=25 last_nll_drop=3.839601
+  branch=  1 seed=20300001 grokked=True onset=25 last_nll_drop=4.128763
+  branch=  2 seed=20300002 grokked=True onset=25 last_nll_drop=5.168162
+  branch=  3 seed=20300003 grokked=True onset=25 last_nll_drop=4.194585
+  branch=  4 seed=20300004 grokked=True onset=25 last_nll_drop=4.005926
+  branch=  5 seed=20300005 grokked=True onset=25 last_nll_drop=4.442722
+  branch=  6 seed=20300006 grokked=True onset=25 last_nll_drop=4.460557
+  branch=  7 seed=20300007 grokked=True onset=25 last_nll_drop=4.051371
+  branch=  8 seed=20300008 grokked=True onset=25 last_nll_drop=4.601056
+  branch=  9 seed=20300009 grokked=True onset=25 last_nll_drop=4.105922
+  branch= 10 seed=20300010 grokked=True onset=25 last_nll_drop=4.728055
+  branch= 11 seed=20300011 grokked=True onset=25 last_nll_drop=5.105756
+  branch= 12 seed=20300012 grokked=True onset=25 last_nll_drop=4.499195
+  branch= 13 seed=20300013 grokked=True onset=25 last_nll_drop=4.738968
+  branch= 14 seed=20300014 grokked=True onset=25 last_nll_drop=4.961704
+  branch= 15 seed=20300015 grokked=True onset=25 last_nll_drop=4.266196
+PICO_BRANCHES step=6000: q_hat=1.000 k=16/16 Jeffreys95 [0.8568, 1.0] H=500 theta=2.0 (RESET, batch-1 serial)
+  -> pico_step6000_reset.json (1064.8s elapsed)
+BRANCH_PHASE rank 4/6: 1 checkpoints (of 6 total)

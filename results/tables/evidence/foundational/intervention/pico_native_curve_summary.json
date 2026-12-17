@@ -1,0 +1,72 @@
+{
+  "description": "Pico-decoder-65M, context 2048: fraction of 16 branches acquiring copying within 500 steps",
+  "model": "Pico-decoder-65M (released), native context 2048, RESET protocol, bitwise-deterministic",
+  "B": 16,
+  "horizon": 500,
+  "theta_nll_drop": 2.0,
+  "persist_evals": 3,
+  "jeffreys_note": "Jeffreys 95% credible interval, Beta(0.5,0.5) prior; matches the ci95 fields in the per-checkpoint JSONs.",
+  "checkpoints": {
+    "2000": {
+      "k": 0,
+      "B": 16,
+      "q_hat": 0.0,
+      "jeffreys95": [
+        0.0,
+        0.1432
+      ],
+      "outcome_source": "pico_step2000_reset.json"
+    },
+    "3000": {
+      "k": 0,
+      "B": 16,
+      "q_hat": 0.0,
+      "jeffreys95": [
+        0.0,
+        0.1432
+      ],
+      "outcome_source": "pico_step3000_reset.json"
+    },
+    "4000": {
+      "k": 16,
+      "B": 16,
+      "q_hat": 1.0,
+      "jeffreys95": [
+        0.8568,
+        1.0
+      ],
+      "outcome_source": "pico_step4000_reset.json"
+    },
+    "5000": {
+      "k": 16,
+      "B": 16,
+      "q_hat": 1.0,
+      "jeffreys95": [
+        0.8568,
+        1.0
+      ],
+      "outcome_source": "pico_grid_rank3.txt"
+    },
+    "6000": {
+      "k": 16,
+      "B": 16,
+      "q_hat": 1.0,
+      "jeffreys95": [
+        0.8568,
+        1.0
+      ],
+      "outcome_source": "pico_grid_rank4.txt"
+    },
+    "7000": {
+      "k": 16,
+      "B": 16,
+      "q_hat": 1.0,
+      "jeffreys95": [
+        0.8568,
+        1.0
+      ],
+      "outcome_source": "pico_grid_rank5.txt"
+    }
+  },
+  "transition": "between steps 3000 (0/16) and 4000 (16/16)"
+}

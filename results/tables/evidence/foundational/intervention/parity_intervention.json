@@ -1,0 +1,109 @@
+{
+  "control": {
+    "k": 0,
+    "B": 8
+  },
+  "steered": {
+    "k": 6,
+    "B": 8
+  },
+  "fisher_p": 0.006993006993006993,
+  "rows": [
+    {
+      "arm": "control",
+      "seed": 20000,
+      "grokked": false,
+      "t": 1451.0
+    },
+    {
+      "arm": "control",
+      "seed": 20001,
+      "grokked": false,
+      "t": 669.0
+    },
+    {
+      "arm": "control",
+      "seed": 20002,
+      "grokked": false,
+      "t": 443.0
+    },
+    {
+      "arm": "control",
+      "seed": 20003,
+      "grokked": false,
+      "t": 414.0
+    },
+    {
+      "arm": "control",
+      "seed": 20004,
+      "grokked": false,
+      "t": 1454.0
+    },
+    {
+      "arm": "control",
+      "seed": 20005,
+      "grokked": false,
+      "t": 670.0
+    },
+    {
+      "arm": "control",
+      "seed": 20006,
+      "grokked": false,
+      "t": 441.0
+    },
+    {
+      "arm": "control",
+      "seed": 20007,
+      "grokked": false,
+      "t": 413.0
+    },
+    {
+      "arm": "steered",
+      "seed": 30000,
+      "grokked": true,
+      "t": 1423.0
+    },
+    {
+      "arm": "steered",
+      "seed": 30001,
+      "grokked": true,
+      "t": 17.0
+    },
+    {
+      "arm": "steered",
+      "seed": 30002,
+      "grokked": true,
+      "t": 21.0
+    },
+    {
+      "arm": "steered",
+      "seed": 30003,
+      "grokked": true,
+      "t": 28.0
+    },
+    {
+      "arm": "steered",
+      "seed": 30004,
+      "grokked": true,
+      "t": 75.0
+    },
+    {
+      "arm": "steered",
+      "seed": 30005,
+      "grokked": false,
+      "t": 1423.0
+    },
+    {
+      "arm": "steered",
+      "seed": 30006,
+      "grokked": true,
+      "t": 11.0
+    },
+    {
+      "arm": "steered",
+      "seed": 30007,
+      "grokked": false,
+      "t": 675.0
+    }
+  ]
+}

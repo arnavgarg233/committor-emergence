@@ -1,0 +1,53 @@
+{
+  "description": "Reduced-context (ctx-512) real-model loss null, Pico-decoder-65M, n=6 calibration cohort.",
+  "ckpt_step": 4000,
+  "context_length": 512,
+  "B": 6,
+  "horizon": 500,
+  "eval_every": 25,
+  "optimizer_protocol": "reset",
+  "fate_rule": {
+    "signal": "nll_drop (induction / in-context copying, nats)",
+    "threshold_nats": 1.8,
+    "persist_evals": 3,
+    "note": "native committor uses theta=2.0 (0/6 here); 1.8 exposes fate variance"
+  },
+  "fates": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+  ],
+  "n_acquirers": 3,
+  "n_non_acquirers": 3,
+  "per_fraction": [
+    {
+      "fraction_of_horizon": 0.1,
+      "eval_step": 50,
+      "loss_auc": 0.3333,
+      "capability_auc": 0.6667
+    },
+    {
+      "fraction_of_horizon": 0.3,
+      "eval_step": 150,
+      "loss_auc": 0.2222,
+      "capability_auc": 0.7778
+    },
+    {
+      "fraction_of_horizon": 0.5,
+      "eval_step": 250,
+      "loss_auc": 0.1111,
+      "capability_auc": 0.5556
+    }
+  ],
+  "loss_auc_range": [
+    0.1111,
+    0.3333
+  ],
+  "capability_auc_range": [
+    0.5556,
+    0.7778
+  ]
+}

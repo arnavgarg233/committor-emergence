@@ -1,0 +1,19 @@
+# Parity intervention on one memorized parent checkpoint, one row per branch.
+# source: intervention/parity_intervention.json sha256=27ade1b1f567b9d52c95c54a847d971bb0baddb3dce6d7067757766923fea6e8
+parent,arm,seed,grokked,event_step
+frac007_parent,control,20000,0,1451.0
+frac007_parent,control,20001,0,669.0
+frac007_parent,control,20002,0,443.0
+frac007_parent,control,20003,0,414.0
+frac007_parent,control,20004,0,1454.0
+frac007_parent,control,20005,0,670.0
+frac007_parent,control,20006,0,441.0
+frac007_parent,control,20007,0,413.0
+frac007_parent,steered,30000,1,1423.0
+frac007_parent,steered,30001,1,17.0
+frac007_parent,steered,30002,1,21.0
+frac007_parent,steered,30003,1,28.0
+frac007_parent,steered,30004,1,75.0
+frac007_parent,steered,30005,0,1423.0
+frac007_parent,steered,30006,1,11.0
+frac007_parent,steered,30007,0,675.0

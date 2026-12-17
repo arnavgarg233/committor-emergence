@@ -1,0 +1,143 @@
+{
+  "artifact": "<repo>/background/experiments/committor-allocation-20260812T233153Z",
+  "budgets": {
+    "4": {
+      "forecast_auc_vs_C": {
+        "max": 0.92578125,
+        "mean": 0.8439419642857142,
+        "min": 0.7672991071428571,
+        "p2.5": 0.7979910714285714,
+        "p97.5": 0.8970563616071429
+      },
+      "sealed_rule": {
+        "acquisition_count_histogram": {
+          "61": 8,
+          "62": 153,
+          "63": 292,
+          "64": 47
+        },
+        "acquisitions_max": 64,
+        "acquisitions_mean": 62.756,
+        "acquisitions_min": 61,
+        "acquisitions_p2.5": 62.0,
+        "acquisitions_p97.5": 64.0,
+        "exact_random_expectation_at_realized_k_mean": 55.54027777777779,
+        "fraction_exceeding_exact_random_expectation_at_realized_k": 1.0,
+        "fraction_exceeding_registered_random_expectation_55.58": 1.0,
+        "n_eligible_max": 61,
+        "n_eligible_mean": 58.254,
+        "n_eligible_min": 55,
+        "overlap_with_original_57_max": 57,
+        "overlap_with_original_57_mean": 54.952,
+        "overlap_with_original_57_min": 53,
+        "realized_k_histogram": {
+          "55": 5,
+          "56": 21,
+          "57": 474
+        },
+        "realized_k_max": 57,
+        "realized_k_mean": 56.938,
+        "realized_k_min": 55
+      },
+      "variant_threshold_scaled_to_1_over_B_NOT_SEALED": {
+        "acquisitions_mean": 62.8,
+        "acquisitions_p2.5": 62.0,
+        "acquisitions_p97.5": 64.0,
+        "fraction_exceeding_registered_random_expectation_55.58": 1.0,
+        "overlap_with_original_57_mean": 54.998,
+        "realized_k_max": 57,
+        "realized_k_mean": 57.0,
+        "realized_k_min": 57,
+        "threshold_inclusive": 0.25
+      }
+    },
+    "8": {
+      "forecast_auc_vs_C": {
+        "max": 0.9274553571428571,
+        "mean": 0.8782633928571429,
+        "min": 0.7957589285714286,
+        "p2.5": 0.8261579241071428,
+        "p97.5": 0.9252232142857143
+      },
+      "sealed_rule": {
+        "acquisition_count_histogram": {
+          "61": 3,
+          "62": 156,
+          "63": 267,
+          "64": 74
+        },
+        "acquisitions_max": 64,
+        "acquisitions_mean": 62.824,
+        "acquisitions_min": 61,
+        "acquisitions_p2.5": 62.0,
+        "acquisitions_p97.5": 64.0,
+        "exact_random_expectation_at_realized_k_mean": 55.04722222222223,
+        "fraction_exceeding_exact_random_expectation_at_realized_k": 1.0,
+        "fraction_exceeding_registered_random_expectation_55.58": 1.0,
+        "n_eligible_max": 60,
+        "n_eligible_mean": 56.474,
+        "n_eligible_min": 54,
+        "overlap_with_original_57_max": 57,
+        "overlap_with_original_57_mean": 55.246,
+        "overlap_with_original_57_min": 54,
+        "realized_k_histogram": {
+          "54": 16,
+          "55": 93,
+          "56": 152,
+          "57": 239
+        },
+        "realized_k_max": 57,
+        "realized_k_mean": 56.228,
+        "realized_k_min": 54
+      },
+      "variant_threshold_scaled_to_1_over_B_NOT_SEALED": {
+        "acquisitions_mean": 63.174,
+        "acquisitions_p2.5": 62.0,
+        "acquisitions_p97.5": 64.0,
+        "fraction_exceeding_registered_random_expectation_55.58": 1.0,
+        "overlap_with_original_57_mean": 55.77,
+        "realized_k_max": 57,
+        "realized_k_mean": 57.0,
+        "realized_k_min": 57,
+        "threshold_inclusive": 0.125
+      }
+    }
+  },
+  "files_and_fields": {
+    "per_branch_forecast_outcomes": "forecasts/<parent>/allocation_cpu_<parent>_branches.jsonl, field icl_acquired (16 rows per parent, field branch 0..15); shard0 copies are byte-identical",
+    "per_parent_continuation_outcome": "deployments/<parent>/baseline_w50.json, field outcome (= C in per_parent_outcomes.csv and RESULTS.json per_parent)",
+    "per_parent_intervention_outcome": "deployments/<parent>/diversity_k10_w50.json, field outcome (= T in per_parent_outcomes.csv and RESULTS.json per_parent)",
+    "rule_source": "run_allocation.py seal_allocation (eligible = q_hat <= POLICY_THRESHOLD; guided = guidance_order(eligible)[:57]); allocation_common.guidance_order and order_digest",
+    "sealed_forecast_and_allocation": "ALLOCATION_SEAL.json rows[].{parent,k,B,q_hat,threshold_eligible,guided_selected}, guided_selected[]"
+  },
+  "negative_control_permuted_forecasts_B16": {
+    "acquisitions_mean": 55.744,
+    "acquisitions_p2.5": 53.0,
+    "acquisitions_p97.5": 59.0,
+    "description": "forecasts permuted across parents, sealed rule applied, outcomes unchanged",
+    "fraction_exceeding_registered_random_expectation_55.58": 0.568,
+    "fraction_reaching_63": 0.0
+  },
+  "reproduction_at_B16": {
+    "exact_random_expectation_at_k57": 55.583333333333336,
+    "forecast_auc_vs_C": 0.9213169642857143,
+    "guided_acquisitions": 63,
+    "guided_set_matches_seal": true,
+    "n_eligible": 58,
+    "registered_auc": 0.9213169642857143,
+    "sum_C": 16,
+    "sum_T": 66
+  },
+  "rule": {
+    "budget_cap": 57,
+    "order": "increasing q_hat, ties by sha256('committor-allocation-20260812T233153Z-v1|guidance-tie-order|<parent>'), then parent id; first min(57, n_eligible) treated",
+    "policy_outcome": "T if allocated else C, per parent",
+    "threshold_inclusive": 0.0625
+  },
+  "subsampling": {
+    "draw": "per parent, rng.choice(16, B, replace=False), parents in seal row order",
+    "n_subsamples_per_budget": 500,
+    "rng": "numpy.random.default_rng(0), fresh generator per budget",
+    "seed": 0
+  }
+}

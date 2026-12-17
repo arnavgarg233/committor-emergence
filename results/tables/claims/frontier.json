@@ -1,0 +1,3169 @@
+{
+  "schema": "committor-iclr2027-frontier-claims/1",
+  "claims": [
+    {
+      "id": "C-FRONTIER-ICL-REPL",
+      "family": "C-FRONTIER-PRED",
+      "status": "main",
+      "label": "Two disjoint in-context-learning cohorts: AUC and Brier",
+      "artifacts": [
+        "frontier:core/icl_mps_full_prospective_analysis.json",
+        "frontier:core/icl_mps_replication_prospective_analysis.json"
+      ],
+      "derivation": "frontier_icl_replication",
+      "expected": {
+        "primary_n": 24,
+        "replication_n": 24,
+        "primary_positives": 4,
+        "replication_positives": 5,
+        "primary_auc": 1.0,
+        "replication_auc": 1.0,
+        "primary_brier": 0.0302734375,
+        "replication_brier": 0.0556640625,
+        "primary_base_rate_brier": 0.1388888888888889,
+        "replication_base_rate_brier": 0.16493055555555555,
+        "primary_best_metric_auc": 0.93125,
+        "replication_best_metric_auc": 0.6947368421052632,
+        "both_sharpen": true,
+        "both_beat_best_metric": true,
+        "seed_blocks_are_disjoint": true,
+        "branch_horizon": 9900,
+        "protocol": "reset"
+      },
+      "tolerance": {
+        "primary_brier": 1e-12,
+        "replication_brier": 1e-12,
+        "primary_base_rate_brier": 1e-12,
+        "replication_base_rate_brier": 1e-12,
+        "primary_best_metric_auc": 1e-12,
+        "replication_best_metric_auc": 1e-12
+      },
+      "locations": [
+        "Appendix B.1",
+        "Table 4"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-COMMIT-TIME",
+      "family": "C-FRONTIER-PRED",
+      "status": "main",
+      "label": "Commitment time in the six-parent modular-arithmetic cohort",
+      "artifacts": [
+        "frontier:core/x22_qt_trajectories.csv"
+      ],
+      "derivation": "frontier_commitment_time",
+      "expected": {
+        "n_parents": 6,
+        "grid": [
+          500,
+          2500,
+          5000,
+          10000
+        ],
+        "headline_step": 2500,
+        "n_acquirers": 2,
+        "acquirer_seeds": [
+          403,
+          411
+        ],
+        "acquirer_seal_steps": [
+          2500,
+          500
+        ],
+        "all_acquirers_sealed_by_headline": true,
+        "acquirer_event_steps": [
+          54200,
+          34600
+        ],
+        "acquirer_pct_of_event": [
+          4.612546125461255,
+          7.22543352601156
+        ],
+        "acquirer_lead_steps": [
+          51700,
+          32100
+        ],
+        "min_lead_steps": 32100,
+        "n_reversals": 2,
+        "reversal_seeds": [
+          405,
+          408
+        ],
+        "reversal_peak_q": [
+          0.625,
+          0.875
+        ],
+        "reversal_final_q": [
+          0.0,
+          0.0625
+        ],
+        "reversal_event_steps": [
+          67300,
+          63900
+        ]
+      },
+      "tolerance": {
+        "acquirer_pct_of_event": 1e-09
+      },
+      "locations": [
+        "Appendix B.5"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-FIELD-GAP",
+      "family": "C-FRONTIER-LOSS",
+      "status": "main",
+      "label": "Committor versus best competitor observable, 32 modular-arithmetic states",
+      "artifacts": [
+        "frontier:core/modadd_field_cache.json",
+        "frontier:core/prior_cohort_prospective_analysis.json"
+      ],
+      "derivation": "frontier_modadd_field_gap",
+      "expected": {
+        "pooled_n": 32,
+        "n_clusters": 16,
+        "n_field_metrics": 13,
+        "pooled_q_auc": 1.0,
+        "pooled_field_max_auc": 0.834,
+        "pooled_gap": 0.166,
+        "gap_ci95": [
+          0.025,
+          0.2976
+        ],
+        "gap_ci_excludes_zero": true,
+        "gap_mean": 0.1552,
+        "frac_committor_at_least_ties_field": 1.0,
+        "frac_committor_strictly_beats_field": 0.9944,
+        "primary_gap": 0.1905,
+        "replication_gap": 0.0,
+        "replication_is_tie": true,
+        "n_boot": 20000,
+        "seed": 20260716,
+        "deposited_pooled_best_metric_auc": 0.834,
+        "field_max_matches_deposited_panel_max": true
+      },
+      "tolerance": {},
+      "locations": [
+        "Section 4.1",
+        "Table 2",
+        "Appendix C"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-ICL-CONTROL",
+      "family": "C-FRONTIER-INT",
+      "status": "main",
+      "label": "Diversity intervention versus matched baseline arm: sign test",
+      "artifacts": [
+        "frontier:core/cohort_stats.json"
+      ],
+      "derivation": "frontier_icl_diversity_control",
+      "expected": {
+        "n_recipient_dirs": 8,
+        "n_complete": 7,
+        "excluded_incomplete": 1,
+        "wins": 6,
+        "ties": 1,
+        "losses": 0,
+        "n_effective": 6,
+        "sign_p_drop_ties": 0.015625,
+        "sign_p_ties_against": 0.0625,
+        "mean_delta": 0.6428571428571429,
+        "median_delta": 0.8125,
+        "min_delta": 0.0,
+        "max_delta": 1.0,
+        "branches_per_arm": 16,
+        "estimand": "committor_lift_at_a_treated_parent"
+      },
+      "tolerance": {
+        "sign_p_drop_ties": 1e-15,
+        "sign_p_ties_against": 1e-15,
+        "mean_delta": 1e-12
+      },
+      "locations": [
+        "Appendix D.1"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-POP-SPLIT",
+      "family": "C-FRONTIER-POP",
+      "status": "main",
+      "label": "PolyPythias fate split under a sustained-crossing rule",
+      "artifacts": [
+        "frontier:released/polypythias_blimp_committor_data.csv",
+        "frontier:released/polypythias_committor_stats.json"
+      ],
+      "derivation": "frontier_polypythias_split",
+      "expected": {
+        "capability": "blimp",
+        "n_sizes": 5,
+        "total_seeds": 47,
+        "split_sizes": [
+          "31m",
+          "70m",
+          "160m",
+          "410m"
+        ],
+        "thresholds": [
+          0.7,
+          0.75,
+          0.78,
+          0.8
+        ],
+        "acquire_counts": [
+          8,
+          4,
+          7,
+          8
+        ],
+        "seed_counts": [
+          10,
+          9,
+          9,
+          9
+        ],
+        "sizes_without_split": [
+          "14m"
+        ],
+        "n_never_acquirers": 10,
+        "max_abs_never_tail_slope_per_1k": 0.0007209287768236155,
+        "median_never_tail_slope_per_1k": -0.00016389155141722568,
+        "all_never_tails_flat": true,
+        "max_never_final_minus_theta": -0.0012537313432836594,
+        "n_never_plateau_at_or_above_theta": 2,
+        "prior_reconstruction_counts": [
+          9,
+          9,
+          1,
+          9
+        ],
+        "prior_reconstruction_seed_counts": [
+          10,
+          9,
+          9,
+          9
+        ],
+        "prior_reconstruction_matches_published": false,
+        "is_checkpoint_branched": false,
+        "scope": "observational_seed_ensemble"
+      },
+      "tolerance": {
+        "thresholds": 1e-12,
+        "max_abs_never_tail_slope_per_1k": 1e-15,
+        "median_never_tail_slope_per_1k": 1e-15,
+        "max_never_final_minus_theta": 1e-15
+      },
+      "locations": [
+        "Appendix F.2"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-ACTION-SELECT-1",
+      "family": "C-FRONTIER-INTERVENE",
+      "status": "main",
+      "label": "Action selection, cohort 1 (19 parents)",
+      "artifacts": [
+        "frontier:intervention/action_selection_cohort1.json"
+      ],
+      "derivation": "action_selection",
+      "expected": {
+        "n_parents": 19,
+        "held_out_branches_per_action": 6,
+        "selected_conversions": 91,
+        "selected_branches": 114,
+        "sham_conversions": 163,
+        "sham_branches": 456,
+        "worst_conversions": 4,
+        "endpoint_loss_conversions": 8,
+        "best_fixed_action": "novel_coherent",
+        "best_fixed_conversions": 91,
+        "selected_minus_sham": {
+          "point": 0.4407894736842105,
+          "interval_95": [
+            0.31359649122807015,
+            0.5657894736842105
+          ],
+          "positive_parents": 16,
+          "negative_parents": 0,
+          "tied_parents": 3
+        },
+        "worst_minus_sham": {
+          "point": -0.3223684210526316,
+          "interval_95": [
+            -0.4166666666666667,
+            -0.22807017543859648
+          ],
+          "positive_parents": 0,
+          "negative_parents": 16,
+          "tied_parents": 3
+        },
+        "endpoint_loss_minus_sham": {
+          "point": -0.28728070175438597,
+          "interval_95": [
+            -0.39035087719298245,
+            -0.18859649122807018
+          ],
+          "positive_parents": 1,
+          "negative_parents": 15,
+          "tied_parents": 3
+        },
+        "selected_minus_endpoint_loss": {
+          "point": 0.7280701754385965,
+          "interval_95": [
+            0.5526315789473685,
+            0.8859649122807017
+          ],
+          "positive_parents": 16,
+          "negative_parents": 0,
+          "tied_parents": 3
+        },
+        "selected_ties_best_fixed_on_all_parents": true,
+        "recorded_selection_consistent": true,
+        "recorded_totals_consistent": true
+      },
+      "tolerance": {
+        "selected_minus_sham": 1e-09,
+        "worst_minus_sham": 1e-09,
+        "endpoint_loss_minus_sham": 1e-09,
+        "selected_minus_endpoint_loss": 1e-09
+      },
+      "locations": [
+        "Section 4.3",
+        "Table 3",
+        "Figure 2",
+        "Section 4.5",
+        "Appendix D.5"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-ACTION-SELECT-2R",
+      "family": "C-FRONTIER-INTERVENE",
+      "status": "main",
+      "label": "Action selection, screened cohort 2 (48 parents)",
+      "artifacts": [
+        "frontier:intervention/action_selection_cohort2_screened.json"
+      ],
+      "derivation": "action_selection",
+      "expected": {
+        "n_parents": 48,
+        "held_out_branches_per_action": 6,
+        "selected_conversions": 195,
+        "selected_branches": 288,
+        "sham_conversions": 398,
+        "sham_branches": 1152,
+        "worst_conversions": 13,
+        "endpoint_loss_conversions": 12,
+        "best_fixed_action": "novel_coherent",
+        "best_fixed_conversions": 195,
+        "selected_minus_sham": {
+          "point": 0.3315972222222222,
+          "interval_95": [
+            0.2586805555555556,
+            0.4053819444444444
+          ],
+          "positive_parents": 36,
+          "negative_parents": 0,
+          "tied_parents": 12
+        },
+        "worst_minus_sham": {
+          "point": -0.3003472222222222,
+          "interval_95": [
+            -0.3741319444444444,
+            -0.22743055555555555
+          ],
+          "positive_parents": 1,
+          "negative_parents": 35,
+          "tied_parents": 12
+        },
+        "endpoint_loss_minus_sham": {
+          "point": -0.3038194444444444,
+          "interval_95": [
+            -0.3758680555555556,
+            -0.2326388888888889
+          ],
+          "positive_parents": 0,
+          "negative_parents": 36,
+          "tied_parents": 12
+        },
+        "selected_minus_endpoint_loss": {
+          "point": 0.6354166666666666,
+          "interval_95": [
+            0.5104166666666666,
+            0.7569444444444444
+          ],
+          "positive_parents": 36,
+          "negative_parents": 0,
+          "tied_parents": 12
+        },
+        "selected_ties_best_fixed_on_all_parents": true,
+        "recorded_selection_consistent": true,
+        "recorded_totals_consistent": true
+      },
+      "tolerance": {
+        "selected_minus_sham": 1e-09,
+        "worst_minus_sham": 1e-09,
+        "endpoint_loss_minus_sham": 1e-09,
+        "selected_minus_endpoint_loss": 1e-09
+      },
+      "locations": [
+        "Section 4.5",
+        "Appendix D.5"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-ACTION-SELECT-2U",
+      "family": "C-FRONTIER-INTERVENE",
+      "status": "appendix",
+      "label": "Action selection, unscreened cohort 2 (48 parents)",
+      "artifacts": [
+        "frontier:intervention/action_selection_cohort2_unscreened.json"
+      ],
+      "derivation": "action_selection",
+      "expected": {
+        "n_parents": 48,
+        "held_out_branches_per_action": 6,
+        "selected_conversions": 247,
+        "selected_branches": 288,
+        "sham_conversions": 714,
+        "sham_branches": 1152,
+        "worst_conversions": 122,
+        "endpoint_loss_conversions": 120,
+        "best_fixed_action": "novel_coherent",
+        "best_fixed_conversions": 247,
+        "selected_minus_sham": {
+          "point": 0.2378472222222222,
+          "interval_95": [
+            0.1623263888888889,
+            0.3168402777777778
+          ],
+          "positive_parents": 29,
+          "negative_parents": 0,
+          "tied_parents": 19
+        },
+        "worst_minus_sham": {
+          "point": -0.19618055555555555,
+          "interval_95": [
+            -0.2595486111111111,
+            -0.13541666666666666
+          ],
+          "positive_parents": 1,
+          "negative_parents": 28,
+          "tied_parents": 19
+        },
+        "endpoint_loss_minus_sham": {
+          "point": -0.203125,
+          "interval_95": [
+            -0.2673611111111111,
+            -0.14149305555555555
+          ],
+          "positive_parents": 1,
+          "negative_parents": 28,
+          "tied_parents": 19
+        },
+        "selected_minus_endpoint_loss": {
+          "point": 0.4409722222222222,
+          "interval_95": [
+            0.3159722222222222,
+            0.5659722222222222
+          ],
+          "positive_parents": 28,
+          "negative_parents": 0,
+          "tied_parents": 20
+        },
+        "selected_ties_best_fixed_on_all_parents": true,
+        "recorded_selection_consistent": true,
+        "recorded_totals_consistent": true
+      },
+      "tolerance": {
+        "selected_minus_sham": 1e-09,
+        "worst_minus_sham": 1e-09,
+        "endpoint_loss_minus_sham": 1e-09,
+        "selected_minus_endpoint_loss": 1e-09
+      },
+      "locations": [
+        "Appendix D.5"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-PYTHIA14M-W1",
+      "family": "C-FRONTIER-RELEASED",
+      "status": "main",
+      "label": "Pythia 14M restarts, wave 1: conversion by parent",
+      "artifacts": [
+        "frontier:released/pythia14m_restarts_wave1.json"
+      ],
+      "derivation": "pythia_restarts",
+      "expected": {
+        "parent_seeds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "row_totals": [
+          4,
+          4,
+          4,
+          3
+        ],
+        "row_events": [
+          4,
+          4,
+          4,
+          1
+        ],
+        "clusters": [
+          [
+            -5.313076506269738,
+            -5.213205783925156
+          ],
+          [
+            -4.7850049607297205,
+            -4.731493442616564
+          ],
+          [
+            -6.289715056723738,
+            -6.041888460199884
+          ],
+          [
+            -2.5256753475108056,
+            -2.3482742309570312
+          ]
+        ],
+        "clusters_disjoint": true,
+        "max_within_parent_range": 0.2478265965238542,
+        "homogeneity_p": 0.02857142857142857,
+        "homogeneity_fraction": "1/35",
+        "threshold_nats": -2.5,
+        "endpoint_step": 1750,
+        "n_branches": 15,
+        "all_events_below_threshold": true
+      },
+      "tolerance": {
+        "clusters": 1e-09,
+        "max_within_parent_range": 1e-09,
+        "homogeneity_p": 1e-09,
+        "threshold_nats": 1e-09
+      },
+      "locations": [
+        "Appendix F.3",
+        "Table 15"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-PYTHIA14M-W2",
+      "family": "C-FRONTIER-RELEASED",
+      "status": "main",
+      "label": "Pythia 14M restarts, wave 2: conversion by parent",
+      "artifacts": [
+        "frontier:released/pythia14m_restarts_wave2.json",
+        "frontier:released/pythia14m_restarts_wave1.json"
+      ],
+      "derivation": "pythia_restarts",
+      "expected": {
+        "parent_seeds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "row_totals": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "row_events": [
+          2,
+          2,
+          2,
+          0
+        ],
+        "clusters": [
+          [
+            -5.258111913153465,
+            -5.170823685666349
+          ],
+          [
+            -4.795936422145113,
+            -4.740369999662359
+          ],
+          [
+            -6.210591255350316,
+            -6.162441253662109
+          ],
+          [
+            -2.3130006181432847,
+            -2.3116554097926354
+          ]
+        ],
+        "clusters_disjoint": true,
+        "max_within_parent_range": 0.08728822748711629,
+        "homogeneity_p": 0.14285714285714285,
+        "homogeneity_fraction": "1/7",
+        "threshold_nats": -2.5,
+        "endpoint_step": 1750,
+        "n_branches": 8,
+        "all_events_below_threshold": true,
+        "max_distance_to_reference_cluster": 0.04238209825880723,
+        "branches_inside_reference_cluster": 4,
+        "pooled_row_totals": [
+          6,
+          6,
+          6,
+          5
+        ],
+        "pooled_row_events": [
+          6,
+          6,
+          6,
+          1
+        ],
+        "pooled_homogeneity_p": 0.000564652738565782,
+        "pooled_homogeneity_fraction": "1/1771"
+      },
+      "tolerance": {
+        "clusters": 1e-09,
+        "max_within_parent_range": 1e-09,
+        "homogeneity_p": 1e-09,
+        "threshold_nats": 1e-09,
+        "max_distance_to_reference_cluster": 1e-09,
+        "pooled_homogeneity_p": 1e-09
+      },
+      "locations": [
+        "Appendix F.3",
+        "Table 15"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-CASCADE",
+      "status": "main",
+      "label": "Readout plus branching the uncertain half: AUC, nested choice and cost",
+      "artifacts": [
+        "frontier:cascade/panel_readout_branches.json",
+        "frontier:cascade/readout_features.csv",
+        "frontier:calibration/carry_reset_parents.csv"
+      ],
+      "derivation": "cascade_readout",
+      "expected": {
+        "n_parents": 72,
+        "n_acquire": 16,
+        "branches_per_parent": 16,
+        "readout_auc": 0.8158482142857143,
+        "full_committor_auc": 0.9274553571428571,
+        "curve_width16": [
+          0.8158482142857143,
+          0.8303571428571429,
+          0.8805803571428571,
+          0.8995535714285714,
+          0.9486607142857143,
+          0.9252232142857143,
+          0.9274553571428571
+        ],
+        "curve_width8": [
+          0.8158482142857143,
+          0.8303199404761905,
+          0.8780115327380952,
+          0.8940178571428572,
+          0.9419363839285715,
+          0.9181026785714285,
+          0.9181901041666667
+        ],
+        "curve_width4": [
+          0.8158482142857143,
+          0.8300892857142858,
+          0.875868675595238,
+          0.8881343005952381,
+          0.9330078125,
+          0.9051525297619049,
+          0.8977380952380952
+        ],
+        "curve_width2": [
+          0.8158482142857143,
+          0.8292838541666667,
+          0.87296875,
+          0.8819624255952382,
+          0.9215420386904764,
+          0.8864936755952382,
+          0.8682738095238094
+        ],
+        "nested_auc": 0.9313616071428571,
+        "nested_folds_at_half": 71,
+        "nested_minus_full": 0.012749518116728004,
+        "nested_minus_full_ci95": [
+          -0.03766407119021137,
+          0.09339253917378906
+        ],
+        "half_branched_width16_auc": 0.9486607142857143,
+        "half_branched_minus_full": 0.021205357142857206,
+        "half_branched_minus_full_ci95": [
+          -0.040659340659340626,
+          0.10749999999999975
+        ],
+        "half_branched_minus_readout": 0.1328125,
+        "half_branched_minus_readout_ci95": [
+          0.052627517868745886,
+          0.23399600906193188
+        ],
+        "half_branched_width2_cost_fraction": 0.0625,
+        "training_parents": 400,
+        "training_acquire": 133,
+        "training_seed_first": 3000,
+        "training_seed_last": 3399,
+        "training_disjoint_from_panel": true,
+        "feature_count": 10,
+        "refit_readout_auc": 0.8158482142857143,
+        "refit_max_abs_difference_below_0p005": true
+      },
+      "tolerance": {
+        "half_branched_minus_full_ci95": 1e-09,
+        "half_branched_minus_readout_ci95": 1e-09,
+        "nested_minus_full_ci95": 1e-09
+      },
+      "locations": [
+        "Section 4.2",
+        "Appendix E.2",
+        "Table 13"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-DOSING",
+      "status": "main",
+      "label": "Committor-stratified dosing versus fixed and shuffled doses",
+      "artifacts": [
+        "frontier:dosing/dose_results.json"
+      ],
+      "derivation": "committor_dosing",
+      "expected": {
+        "n_parents": 48,
+        "strata_sizes": [
+          6,
+          8,
+          34
+        ],
+        "guided_acquisitions": 47,
+        "guided_pulse_updates": 2630,
+        "fixed_dose_acquisitions": [
+          8,
+          22,
+          37,
+          43,
+          47
+        ],
+        "best_fixed_dose_pulse_updates": 3600,
+        "pulse_update_saving_vs_best_fixed": 0.2694444444444445,
+        "leave_one_out_plan_identical": true,
+        "leave_one_out_plan_is_rule": true,
+        "shuffled_expectation": 37.958333333333336,
+        "shuffled_max": 45,
+        "shuffles_reaching_guided": 0,
+        "difference_per_parent": 0.1883680555555555,
+        "difference_bootstrap_95": [
+          0.11762152777777797,
+          0.24392361111111086
+        ]
+      },
+      "tolerance": {
+        "difference_bootstrap_95": 1e-09
+      },
+      "locations": [
+        "Section 4.3",
+        "Table 3",
+        "Appendix D.3"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-DOSE-RESPONSE",
+      "status": "main",
+      "label": "Dose response over the 48-parent census",
+      "artifacts": [
+        "frontier:dosing/dose_results.json"
+      ],
+      "derivation": "dose_response",
+      "expected": {
+        "n_parents": 48,
+        "dose_zero_acquisitions": 8,
+        "risk_differences": [
+          0.25,
+          0.5625,
+          0.6666666666666666,
+          0.7708333333333334
+        ],
+        "intervals_95": [
+          [
+            0.125,
+            0.375
+          ],
+          [
+            0.4166666666666667,
+            0.7083333333333334
+          ],
+          [
+            0.5208333333333334,
+            0.7916666666666666
+          ],
+          [
+            0.6458333333333334,
+            0.875
+          ]
+        ],
+        "control_only_pairs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "spearman_starting_q_vs_required_dose": -0.6785410546302914,
+        "required_dose_counts": [
+          8,
+          12,
+          15,
+          7,
+          4,
+          2
+        ]
+      },
+      "locations": [
+        "Section 4.3",
+        "Figure 2",
+        "Appendix D.3",
+        "Table 9"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-STEER-SCREEN",
+      "status": "appendix",
+      "label": "Pythia 14M reset screen, 17 parents",
+      "artifacts": [
+        "frontier:steering/branch_endpoints.csv"
+      ],
+      "derivation": "steering_screen",
+      "expected": {
+        "n_parents": 17,
+        "n_branches": 68,
+        "step512_branches": 40,
+        "step1000_branches": 28,
+        "step512_seeds_all_zero": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "step512_endpoint_range": [
+          -0.3610825234271111,
+          -0.13034544599817188
+        ],
+        "step1000_seeds_all_converting": [
+          0,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "step1000_converting_endpoint_range": [
+          -6.638762778424201,
+          -4.996618636110995
+        ],
+        "step1000_seeds_zero": [
+          4
+        ],
+        "step1000_zero_endpoint_range": [
+          -2.323056809445646,
+          -2.203732267339179
+        ],
+        "branches_per_parent": [
+          4
+        ]
+      },
+      "locations": [
+        "Appendix F.3"
+      ],
+      "tolerance": {
+        "step512_endpoint_range": 1e-09,
+        "step1000_converting_endpoint_range": 1e-09,
+        "step1000_zero_endpoint_range": 1e-09
+      }
+    },
+    {
+      "id": "C-FRONTIER-STEER-DOSE-30-50",
+      "status": "appendix",
+      "label": "Pythia 14M pulse, 160 of 512 sequences, 50 updates",
+      "artifacts": [
+        "frontier:steering/RECOVERY_RESULTS.json",
+        "frontier:steering/branch_endpoints.csv"
+      ],
+      "derivation": "steering_dose",
+      "dose": "30pct_50u",
+      "expected": {
+        "pulse_acquired": [
+          0,
+          8
+        ],
+        "matched_control_acquired": [
+          0,
+          8
+        ],
+        "restarts_acquired": [
+          0,
+          8
+        ],
+        "pulse_endpoint_mean": -2.2556707503947804,
+        "pulse_endpoint_range": [
+          -2.4192686689660903,
+          -2.1573932728868854
+        ],
+        "matched_control_endpoint_mean": -2.300104567345153,
+        "restarts_endpoint_mean": -2.347926403613801,
+        "pulse_minus_matched_control": 0.04443381695037241,
+        "welch_p": 0.26678359112069167,
+        "ranges_disjoint": false,
+        "pulse_natural_text_readout": -1.7440847386705114,
+        "matched_control_natural_text_readout": -1.7599062260161056,
+        "secondary_differences": [
+          0.07078728468521778,
+          0.04790876288163037,
+          0.015821487345594187
+        ],
+        "pulse_training_loss": 4.4424265176057816,
+        "matched_control_training_loss": 4.428377814590931,
+        "step512_stage2_acquired": [
+          0,
+          45
+        ],
+        "step512_stage2_arm_mean_range": [
+          -0.2741212699913321,
+          -0.21165450075839434
+        ]
+      },
+      "locations": [
+        "Appendix F.3",
+        "Figure 6"
+      ],
+      "tolerance": {
+        "pulse_endpoint_mean": 1e-09,
+        "pulse_endpoint_range": 1e-09,
+        "matched_control_endpoint_mean": 1e-09,
+        "restarts_endpoint_mean": 1e-09,
+        "pulse_minus_matched_control": 1e-09,
+        "welch_p": 1e-09,
+        "pulse_natural_text_readout": 1e-09,
+        "matched_control_natural_text_readout": 1e-09,
+        "secondary_differences": 1e-09,
+        "pulse_training_loss": 1e-09,
+        "matched_control_training_loss": 1e-09,
+        "step512_stage2_arm_mean_range": 1e-09
+      }
+    },
+    {
+      "id": "C-FRONTIER-STEER-DOSE-100-50",
+      "status": "appendix",
+      "label": "Pythia 14M pulse, all 512 sequences, 50 updates",
+      "artifacts": [
+        "frontier:steering/RECOVERY_RESULTS.json"
+      ],
+      "derivation": "steering_dose",
+      "dose": "100pct_50u",
+      "expected": {
+        "pulse_acquired": [
+          8,
+          8
+        ],
+        "matched_control_acquired": [
+          6,
+          6
+        ],
+        "restarts_acquired": [
+          0,
+          8
+        ],
+        "pulse_endpoint_mean": -2.7038406818471055,
+        "pulse_endpoint_range": [
+          -2.74981234936004,
+          -2.6348344518783247
+        ],
+        "matched_control_endpoint_mean": -2.6804527120387305,
+        "restarts_endpoint_mean": -2.347926403613801,
+        "pulse_minus_matched_control": -0.023387969808374987,
+        "welch_p": 0.25531506132965326,
+        "ranges_disjoint": false,
+        "pulse_natural_text_readout": -1.7951773024619895,
+        "matched_control_natural_text_readout": -1.8004516777417336,
+        "secondary_differences": [
+          0.0033888160318564786,
+          -0.030844711839106864,
+          0.00527437527974417
+        ],
+        "pulse_training_loss": 4.4183344431221485,
+        "matched_control_training_loss": 4.3960897127787275
+      },
+      "locations": [
+        "Appendix F.3",
+        "Figure 6"
+      ],
+      "tolerance": {
+        "pulse_endpoint_mean": 1e-09,
+        "pulse_endpoint_range": 1e-09,
+        "matched_control_endpoint_mean": 1e-09,
+        "restarts_endpoint_mean": 1e-09,
+        "pulse_minus_matched_control": 1e-09,
+        "welch_p": 1e-09,
+        "pulse_natural_text_readout": 1e-09,
+        "matched_control_natural_text_readout": 1e-09,
+        "secondary_differences": 1e-09,
+        "pulse_training_loss": 1e-09,
+        "matched_control_training_loss": 1e-09
+      }
+    },
+    {
+      "id": "C-FRONTIER-STEER-DOSE-30-250",
+      "status": "main",
+      "label": "Pythia 14M pulse, 160 of 512 sequences, 250 updates",
+      "artifacts": [
+        "frontier:steering/RECOVERY_RESULTS.json"
+      ],
+      "derivation": "steering_dose",
+      "dose": "30pct_250u",
+      "bar_free_interval": [
+        -2.75,
+        -6.7
+      ],
+      "expected": {
+        "pulse_acquired": [
+          8,
+          8
+        ],
+        "matched_control_acquired": [
+          7,
+          8
+        ],
+        "restarts_acquired": [
+          0,
+          8
+        ],
+        "pulse_endpoint_mean": -7.035749435424805,
+        "pulse_endpoint_range": [
+          -7.228973064016788,
+          -6.732679813466174
+        ],
+        "matched_control_endpoint_mean": -2.620064999194856,
+        "restarts_endpoint_mean": -2.347926403613801,
+        "pulse_minus_matched_control": -4.415684436229949,
+        "welch_p": 2.447412905998686e-15,
+        "ranges_disjoint": true,
+        "pulse_natural_text_readout": -2.1133417728099415,
+        "matched_control_natural_text_readout": -1.8031645074803777,
+        "secondary_differences": [
+          -4.162301602570907,
+          -4.1635287535818,
+          -0.3101772653295638
+        ],
+        "pulse_training_loss": 4.332737300544977,
+        "matched_control_training_loss": 4.424356333911419,
+        "bar_free_separation": true
+      },
+      "locations": [
+        "Section 4.6",
+        "Figure 3",
+        "Appendix F.3",
+        "Figure 6"
+      ],
+      "tolerance": {
+        "pulse_endpoint_mean": 1e-09,
+        "pulse_endpoint_range": 1e-09,
+        "matched_control_endpoint_mean": 1e-09,
+        "restarts_endpoint_mean": 1e-09,
+        "pulse_minus_matched_control": 1e-09,
+        "welch_p": 1e-09,
+        "pulse_natural_text_readout": 1e-09,
+        "matched_control_natural_text_readout": 1e-09,
+        "secondary_differences": 1e-09,
+        "pulse_training_loss": 1e-09,
+        "matched_control_training_loss": 1e-09
+      }
+    },
+    {
+      "id": "C-FRONTIER-PANEL-ALLOCATION",
+      "status": "main",
+      "label": "Forecast-guided pulse allocation versus random and waiting, 72 parents",
+      "artifacts": [
+        "frontier:prefix_targeting/RESULTS.json"
+      ],
+      "derivation": "prefix_allocation",
+      "expected": {
+        "n_parents": 72,
+        "guided_acquisitions": 63,
+        "random_expectation": 55.58333333333333,
+        "forecast_auc_vs_own": 0.9202008928571429,
+        "untreated_acquisitions": 16,
+        "treat_all_step100": 66,
+        "treat_all_step2600": 69,
+        "wait_acquisitions": 69,
+        "committor_set_at_step2600": 66,
+        "wait_set_at_step100": 66,
+        "acquired_by_step2600": 16,
+        "guided_minus_wait": -0.08333333333333333,
+        "guided_minus_wait_ci95": [
+          -0.16666666666666666,
+          -0.013888888888888888
+        ],
+        "parents_favouring_wait": 7,
+        "parents_favouring_guided": 1
+      },
+      "locations": [
+        "Section 4.3",
+        "Table 3",
+        "Section 4.5",
+        "Appendix D.5"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-PANEL-DEADLINES",
+      "status": "appendix",
+      "label": "Acquisitions by deadline, targeting versus waiting",
+      "artifacts": [
+        "frontier:prefix_targeting/DEADLINE_CURVE.json"
+      ],
+      "derivation": "json_fields",
+      "selectors": {
+        "acquired_by_deadline": "/acquired_by_deadline"
+      },
+      "expected": {
+        "acquired_by_deadline": {
+          "1000": {
+            "committor_100": 60,
+            "wait_2600": 13,
+            "untreated": 13
+          },
+          "2000": {
+            "committor_100": 63,
+            "wait_2600": 16,
+            "untreated": 16
+          },
+          "2600": {
+            "committor_100": 63,
+            "wait_2600": 16,
+            "untreated": 16
+          },
+          "3000": {
+            "committor_100": 63,
+            "wait_2600": 69,
+            "untreated": 16
+          },
+          "4000": {
+            "committor_100": 63,
+            "wait_2600": 69,
+            "untreated": 16
+          },
+          "5000": {
+            "committor_100": 63,
+            "wait_2600": 69,
+            "untreated": 16
+          },
+          "10000": {
+            "committor_100": 63,
+            "wait_2600": 69,
+            "untreated": 16
+          }
+        }
+      },
+      "locations": [
+        "Section 4.5",
+        "Appendix D.5"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-BRANCH-BUDGET",
+      "status": "main",
+      "label": "Allocation with forecasts from 8 or 4 branches",
+      "artifacts": [
+        "frontier:budget_replay/results.json"
+      ],
+      "derivation": "json_fields",
+      "selectors": {
+        "b8_mean": "/budgets/8/sealed_rule/acquisitions_mean",
+        "b8_p2.5": "/budgets/8/sealed_rule/acquisitions_p2.5",
+        "b8_p97.5": "/budgets/8/sealed_rule/acquisitions_p97.5",
+        "b8_min": "/budgets/8/sealed_rule/acquisitions_min",
+        "b4_mean": "/budgets/4/sealed_rule/acquisitions_mean",
+        "b4_p2.5": "/budgets/4/sealed_rule/acquisitions_p2.5",
+        "b4_p97.5": "/budgets/4/sealed_rule/acquisitions_p97.5",
+        "b4_min": "/budgets/4/sealed_rule/acquisitions_min",
+        "b8_all_above_random": "/budgets/8/sealed_rule/fraction_exceeding_registered_random_expectation_55.58",
+        "b4_all_above_random": "/budgets/4/sealed_rule/fraction_exceeding_registered_random_expectation_55.58",
+        "permuted_mean": "/negative_control_permuted_forecasts_B16/acquisitions_mean",
+        "permuted_reaching_63": "/negative_control_permuted_forecasts_B16/fraction_reaching_63",
+        "random_expectation": "/reproduction_at_B16/exact_random_expectation_at_k57"
+      },
+      "expected": {
+        "b8_mean": 62.824,
+        "b8_p2.5": 62.0,
+        "b8_p97.5": 64.0,
+        "b8_min": 61,
+        "b4_mean": 62.756,
+        "b4_p2.5": 62.0,
+        "b4_p97.5": 64.0,
+        "b4_min": 61,
+        "b8_all_above_random": 1.0,
+        "b4_all_above_random": 1.0,
+        "permuted_mean": 55.744,
+        "permuted_reaching_63": 0.0,
+        "random_expectation": 55.583333333333336
+      },
+      "locations": [
+        "Section 4.5",
+        "Appendix D.5"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-BUDGET-SWEEP",
+      "status": "main",
+      "label": "Guided versus random allocation across slot budgets",
+      "artifacts": [
+        "frontier:intervention/allocation_budget_sweep.json"
+      ],
+      "derivation": "json_fields",
+      "selectors": {
+        "rows": "/rows"
+      },
+      "expected": {
+        "rows": [
+          {
+            "K": 5,
+            "guided_expected_over_ties": 20.25925925925926,
+            "guided_parent_order": 20,
+            "random_expected": 19.47222222222222,
+            "gain": 0.7870370370370371,
+            "gain_per_slot": 0.1574074074074074,
+            "boundary_bin": null
+          },
+          {
+            "K": 10,
+            "guided_expected_over_ties": 24.51851851851852,
+            "guided_parent_order": 24,
+            "random_expected": 22.944444444444443,
+            "gain": 1.5740740740740742,
+            "gain_per_slot": 0.1574074074074074,
+            "boundary_bin": null
+          },
+          {
+            "K": 20,
+            "guided_expected_over_ties": 33.03703703703704,
+            "guided_parent_order": 31,
+            "random_expected": 29.88888888888889,
+            "gain": 3.1481481481481484,
+            "gain_per_slot": 0.1574074074074074,
+            "boundary_bin": null
+          },
+          {
+            "K": 30,
+            "guided_expected_over_ties": 41.55555555555556,
+            "guided_parent_order": 41,
+            "random_expected": 36.833333333333336,
+            "gain": 4.722222222222222,
+            "gain_per_slot": 0.1574074074074074,
+            "boundary_bin": null
+          },
+          {
+            "K": 40,
+            "guided_expected_over_ties": 50.074074074074076,
+            "guided_parent_order": 49,
+            "random_expected": 43.77777777777778,
+            "gain": 6.296296296296297,
+            "gain_per_slot": 0.1574074074074074,
+            "boundary_bin": null
+          },
+          {
+            "K": 57,
+            "guided_expected_over_ties": 63.5,
+            "guided_parent_order": 63,
+            "random_expected": 55.583333333333336,
+            "gain": 7.916666666666667,
+            "gain_per_slot": 0.1388888888888889,
+            "boundary_bin": null
+          }
+        ]
+      },
+      "locations": [
+        "Appendix D.5"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-FRESH-COHORT",
+      "status": "main",
+      "label": "Fresh nine-parent cohort: pulse versus control and random change",
+      "artifacts": [
+        "frontier:intervention/freshcohort_results.json"
+      ],
+      "derivation": "fresh_cohort",
+      "expected": {
+        "n_parents": 9,
+        "arm_acquisitions": [
+          7,
+          0,
+          1
+        ],
+        "treatment_minus_control": 0.7777777777777778,
+        "treatment_minus_control_ci95": [
+          0.4444444444444444,
+          1.0
+        ],
+        "treatment_minus_control_signs": [
+          7,
+          0,
+          2
+        ],
+        "treatment_minus_control_sign_p": 0.0078125,
+        "attainable_minimum_sign_p": 0.001953125,
+        "treatment_minus_random_change": 0.6666666666666666,
+        "treatment_minus_random_change_ci95": [
+          0.3333333333333333,
+          1.0
+        ],
+        "treatment_minus_random_change_signs": [
+          6,
+          0,
+          3
+        ]
+      },
+      "locations": [
+        "Section 4.3",
+        "Table 3",
+        "Appendix D.1",
+        "Table 8"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-FACTORIAL",
+      "status": "main",
+      "label": "42-parent factorial: alignment and novelty of pulse data",
+      "artifacts": [
+        "frontier:intervention/factorial_parents.csv",
+        "frontier:intervention/factorial_arm_rates.json"
+      ],
+      "derivation": "factorial",
+      "expected": {
+        "n_parents": 42,
+        "aligned_pulse": 39,
+        "familiar_replay": 3,
+        "novel_shuffle": 21,
+        "ordinary_training": 2,
+        "random_change_same_size": 0,
+        "recorded_counts_match_parents": true,
+        "aligned_minus_novel_shuffle": 0.47023809523809523,
+        "aligned_minus_novel_shuffle_ci95": [
+          0.34523809523809523,
+          0.5952380952380952
+        ],
+        "aligned_minus_novel_shuffle_signs": [
+          27,
+          0,
+          15
+        ],
+        "interaction": 0.8511904761904762,
+        "interaction_ci95": [
+          0.7202380952380952,
+          0.9702380952380952
+        ],
+        "interaction_signs": [
+          37,
+          0,
+          5
+        ]
+      },
+      "locations": [
+        "Section 4.3",
+        "Table 3",
+        "Figure 2",
+        "Appendix D.3"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-PARITY-MATCHED",
+      "status": "main",
+      "label": "Sparse parity: treatment versus matched-label control",
+      "artifacts": [
+        "frontier:intervention/parity_parents.csv"
+      ],
+      "derivation": "parity_matched_control",
+      "expected": {
+        "n_parents": 7,
+        "treatment": [
+          50,
+          56
+        ],
+        "matched_control": [
+          0,
+          56
+        ],
+        "control": [
+          0,
+          56
+        ],
+        "effects": [
+          0.375,
+          1.0,
+          1.0,
+          1.0,
+          0.875,
+          1.0,
+          1.0
+        ],
+        "mean_effect": 0.8928571428571429,
+        "mean_effect_ci95": [
+          0.7142857142857143,
+          1.0
+        ],
+        "positive_parents": 7,
+        "sign_p": 0.0078125
+      },
+      "locations": [
+        "Section 4.3",
+        "Table 3",
+        "Appendix D.4",
+        "Table 10"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-REPLICATION16",
+      "status": "main",
+      "label": "Fresh 16-parent replication: treatment versus ordinary training",
+      "artifacts": [
+        "frontier:intervention/replication_parents.csv"
+      ],
+      "derivation": "replication",
+      "expected": {
+        "n_parents": 16,
+        "treatment_acquisitions": 15,
+        "control_acquisitions": 1,
+        "risk_difference": 0.875,
+        "risk_difference_ci95": [
+          0.6875,
+          1.0
+        ],
+        "treatment_only_control_only_concordant": [
+          14,
+          0,
+          2
+        ]
+      },
+      "locations": [
+        "Section 4.3",
+        "Appendix D.1",
+        "Table 8"
+      ]
+    },
+    {
+      "id": "C-INT-BLOCKS",
+      "status": "main",
+      "label": "Four intervention blocks, 51 parents: treatment, control, random change",
+      "artifacts": [
+        "frontier:intervention/block_parents.csv",
+        "frontier:intervention/freshcohort_results.json"
+      ],
+      "derivation": "intervention_blocks",
+      "expected": {
+        "blocks": [
+          "1400s",
+          "1500s",
+          "1600s",
+          "1300s"
+        ],
+        "block_parents_treatment_control_rd_ci95": [
+          [
+            7,
+            6,
+            0,
+            0.8571428571428571,
+            0.5714285714285714,
+            1.0
+          ],
+          [
+            19,
+            18,
+            1,
+            0.8947368421052632,
+            0.7368421052631579,
+            1.0
+          ],
+          [
+            16,
+            15,
+            1,
+            0.875,
+            0.6875,
+            1.0
+          ],
+          [
+            9,
+            7,
+            0,
+            0.7777777777777778,
+            0.4444444444444444,
+            1.0
+          ]
+        ],
+        "n_parents": 51,
+        "treatment_acquisitions": 46,
+        "control_acquisitions": 2,
+        "random_change_acquisitions": 1,
+        "treatment_minus_control": 0.8627450980392157,
+        "treatment_minus_control_ci95": [
+          0.7647058823529411,
+          0.9411764705882353
+        ],
+        "treatment_minus_control_signs": [
+          44,
+          0,
+          7
+        ],
+        "treatment_minus_control_sign_p": 5.684341886080802e-14,
+        "treatment_minus_random_change": 0.8823529411764706,
+        "treatment_minus_random_change_ci95": [
+          0.7843137254901961,
+          0.9607843137254902
+        ],
+        "treatment_minus_random_change_signs": [
+          45,
+          0,
+          6
+        ],
+        "treatment_minus_random_change_sign_p": 2.842170943040401e-14
+      },
+      "locations": [
+        "Section 4.3",
+        "Table 3",
+        "Figure 2",
+        "Appendix D.1",
+        "Table 8"
+      ]
+    },
+    {
+      "id": "C-INT-FACTORIAL-CONTROLS",
+      "status": "main",
+      "label": "42 factorial parents against ordinary training and random change",
+      "artifacts": [
+        "frontier:intervention/block_parents.csv",
+        "frontier:intervention/factorial_parents.csv"
+      ],
+      "derivation": "factorial_controls",
+      "expected": {
+        "n_parents": 42,
+        "ordinary_training": 2,
+        "random_change": 0,
+        "novel_shuffle": 21,
+        "shuffle_minus_ordinary": 0.4523809523809524,
+        "shuffle_minus_ordinary_ci95": [
+          0.30952380952380953,
+          0.5952380952380952
+        ],
+        "aligned_minus_shuffle": 0.42857142857142855,
+        "aligned_minus_shuffle_ci95": [
+          0.2857142857142857,
+          0.5714285714285714
+        ],
+        "aligned_minus_shuffle_signs": [
+          18,
+          0,
+          24
+        ],
+        "matches_factorial_records": true
+      },
+      "locations": [
+        "Section 4.3",
+        "Table 3",
+        "Figure 2",
+        "Appendix D.3"
+      ]
+    },
+    {
+      "id": "C-INT-HORIZON-100K",
+      "status": "main",
+      "label": "16-parent replication continued to 100,000 updates",
+      "artifacts": [
+        "frontier:intervention/horizon_parents.csv",
+        "frontier:intervention/replication_parents.csv"
+      ],
+      "derivation": "horizon_extension",
+      "expected": {
+        "n_parents": 16,
+        "treatment_acquisitions": [
+          15,
+          15
+        ],
+        "control_acquisitions": [
+          1,
+          1
+        ],
+        "risk_difference_10000": 0.875,
+        "risk_difference_100000": 0.875,
+        "risk_difference_100000_ci95": [
+          0.6875,
+          1.0
+        ],
+        "change": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ],
+        "attainable_change": [
+          -0.9375,
+          0.0625
+        ],
+        "matches_replication_records": true
+      },
+      "locations": [
+        "Section 4.3",
+        "Appendix D.1"
+      ]
+    },
+    {
+      "id": "C-INT-MODADD",
+      "status": "main",
+      "label": "Modular addition, eight parents: treatment, control, random change",
+      "artifacts": [
+        "frontier:intervention/modadd_parents.csv"
+      ],
+      "derivation": "modadd_intervention",
+      "horizon": 67150,
+      "expected": {
+        "n_parents": 8,
+        "acquisitions": [
+          5,
+          3,
+          4
+        ],
+        "acquisitions_at_50000": [
+          0,
+          0,
+          0
+        ],
+        "acquisitions_at_90000": [
+          8,
+          8,
+          7
+        ],
+        "treatment_minus_control": 0.25,
+        "treatment_minus_control_ci95": [
+          0.0,
+          0.625
+        ],
+        "treatment_minus_control_signs": [
+          2,
+          0,
+          6
+        ],
+        "treatment_minus_control_sign_p": 0.25,
+        "treatment_minus_random_change": 0.125,
+        "treatment_minus_random_change_ci95": [
+          0.0,
+          0.375
+        ],
+        "treatment_minus_random_change_signs": [
+          1,
+          0,
+          7
+        ],
+        "treatment_minus_random_change_sign_p": 0.5
+      },
+      "locations": [
+        "Section 4.3",
+        "Appendix D.4"
+      ]
+    },
+    {
+      "id": "C-CAL-CARRY",
+      "status": "main",
+      "label": "Reset and carry forecasts against own outcomes, 72 ICL parents",
+      "artifacts": [
+        "frontier:calibration/carry_reset_parents.csv"
+      ],
+      "derivation": "carry_calibration",
+      "expected": {
+        "n_parents": 72,
+        "own_acquisitions": 16,
+        "reset_minus_outcome": [
+          -0.06510416666666667,
+          -0.1232638888888889,
+          -0.016493055555555556
+        ],
+        "carry_minus_outcome": [
+          0.024305555555555556,
+          -0.019097222222222224,
+          0.06770833333333333
+        ],
+        "carry_minus_reset": [
+          0.08940972222222222,
+          0.052083333333333336,
+          0.13194444444444445
+        ],
+        "carry_minus_reset_signs": [
+          23,
+          2,
+          47
+        ]
+      },
+      "locations": [
+        "Section 4.1",
+        "Appendix A.2",
+        "Appendix B.2",
+        "Appendix B.3",
+        "Table 5"
+      ]
+    },
+    {
+      "id": "C-CMP-CHECKPOINT",
+      "status": "main",
+      "label": "Checkpoint comparators against the committor (Tables 1 and 5)",
+      "artifacts": [
+        "frontier:comparators/panel_scores.csv",
+        "frontier:comparators/source_variant_scores.csv",
+        "frontier:comparators/fourier_scores.csv"
+      ],
+      "derivation": "panel_comparators",
+      "expected": {
+        "n_parents": 93,
+        "n_clusters": 86,
+        "committor_auc": 0.9625390218522373,
+        "attention_entropy_auc": 0.7939646201873048,
+        "attention_entropy_auc_ci95": [
+          0.6752131287297528,
+          0.8887330194182849
+        ],
+        "attention_entropy_brier_proxy": 0.6202416159053828,
+        "attention_entropy_brier_proxy_ci95": [
+          0.5232820921497847,
+          0.7178308021044131
+        ],
+        "gap_attention_entropy": [
+          0.16857440166493243,
+          0.07061156398405706,
+          0.2855938240231814
+        ],
+        "gap_source_threshold_spectral_entropy": [
+          0.24444444444444446,
+          0.009803921568627416,
+          0.588978174603174
+        ],
+        "gap_source_code_ildr": [
+          0.375,
+          0.0,
+          1.0
+        ],
+        "gap_restricted_loss": [
+          0.375,
+          0.0,
+          1.0
+        ],
+        "gap_commutator_defect": [
+          0.44588969823100943,
+          0.3119974538169807,
+          0.581131132392473
+        ],
+        "gap_excluded_loss": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "gap_fourier_gini": [
+          0.375,
+          0.0,
+          1.0
+        ],
+        "gap_initialization_relative_ildr": [
+          0.3033298647242456,
+          0.14768951612903225,
+          0.4704424366616989
+        ],
+        "gap_initialization_relative_ildr_modular_s5": [
+          0.28888888888888886,
+          0.028846153846153855,
+          0.6176470588235294
+        ],
+        "gap_initialization_relative_spectral_entropy": [
+          0.26066597294484917,
+          0.1277685788787483,
+          0.4126984126984127
+        ],
+        "gap_attention_entropy_icl": [
+          0.2366071428571428,
+          0.0636160714285714,
+          0.4185140171004843
+        ],
+        "gap_attention_entropy_modular": [
+          0.25,
+          0.0,
+          0.75
+        ],
+        "gap_commutator_defect_modular": [
+          0.375,
+          0.0,
+          1.0
+        ],
+        "gap_spectral_entropy_modular": [
+          0.75,
+          0.25,
+          1.0
+        ],
+        "paired_comparisons": 23,
+        "comparisons_favoring_committor": 23,
+        "intervals_excluding_zero": 11
+      },
+      "locations": [
+        "Section 4.1",
+        "Table 2",
+        "Appendix C",
+        "Table 7"
+      ]
+    },
+    {
+      "id": "C-CMP-LCPFN",
+      "status": "main",
+      "label": "LC-PFN on the 93 parents and on its own prior",
+      "artifacts": [
+        "frontier:comparators/panel_scores.csv",
+        "frontier:comparators/lcpfn_prior_curves.csv"
+      ],
+      "derivation": "lcpfn",
+      "expected": {
+        "lcpfn_auc": 0.42065556711758584,
+        "lcpfn_auc_ci95": [
+          0.2707518530673668,
+          0.5953556281069984
+        ],
+        "lcpfn_brier": 0.28803106451612903,
+        "committor_minus_lcpfn": [
+          0.5418834547346514,
+          0.34374890734265734,
+          0.7095084343500528
+        ],
+        "exact_bin_auc": 0.4237773152965661,
+        "exact_bin_auc_ci95": [
+          0.27113299967663224,
+          0.5987655270655271
+        ],
+        "systems": [
+          "icl_full",
+          "icl_panel",
+          "icl_repl",
+          "modadd",
+          "s5_permcomp"
+        ],
+        "exact_bin_auc_by_system": [
+          0.75,
+          0.7436974789915967,
+          0.6947368421052632,
+          0.625,
+          0.2692307692307692
+        ],
+        "prior_curves": 256,
+        "prior_auc": 0.9939587775408671,
+        "prior_auc_ci95": [
+          0.9871697441930141,
+          0.9985921341480536
+        ]
+      },
+      "locations": [
+        "Section 4.1",
+        "Table 2",
+        "Appendix C"
+      ]
+    },
+    {
+      "id": "C-CMP-FOURIER",
+      "status": "main",
+      "label": "Fourier synchronization on its 21 eligible parents",
+      "artifacts": [
+        "frontier:comparators/fourier_scores.csv"
+      ],
+      "derivation": "fourier_synchronization",
+      "expected": {
+        "n_parents": 21,
+        "n_clusters": 14,
+        "committor_auc": 1.0,
+        "committor_brier": 0.0003720238095238095,
+        "fourier_auc": 0.7388888888888889,
+        "fourier_auc_ci95": [
+          0.4117647058823529,
+          1.0
+        ],
+        "fourier_brier": 0.21989158561313213,
+        "fourier_brier_ci95": [
+          0.13299154310071876,
+          0.32074134528083575
+        ],
+        "fourier_minus_committor_auc": [
+          -0.26111111111111107,
+          -0.5882352941176471,
+          0.0
+        ],
+        "fourier_minus_committor_brier": [
+          0.21951956180360832,
+          0.13296265011605518,
+          0.32001132238287666
+        ],
+        "mlp_output_auc": 0.85,
+        "mlp_output_auc_ci95": [
+          0.6561586850649351,
+          1.0
+        ],
+        "mlp_output_brier": 0.1379130079201102,
+        "mlp_output_brier_ci95": [
+          0.05519416092472713,
+          0.24446576049389274
+        ],
+        "gap_all_pairs": [
+          0.25555555555555554,
+          0.0,
+          0.59375
+        ],
+        "gap_attention_output": [
+          0.21666666666666667,
+          0.0,
+          0.5166666666666666
+        ],
+        "gap_mlp_output": [
+          0.15000000000000002,
+          0.0,
+          0.3438413149350649
+        ],
+        "gap_modular_top2_s5_k1": [
+          0.30000000000000004,
+          0.0,
+          0.6617647058823529
+        ],
+        "gap_pre_nonlinearity": [
+          0.2666666666666667,
+          0.0,
+          0.6060606060606061
+        ],
+        "gap_source_sync_indicator": [
+          0.2833333333333333,
+          0.09375,
+          0.5318181818181817
+        ],
+        "gap_training_pairs": [
+          0.22777777777777775,
+          0.0,
+          0.5476190476190477
+        ],
+        "audit_brier_gap_range": [
+          0.13754098411058638,
+          0.3329613095238095
+        ],
+        "audit_brier_intervals_exclude_zero": true
+      },
+      "locations": [
+        "Section 4.1",
+        "Table 2",
+        "Appendix C",
+        "Table 7"
+      ]
+    },
+    {
+      "id": "C-COST-DECISION-TIME",
+      "status": "main",
+      "label": "Restart versus direct continuation at equal decision times (Tables 9, 10)",
+      "artifacts": [
+        "frontier:cost/decision_time_scores.csv"
+      ],
+      "derivation": "decision_time",
+      "expected": {
+        "n_parents": 93,
+        "n_clusters": 86,
+        "taus": [
+          0.0,
+          0.1,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "restart_auc_brier": [
+          [
+            0.5,
+            0.3333333333333333
+          ],
+          [
+            0.7372528616024974,
+            0.19338037634408603
+          ],
+          [
+            0.8168574401664932,
+            0.14805947580645162
+          ],
+          [
+            0.927159209157128,
+            0.06888440860215053
+          ],
+          [
+            0.9451092611862643,
+            0.05628360215053763
+          ],
+          [
+            0.9625390218522373,
+            0.045572916666666664
+          ]
+        ],
+        "direct_auc_brier": [
+          [
+            0.5,
+            0.3333333333333333
+          ],
+          [
+            0.7419354838709677,
+            0.17204301075268819
+          ],
+          [
+            0.8387096774193549,
+            0.10752688172043011
+          ],
+          [
+            0.9516129032258065,
+            0.03225806451612903
+          ],
+          [
+            0.9838709677419355,
+            0.010752688172043012
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "base_rate_auc_brier": [
+          0.5,
+          0.2222222222222222
+        ],
+        "restart_minus_direct_auc": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.004682622268470382,
+            -0.06424504120236174,
+            0.05784275480987097
+          ],
+          [
+            -0.021852237252861673,
+            -0.09313754949095022,
+            0.044642857142857095
+          ],
+          [
+            -0.024453694068678478,
+            -0.08952146574458539,
+            0.03380003617072569
+          ],
+          [
+            -0.03876170655567124,
+            -0.09699008077928253,
+            -0.0004967709885742577
+          ],
+          [
+            -0.037460978147762725,
+            -0.09656084656084651,
+            0.0
+          ]
+        ],
+        "taus_where_direct_resolves_ahead": [
+          0.75
+        ],
+        "restart_equals_parallel_continuation": true
+      },
+      "locations": [
+        "Section 4.2",
+        "Appendix E.1",
+        "Table 11",
+        "Table 12"
+      ]
+    },
+    {
+      "id": "C-COST-TRACE",
+      "status": "main",
+      "label": "Loss before the checkpoint and crossed-by-three-quarters indicator",
+      "artifacts": [
+        "frontier:comparators/panel_scores.csv"
+      ],
+      "derivation": "trace_diagnostics",
+      "expected": {
+        "precheckpoint_loss_auc": 0.4427679500520291,
+        "crossed_at_three_quarters_auc": 0.967741935483871,
+        "crossed_positives": [
+          30,
+          31
+        ],
+        "crossed_negatives": [
+          2,
+          62
+        ]
+      },
+      "locations": [
+        "Appendix E.1",
+        "Appendix E.5"
+      ]
+    },
+    {
+      "id": "C-COST-FITTED-TD",
+      "status": "appendix",
+      "label": "Short-prefix fitted TD and baselines, 16 modular parents (Table 12)",
+      "artifacts": [
+        "frontier:cost/fitted_td_scores.csv"
+      ],
+      "derivation": "fitted_td",
+      "expected": {
+        "n_parents": 16,
+        "positives": 7,
+        "fitted_td": [
+          0.8412698412698413,
+          0.5873015873015873,
+          1.0,
+          0.2826194374920512,
+          0.20354588870694593,
+          0.3610772959436291
+        ],
+        "full_b16": [
+          1.0,
+          1.0,
+          1.0,
+          0.000244140625,
+          0.0,
+          0.000732421875
+        ],
+        "direct_100_query": [
+          0.5,
+          0.5,
+          0.5,
+          0.4375,
+          0.1875,
+          0.6875
+        ],
+        "direct_16_query": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "td_pairs_correct_reversed_tied": [
+          53,
+          10,
+          0
+        ],
+        "auc_td_minus_full": [
+          -0.15873015873015872,
+          -0.4126984126984127,
+          0.0
+        ],
+        "brier_td_minus_full": [
+          0.2823752968670512,
+          0.20336687390621058,
+          0.3608224140814069
+        ],
+        "degenerate_draws": 1
+      },
+      "locations": [
+        "Appendix E.5"
+      ]
+    },
+    {
+      "id": "C-ALLOC-COST-REPLAY",
+      "status": "main",
+      "label": "57-slot allocation with forecasts from 1 or 2 branches or the readout",
+      "artifacts": [
+        "frontier:prefix_targeting/RESULTS.json",
+        "frontier:cascade/panel_readout_branches.json"
+      ],
+      "derivation": "cost_replay",
+      "branch_updates": 9900,
+      "pulse_updates": 50,
+      "expected": {
+        "n_parents": 72,
+        "records_agree": true,
+        "full_forecast": 63.5,
+        "two_branches": 62.704073937803216,
+        "one_branch": 61.902672177133205,
+        "readout_alone": 59.0,
+        "permuted_forecast": 55.583333333333336,
+        "random_allocation": 55.58333333333333,
+        "one_branch_minus_random": 6.319338843799876,
+        "full_forecast_updates": 11404800,
+        "one_branch_updates": 712800,
+        "one_branch_updates_over_saved_pulse_updates": 950.4
+      },
+      "tolerance": {
+        "two_branches": 1e-09,
+        "one_branch": 1e-09,
+        "one_branch_minus_random": 1e-09
+      },
+      "locations": [
+        "Section 4.5",
+        "Appendix D.5"
+      ]
+    },
+    {
+      "id": "C-CAL-FORECAST-MAPS",
+      "status": "appendix",
+      "label": "Calibration maps, forecast-outcome gap and Brier skill, 93 parents",
+      "artifacts": [
+        "frontier:comparators/panel_scores.csv",
+        "frontier:calibration/oof_predictions.csv",
+        "frontier:cost/decision_time_scores.csv"
+      ],
+      "derivation": "forecast_maps",
+      "expected": {
+        "jeffreys_log_loss": 0.1751881263287764,
+        "jeffreys_ece": 0.059139784946236604,
+        "jeffreys_ece_ci95": [
+          0.03668040249807789,
+          0.10531309297912712
+        ],
+        "jeffreys_brier": 0.044992000595304525,
+        "jeffreys_auc": 0.9625390218522373,
+        "fitted_map_auc": [
+          0.9302809573361083,
+          0.9177939646201873,
+          0.927159209157128,
+          0.9331425598335068
+        ],
+        "fitted_map_auc_change": [
+          -0.032258064516129004,
+          -0.04474505723205002,
+          -0.03537981269510926,
+          -0.029396462018730474
+        ],
+        "matched_protocol_expected_brier": 0.02230342741935484,
+        "forecast_minus_outcome": -0.05040322580645161,
+        "forecast_minus_outcome_se": 0.016486298560800885,
+        "forecast_minus_outcome_z": -3.0572796932292774,
+        "negative_cohorts": 3,
+        "zero_cohorts": 2,
+        "brier_skill_vs_base_rate": 0.794921875,
+        "brier_skill_vs_base_rate_ci95": [
+          0.6202699986596759,
+          0.9363398135859072
+        ]
+      },
+      "locations": [
+        "Appendix B.2"
+      ]
+    },
+    {
+      "id": "C-CMP-SURVEY-INVENTORY",
+      "status": "main",
+      "label": "Inventory of 100 surveyed emergence predictors and their admissibility",
+      "artifacts": [
+        "frontier:comparators/survey_inventory.csv"
+      ],
+      "derivation": "survey_inventory",
+      "expected": {
+        "entries": 100,
+        "distinct_ids": 100,
+        "benchmarked": 8,
+        "newly_benchmarked": 6,
+        "previously_benchmarked": 2,
+        "not_admissible": 92
+      },
+      "locations": [
+        "Section 4.1",
+        "Appendix C"
+      ]
+    },
+    {
+      "id": "C-PRED-COHORT-SCORES",
+      "status": "appendix",
+      "label": "Held-out forecast scores by cohort and pooled (Table 4)",
+      "artifacts": [
+        "frontier:comparators/panel_scores.csv"
+      ],
+      "derivation": "cohort_scores",
+      "expected": {
+        "cohorts": [
+          "icl_full",
+          "icl_panel",
+          "icl_repl",
+          "modadd",
+          "s5_permcomp",
+          "pooled"
+        ],
+        "parents_acquired_auc_brier_base_rate_brier": [
+          [
+            24,
+            4,
+            1.0,
+            0.0302734375,
+            0.1388888888888889
+          ],
+          [
+            24,
+            7,
+            0.8403361344537815,
+            0.09033203125,
+            0.2065972222222222
+          ],
+          [
+            24,
+            5,
+            1.0,
+            0.0556640625,
+            0.16493055555555555
+          ],
+          [
+            6,
+            2,
+            1.0,
+            0.0013020833333333333,
+            0.22222222222222224
+          ],
+          [
+            15,
+            13,
+            1.0,
+            0.0,
+            0.11555555555555554
+          ],
+          [
+            93,
+            31,
+            0.9625390218522373,
+            0.045572916666666664,
+            0.22222222222222224
+          ]
+        ]
+      },
+      "locations": [
+        "Section 4.1",
+        "Appendix B.1",
+        "Table 4"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-DOSE-STRATA",
+      "status": "appendix",
+      "label": "Dose response within the starting-forecast strata (Table 7)",
+      "artifacts": [
+        "frontier:dosing/dose_results.json"
+      ],
+      "derivation": "dose_strata",
+      "expected": {
+        "doses": [
+          10,
+          25,
+          50,
+          75
+        ],
+        "parents_q=0": 34,
+        "treatment_minus_control_q=0": [
+          0.20588235294117646,
+          0.6470588235294118,
+          0.8235294117647058,
+          0.9411764705882353
+        ],
+        "parents_0<q<0.5": 8,
+        "treatment_minus_control_0<q<0.5": [
+          0.625,
+          0.625,
+          0.375,
+          0.5
+        ]
+      },
+      "locations": [
+        "Appendix D.3",
+        "Table 9"
+      ]
+    },
+    {
+      "id": "C-CAL-CARRY-SCORES",
+      "status": "main",
+      "label": "Carry and reset forecasts scored on the parents' own runs, 72 ICL parents",
+      "artifacts": [
+        "frontier:calibration/carry_reset_parents.csv"
+      ],
+      "derivation": "carry_scores",
+      "expected": {
+        "n_parents": 72,
+        "own_acquisitions": 16,
+        "carry_branches": [
+          8
+        ],
+        "reset_branches": [
+          16
+        ],
+        "carry_auc": 0.9877232142857143,
+        "carry_auc_ci95": [
+          0.9642303271887879,
+          1.0
+        ],
+        "carry_brier": 0.03602430555555555,
+        "carry_brier_ci95": [
+          0.014973958333333334,
+          0.060980902777777776
+        ],
+        "reset_auc": 0.9274553571428571,
+        "reset_brier": 0.058756510416666664
+      },
+      "locations": [
+        "Appendix A.2",
+        "Appendix B.2",
+        "Appendix B.3",
+        "Table 5"
+      ]
+    },
+    {
+      "id": "C-CAL-MATCHED-PROTOCOL",
+      "status": "appendix",
+      "label": "Forecasts scored on new held-out runs under their own protocol, 24 ICL parents",
+      "artifacts": [
+        "frontier:calibration/carrier_factorial_parents.csv",
+        "frontier:core/icl_mps_replication_prospective_analysis.json"
+      ],
+      "derivation": "matched_protocol",
+      "expected": {
+        "n_parents": 24,
+        "carry_branches": [
+          8
+        ],
+        "reset_branches": [
+          16
+        ],
+        "carry_events": 4,
+        "carry_auc": 1.0,
+        "carry_brier": 0.005208333333333333,
+        "reset_events": 6,
+        "reset_auc": 0.8472222222222222,
+        "reset_auc_ci95": [
+          0.6203703703703703,
+          1.0
+        ],
+        "reset_brier": 0.1494140625
+      },
+      "locations": [
+        "Appendix B.2"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-ACTION-ORACLE",
+      "family": "C-FRONTIER-INTERVENE",
+      "status": "appendix",
+      "label": "Per-parent best action against the best fixed action, three cohorts",
+      "artifacts": [
+        "frontier:intervention/action_selection_cohort1.json",
+        "frontier:intervention/action_selection_cohort2_unscreened.json",
+        "frontier:intervention/action_selection_cohort2_screened.json"
+      ],
+      "derivation": "action_oracle",
+      "expected": {
+        "parents": [
+          19,
+          48,
+          48
+        ],
+        "held_out_branches": [
+          114,
+          288,
+          288
+        ],
+        "oracle_conversions": [
+          92,
+          247,
+          195
+        ],
+        "best_fixed_action": [
+          "novel_coherent",
+          "novel_coherent",
+          "novel_coherent"
+        ],
+        "best_fixed_conversions": [
+          91,
+          247,
+          195
+        ],
+        "oracle_gain": [
+          1,
+          0,
+          0
+        ]
+      },
+      "locations": [
+        "Section 4.5",
+        "Appendix D.5"
+      ]
+    },
+    {
+      "id": "C-PRED-PANEL-EXACT",
+      "status": "main",
+      "label": "Exact cluster-preserving permutation test of the 93-parent forecast (descriptive; the convention was chosen after the cohorts were read)",
+      "artifacts": [
+        "frontier:comparators/panel_scores.csv"
+      ],
+      "derivation": "panel_exact_permutation",
+      "expected": {
+        "systems": [
+          "icl_full",
+          "icl_panel",
+          "icl_repl",
+          "modadd",
+          "s5_permcomp"
+        ],
+        "parents_acquired_auc": [
+          [
+            24,
+            4,
+            1.0
+          ],
+          [
+            24,
+            7,
+            0.8403361344537815
+          ],
+          [
+            24,
+            5,
+            1.0
+          ],
+          [
+            6,
+            2,
+            1.0
+          ],
+          [
+            15,
+            13,
+            1.0
+          ]
+        ],
+        "n_parents": 93,
+        "n_clusters": 86,
+        "cluster_arrangements": {
+          "s5_permcomp": 42
+        },
+        "u": 309.0,
+        "attainable_u": 328,
+        "stratified_auc": 0.9420731707317073,
+        "assignments": 98479714866382080,
+        "at_least_as_extreme": 89531,
+        "p": 9.091313893574554e-13
+      },
+      "tolerance": {
+        "p": 1e-24
+      },
+      "locations": [
+        "Section 4.1",
+        "Appendix B"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-ICL-EXACT",
+      "family": "C-FRONTIER-PRED",
+      "status": "main",
+      "label": "Two disjoint ICL cohorts: exact permutation probabilities and the recorded observables at one orientation (descriptive)",
+      "artifacts": [
+        "frontier:core/icl_mps_full_prospective_analysis.json",
+        "frontier:core/icl_mps_replication_prospective_analysis.json"
+      ],
+      "derivation": "icl_exact_tests",
+      "expected": {
+        "n": [
+          24,
+          24
+        ],
+        "acquired": [
+          4,
+          5
+        ],
+        "committor_auc": [
+          1.0,
+          1.0
+        ],
+        "assignments": [
+          10626,
+          42504
+        ],
+        "p": [
+          9.410878976096367e-05,
+          2.3527197440240918e-05
+        ],
+        "joint_assignments": 451647504,
+        "joint_p": 2.2141160775683153e-09,
+        "observables": [
+          "icl_score",
+          "memorization_score"
+        ],
+        "best_observable_auc": [
+          0.93125,
+          0.6947368421052632
+        ],
+        "best_observable": [
+          [
+            "memorization_score",
+            "lower"
+          ],
+          [
+            "icl_score",
+            "higher"
+          ]
+        ],
+        "orientation_by_cohort": {
+          "icl_score": [
+            "higher",
+            "higher"
+          ],
+          "memorization_score": [
+            "lower",
+            "higher"
+          ]
+        },
+        "best_fixed_orientation": "icl_score higher",
+        "best_fixed_orientation_auc": 0.72,
+        "best_fixed_orientation_p": 0.02183734640986746,
+        "fixed_orientation_auc_p": {
+          "icl_score higher": [
+            0.72,
+            0.02183734640986746
+          ],
+          "icl_score lower": [
+            0.28,
+            0.9795757223978814
+          ],
+          "memorization_score higher": [
+            0.36857142857142855,
+            0.8886464586772077
+          ],
+          "memorization_score lower": [
+            0.6314285714285715,
+            0.11653910745402901
+          ]
+        }
+      },
+      "tolerance": {
+        "p": 1e-20,
+        "joint_p": 1e-20
+      },
+      "locations": [
+        "Section 4.1",
+        "Appendix B",
+        "Appendix C"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-VISIBLE-ACCURACY",
+      "family": "C-FRONTIER-PRED",
+      "status": "main",
+      "label": "Forecast-1 ICL parents are not already visible: held-out accuracy at the checkpoint, 72 parents",
+      "artifacts": [
+        "frontier:core/icl_mps_full_prospective_analysis.json",
+        "frontier:core/icl_mps_replication_prospective_analysis.json",
+        "frontier:core/icl_panel_mps_frozen_prospective_analysis.json"
+      ],
+      "derivation": "visible_accuracy",
+      "expected": {
+        "config_hash_matches": true,
+        "event_bar": 0.9,
+        "checkpoint_step": [
+          100
+        ],
+        "n_parents": 72,
+        "forecast_1_parents": 5,
+        "forecast_1_acquired": 5,
+        "forecast_1_accuracy_range": [
+          0.7294921875,
+          0.7607421875
+        ],
+        "forecast_0_parents": 51,
+        "forecast_0_acquired": 2,
+        "forecast_0_non_acquirers_above": 4,
+        "forecast_0_non_acquirers_above_range": [
+          0.76171875,
+          0.7890625
+        ],
+        "highest_accuracy_at_checkpoint": 0.7890625
+      },
+      "locations": [
+        "Section 4.1",
+        "Appendix A.1"
+      ]
+    },
+    {
+      "id": "C-FRONTIER-LEAD-TIME",
+      "family": "C-FRONTIER-PRED",
+      "status": "appendix",
+      "label": "Modular addition: updates from the step-10,000 checkpoint to each acquirer's event, 19 acquirers in 14 initializations",
+      "artifacts": [
+        "frontier:core/prior_cohort_prospective_analysis.json",
+        "frontier:core/modadd_field_cache.json"
+      ],
+      "derivation": "modadd_lead_time",
+      "expected": {
+        "n_states": 32,
+        "checkpoint_step": 10000,
+        "n_acquirers": 19,
+        "acquirer_initializations": 14,
+        "event_step_range": [
+          16500,
+          54200
+        ],
+        "median_lead": 29000,
+        "lead_range": [
+          6500,
+          44200
+        ],
+        "acquirers_with_forecast_1": 17,
+        "other_acquirer_forecasts": [
+          0.625,
+          0.9375
+        ]
+      },
+      "locations": [
+        "Appendix A.1"
+      ]
+    },
+    {
+      "id": "C-INT-REVERSED-TARGET",
+      "status": "main",
+      "label": "Pulse with complemented target labels against an equal-edit control that keeps the target and against ordinary training, 48 ICL parents",
+      "artifacts": [
+        "frontier:intervention/reversed_target_results.json"
+      ],
+      "derivation": "reversed_target",
+      "expected": {
+        "n_parents": 48,
+        "acquired_reversed": 16,
+        "unchanged_from_10000_to_20000": true,
+        "acquired_equal_edit": 42,
+        "reversed_minus_equal_edit": -0.5416666666666666,
+        "reversed_minus_equal_edit_ci95": [
+          -0.6875,
+          -0.3958333333333333
+        ],
+        "reversed_only_equal_edit_only": [
+          0,
+          26
+        ],
+        "reversed_below_equal_edit_sign_p": 1.4901161193847656e-08,
+        "acquired_ordinary": 12,
+        "reversed_minus_ordinary": 0.08333333333333333,
+        "reversed_minus_ordinary_ci95": [
+          0.0,
+          0.1875
+        ],
+        "reversed_only_ordinary_only": [
+          5,
+          1
+        ],
+        "reversed_below_ordinary_sign_p": 0.984375
+      },
+      "tolerance": {
+        "reversed_below_equal_edit_sign_p": 1e-20
+      },
+      "locations": [
+        "Section 4.3",
+        "Appendix D.3"
+      ]
+    },
+    {
+      "id": "C-HELDOUT-WIDER-MODEL",
+      "status": "main",
+      "label": "Wider one-block transformer, 40 new parents: forecast and pulse on zero-forecast parents",
+      "artifacts": [
+        "frontier:heldout/wider_model_parents.csv",
+        "frontier:heldout/wider_model_pulse.csv"
+      ],
+      "derivation": "heldout_pulse",
+      "expected": {
+        "n_parents": 40,
+        "n_acquire": 14,
+        "auc": 0.8708791208791209,
+        "auc_ci95": [
+          0.7486263736263736,
+          0.9650083333333331
+        ],
+        "n_zero_forecast": 11,
+        "zero_forecast_acquiring": 0,
+        "pulse_converted": [
+          11,
+          11
+        ],
+        "control_converted": [
+          0,
+          11
+        ]
+      },
+      "locations": [
+        "Section 4.1",
+        "Section 4.3",
+        "Appendix B.4",
+        "Table 1"
+      ]
+    },
+    {
+      "id": "C-HELDOUT-KEY40-TASK",
+      "status": "main",
+      "label": "In-context learning with 40 keys, 40 new parents: forecast and pulse on zero-forecast parents",
+      "artifacts": [
+        "frontier:heldout/key40_parents.csv",
+        "frontier:heldout/key40_pulse.csv"
+      ],
+      "derivation": "heldout_pulse",
+      "expected": {
+        "n_parents": 40,
+        "n_acquire": 4,
+        "auc": 1.0,
+        "acquirers_at_most_3_16": 3,
+        "n_zero_forecast": 36,
+        "zero_forecast_acquiring": 0,
+        "pulse_converted": [
+          29,
+          36
+        ],
+        "control_converted": [
+          0,
+          36
+        ]
+      },
+      "locations": [
+        "Section 4.1",
+        "Section 4.3",
+        "Appendix B.4",
+        "Table 1"
+      ]
+    },
+    {
+      "id": "C-ATTN-FREEZING",
+      "status": "main",
+      "label": "Pulse with query and key frozen, or with value and output weights frozen, 32 zero-forecast parents",
+      "artifacts": [
+        "frontier:heldout/attention_actions.csv",
+        "frontier:heldout/attention_gaps.csv"
+      ],
+      "derivation": "attention_freezing",
+      "expected": {
+        "n_parents": 32,
+        "branches_per_arm": 14,
+        "rate_pulse": 0.7834821428571428,
+        "gap_pulse": 1.2531574629247189,
+        "rate_pfq": 0.14285714285714285,
+        "gap_pfq": 0.7901581041514874,
+        "rate_pfo": 0.8236607142857142,
+        "gap_pfo": 1.268500192090869,
+        "pfq_minus_pulse": [
+          -0.640625,
+          -0.78125,
+          -0.4954799107142865
+        ],
+        "pfq_minus_pulse_signs": [
+          0,
+          28,
+          4
+        ],
+        "pfo_minus_pulse": [
+          0.040178571428571425,
+          -0.013392857142857147,
+          0.11383928571428571
+        ],
+        "pfo_minus_pulse_signs": [
+          5,
+          2,
+          25
+        ]
+      },
+      "locations": [
+        "Section 4.4",
+        "Appendix D.7"
+      ]
+    },
+    {
+      "id": "C-ATTN-SUPPRESSION",
+      "status": "main",
+      "label": "Pushing query attention off the matching example at two strengths, 21 intermediate and 6 forecast-one parents",
+      "artifacts": [
+        "frontier:heldout/attention_suppression.csv"
+      ],
+      "derivation": "attention_suppression",
+      "expected": {
+        "natural_gap_spread": 0.20418061572189888,
+        "S_intermediate/mean_ord": 0.6577380952380952,
+        "S_intermediate/mean_supp1": 0.5208333333333334,
+        "S_intermediate/mean_supp2": 0.25892857142857145,
+        "S_intermediate/mean_rands2": 0.6696428571428571,
+        "S_intermediate/supp1_minus_ord": [
+          -0.13690476190476192,
+          -0.19345238095238096,
+          -0.08333333333333333
+        ],
+        "S_intermediate/supp1_minus_ord_signs": [
+          1,
+          16,
+          4
+        ],
+        "S_intermediate/supp1_minus_rands2": [
+          -0.1488095238095238,
+          -0.22916666666666666,
+          -0.0744047619047619
+        ],
+        "S_intermediate/gap_shift_supp1": -0.054139716284615655,
+        "S_one/mean_ord": 1.0,
+        "S_one/mean_supp1": 1.0,
+        "S_one/mean_rands2": 1.0
+      },
+      "locations": [
+        "Section 4.4",
+        "Appendix D.7"
+      ]
+    },
+    {
+      "id": "C-ATTN-ACTION-KINDS",
+      "status": "appendix",
+      "label": "Four kinds of 50-update action on 32 zero-forecast parents, and per-run choice among them",
+      "artifacts": [
+        "frontier:heldout/attention_actions.csv",
+        "frontier:heldout/attention_suppression.csv"
+      ],
+      "derivation": "action_kinds",
+      "expected": {
+        "n_parents": 32,
+        "fixed_action": "qk",
+        "held_out_pulse": 0.7864583333333333,
+        "held_out_qk": 0.7708333333333334,
+        "held_out_ov": 0.046875,
+        "held_out_fam": 0.16145833333333331,
+        "per_run_rate": 0.7942708333333333,
+        "per_run_minus_fixed": [
+          0.023437499999999997,
+          0.0013020833333333333,
+          0.05989583333333333
+        ],
+        "per_run_minus_fixed_signs": [
+          4,
+          0,
+          28
+        ],
+        "per_run_minus_pulse": [
+          0.0078125,
+          -0.014322916666666668,
+          0.03645833333333333
+        ],
+        "per_run_minus_pulse_signs": [
+          2,
+          2,
+          28
+        ]
+      },
+      "locations": [
+        "Appendix D.5",
+        "Appendix D.7"
+      ]
+    },
+    {
+      "id": "C-NEW-SEEDS-COHORT",
+      "status": "main",
+      "label": "Unused initialization seeds, 72 new parents: reset and carry forecasts and the pulse on zero-forecast parents",
+      "artifacts": [
+        "frontier:heldout/new_seeds_parents.csv"
+      ],
+      "derivation": "cohort_forecast",
+      "expected": {
+        "n_parents": 72,
+        "n_acquire": 26,
+        "auc": 0.927675585284281,
+        "brier": 0.10557725694444445,
+        "base_rate_brier": 0.23070987654321012,
+        "zero_forecast": [
+          44,
+          3
+        ],
+        "carry_auc": 0.9970735785953178,
+        "carry_brier": 0.025499131944444444,
+        "carry_minus_reset_auc": 0.0693979933110368,
+        "carry_zero_forecast": [
+          34,
+          0
+        ],
+        "reset_minus_outcome": -0.11805555555555555,
+        "carry_minus_outcome": 0.019097222222222224,
+        "pulse_on_zero_forecast": [
+          35,
+          44
+        ],
+        "control_on_zero_forecast": [
+          4,
+          44
+        ]
+      },
+      "locations": [
+        "Section 4.1",
+        "Section 4.3",
+        "Appendix B.4",
+        "Table 1"
+      ]
+    },
+    {
+      "id": "C-D30-COHORT",
+      "status": "main",
+      "label": "Dihedral composition D30, 40 new parents from 20 initializations: forecast and best free statistic",
+      "artifacts": [
+        "frontier:heldout/d30_parents.csv"
+      ],
+      "derivation": "cohort_forecast",
+      "expected": {
+        "n_parents": 40,
+        "n_acquire": 9,
+        "n_clusters": 20,
+        "acquiring_clusters": 6,
+        "auc": 1.0,
+        "brier": 0.01279296875,
+        "base_rate_brier": 0.17437500000000003,
+        "zero_forecast": [
+          29,
+          0
+        ],
+        "forecast_one": [
+          8,
+          8
+        ],
+        "best_free_statistic_auc": 0.7275985663082437
+      },
+      "locations": [
+        "Section 4.1",
+        "Appendix B.4",
+        "Table 1"
+      ]
+    },
+    {
+      "id": "C-PARITY-NEW-COHORT",
+      "status": "main",
+      "label": "Sparse parity at fraction 0.14, 30 new parents from 18 initializations: forecast",
+      "artifacts": [
+        "frontier:heldout/sparse_parity_new_parents.csv"
+      ],
+      "derivation": "cohort_forecast",
+      "expected": {
+        "n_parents": 30,
+        "n_acquire": 10,
+        "n_clusters": 18,
+        "auc": 0.995,
+        "brier": 0.035807291666666664,
+        "base_rate_brier": 0.2222222222222222,
+        "zero_forecast": [
+          12,
+          0
+        ]
+      },
+      "locations": [
+        "Section 4.1",
+        "Appendix B.4",
+        "Table 1"
+      ]
+    },
+    {
+      "id": "C-ATTN-STRENGTH",
+      "status": "main",
+      "label": "Pull on query and key weights at three strengths, readout pull and random change, 15 parents by forecast stratum",
+      "artifacts": [
+        "frontier:heldout/attention_strength.csv"
+      ],
+      "derivation": "attention_strength",
+      "expected": {
+        "n_zero": 6,
+        "n_intermediate": 6,
+        "zero_ord": 0.010416666666666666,
+        "zero_qk1": 0.0625,
+        "zero_qk2": 0.3333333333333333,
+        "zero_qk3": 0.75,
+        "zero_ov": 0.010416666666666666,
+        "zero_rand": 0.010416666666666666,
+        "intermediate_ord": 0.8958333333333334,
+        "intermediate_wrong": 0.5,
+        "intermediate_ov": 0.4375,
+        "intermediate_rand": 0.9270833333333334,
+        "intermediate_wrong_minus_ord_signs": [
+          0,
+          5,
+          1
+        ],
+        "zero_qk3_accuracy_range": [
+          0.8505859375,
+          0.8779296875
+        ]
+      },
+      "locations": [
+        "Section 4.4",
+        "Appendix D.7"
+      ]
+    },
+    {
+      "id": "C-STEP1000-PULSE",
+      "status": "main",
+      "label": "Pulse at step 1,000 on parents not yet acquired, against 50 ordinary updates (stored summary)",
+      "artifacts": [
+        "frontier:heldout/step1000_pulse_summary.json"
+      ],
+      "derivation": "json_fields",
+      "selectors": {
+        "targets": "/parents_not_yet_acquired",
+        "pulse_acquired": "/pulse_acquired/k",
+        "sham_acquired": "/sham_acquired/k",
+        "paired_difference": "/pulse_minus_sham/diff",
+        "paired_difference_ci95": "/pulse_minus_sham/ci",
+        "first_cohort_pulsed": "/first_cohort/pulsed",
+        "first_cohort_acquired_by_1100": "/first_cohort/acquired_by_step/1100",
+        "first_cohort_acquired_by_1400": "/first_cohort/acquired_by_step/1400"
+      },
+      "expected": {
+        "targets": 107,
+        "pulse_acquired": 107,
+        "sham_acquired": 5,
+        "paired_difference": 102.0,
+        "paired_difference_ci95": [
+          97.0,
+          106.0
+        ],
+        "first_cohort_pulsed": 61,
+        "first_cohort_acquired_by_1100": 71.0,
+        "first_cohort_acquired_by_1400": 72.0
+      },
+      "locations": [
+        "Section 4.5",
+        "Appendix D.7"
+      ]
+    },
+    {
+      "id": "C-SEQUENTIAL-ESTIMATE",
+      "status": "main",
+      "label": "Sequential carry forecast at step 1,000, 72 new-seed parents (stored summary)",
+      "artifacts": [
+        "frontier:heldout/sequential_estimate_summary.json"
+      ],
+      "derivation": "json_fields",
+      "selectors": {
+        "branches_per_parent": "/mean_branches_per_parent",
+        "auc": "/auc",
+        "full_16_auc": "/full_16_auc",
+        "acquisitions_57_slots": "/expected_acquisitions_57_slots",
+        "cost_fraction": "/cost_fraction_of_full_forecast",
+        "multiple_of_waiting_rule": "/multiple_of_waiting_rule_pulse_updates"
+      },
+      "expected": {
+        "branches_per_parent": 5.811166666666667,
+        "auc": 0.9901596989966553,
+        "full_16_auc": 1.0,
+        "acquisitions_57_slots": 63.0,
+        "cost_fraction": 0.033354910714285715,
+        "multiple_of_waiting_rule": 164.96243478260868
+      },
+      "locations": [
+        "Section 4.1",
+        "Section 4.2",
+        "Section 4.5",
+        "Appendix B.4"
+      ]
+    }
+  ]
+}

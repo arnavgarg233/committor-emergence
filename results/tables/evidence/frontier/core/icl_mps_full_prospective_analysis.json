@@ -1,0 +1,612 @@
+{
+  "analysis": {
+    "base_rate": 0.1667,
+    "best_metric_auc": 0.9313,
+    "brier_base_rate": 0.1389,
+    "brier_const_0.5": 0.25,
+    "committor_auc": 1.0,
+    "committor_brier": 0.0303,
+    "metric_aucs": {
+      "icl_score": {
+        "auc": 0.75,
+        "orientation": "higher"
+      },
+      "memorization_score": {
+        "auc": 0.9313,
+        "orientation": "lower"
+      }
+    },
+    "n": 24,
+    "success_bar": {
+      "auc_geq_best_metric": true,
+      "brier_lt_0.25": true,
+      "passed": true
+    }
+  },
+  "branch_horizon": 9900,
+  "branches": 16,
+  "checkpoint_step": 100,
+  "config_hash": "eda2cd564908",
+  "mode": "full",
+  "outcome_horizon": 10000,
+  "protocol": "reset",
+  "scientific": true,
+  "states": [
+    {
+      "B": 16,
+      "checkpoint_sha256": "4fe9629f3d11129435e33870e034753f114e89d3f5bef118abc69d9a9607a344",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1400,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.7392578125,
+        "memorization_score": 0.5714285714285714
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1400,
+      "seed0": 3700979602000,
+      "state_id": "seed_1400"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "5c38b6b08a290b95622924377909f1ed32f5f65cf13ec68aa38b1c3b6968d415",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1401,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.7099609375,
+        "memorization_score": 0.5803571428571429
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1401,
+      "seed0": 3742626770000,
+      "state_id": "seed_1401"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "7932c0582a20b00d4d0a1400aedc75c8f846d1c9765d824cde71ed7ed2ba348b",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1402,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.7421875,
+        "memorization_score": 0.5982142857142857
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1402,
+      "seed0": 4002780857000,
+      "state_id": "seed_1402"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "58339c3d34adbbe99efe71b13fc4cd9b116f4275eb61b37d36cfc3015f8e0f3b",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1403,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.7197265625,
+        "memorization_score": 0.5714285714285714
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1403,
+      "seed0": 4108914471000,
+      "state_id": "seed_1403"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "18f1a4d0d361c0345ff7a9046c604608e70bedc8ebf17d3a1c2ed4c5a433a85b",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1404,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.7060546875,
+        "memorization_score": 0.5892857142857143
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1404,
+      "seed0": 3424970492000,
+      "state_id": "seed_1404"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "cf106ec1d7256bc8baef507d692e19731d1ebb6994e9f472f58a640d27b3d1ac",
+      "checkpoint_step": 100,
+      "ci": [
+        0.857,
+        1.0
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 600,
+      "init_seed": 1405,
+      "k": 16,
+      "metrics": {
+        "icl_score": 0.7294921875,
+        "memorization_score": 0.5446428571428571
+      },
+      "outcome": 1,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": 200,
+      "q_hat": 1.0,
+      "sampler_seed": 1405,
+      "seed0": 4021005032000,
+      "state_id": "seed_1405"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "67c8cd8134f100de0bb5a436aeb61531fedd3de0ba456b816428678dd83a2caa",
+      "checkpoint_step": 100,
+      "ci": [
+        0.509,
+        0.909
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 1000,
+      "init_seed": 1406,
+      "k": 12,
+      "metrics": {
+        "icl_score": 0.72265625,
+        "memorization_score": 0.5446428571428571
+      },
+      "outcome": 1,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": 600,
+      "q_hat": 0.75,
+      "sampler_seed": 1406,
+      "seed0": 3974474979000,
+      "state_id": "seed_1406"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "4e43cf3398458552244361bd3b6fe118d2dd25bd8b56060b508bcbec189df887",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1407,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.6865234375,
+        "memorization_score": 0.625
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1407,
+      "seed0": 3332743998000,
+      "state_id": "seed_1407"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "4f3ac8679e10a86ad6fdcace8df192afbfbc6267b3a60a4f3fbb04741ed1621d",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1408,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.7021484375,
+        "memorization_score": 0.5982142857142857
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1408,
+      "seed0": 4023446150000,
+      "state_id": "seed_1408"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "c8d48014c15416409821f44eadd91cffe98ee37e85bc8f3155fce6fe1609b39e",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1409,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.6875,
+        "memorization_score": 0.5714285714285714
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1409,
+      "seed0": 3438026960000,
+      "state_id": "seed_1409"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "7d2086c52ff08f18733a49fa4b9c7cccc5ab7aee2def80234a14e31a6d98679c",
+      "checkpoint_step": 100,
+      "ci": [
+        0.007,
+        0.257
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1410,
+      "k": 1,
+      "metrics": {
+        "icl_score": 0.7626953125,
+        "memorization_score": 0.5803571428571429
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0625,
+      "sampler_seed": 1410,
+      "seed0": 4208772945000,
+      "state_id": "seed_1410"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "31e08e5832c7682fc18aff22b51d9c23904967b78772330d021c94616f32cccc",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1411,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.7158203125,
+        "memorization_score": 0.5535714285714286
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1411,
+      "seed0": 3921790286000,
+      "state_id": "seed_1411"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "593f1644c449ca6de817b60bfad6c470842a0ac3c8733ad0eaf99587b5aeee6f",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1412,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.7294921875,
+        "memorization_score": 0.625
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1412,
+      "seed0": 4131798528000,
+      "state_id": "seed_1412"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "e4ee642f5618ae9885e79172b370747ed3d142e42adce5b62352fb4a1b639cef",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1413,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.759765625,
+        "memorization_score": 0.5982142857142857
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1413,
+      "seed0": 3541149402000,
+      "state_id": "seed_1413"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "c611c85b5226f949e710a054a24cf6932fdae902278c452996367e6056a2a356",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1414,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.728515625,
+        "memorization_score": 0.5803571428571429
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1414,
+      "seed0": 3775025823000,
+      "state_id": "seed_1414"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "fc698f321ac2aecd2090cc42fa0611e4873a310402843bdd046d49df3d01af08",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1415,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.7001953125,
+        "memorization_score": 0.5892857142857143
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1415,
+      "seed0": 3994650295000,
+      "state_id": "seed_1415"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "bb1366bf92db2b356b4ea72a4c47bf8f6137a7904f00ead67dc09eebdfa9c1b1",
+      "checkpoint_step": 100,
+      "ci": [
+        0.056,
+        0.421
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 1100,
+      "init_seed": 1416,
+      "k": 3,
+      "metrics": {
+        "icl_score": 0.7578125,
+        "memorization_score": 0.5714285714285714
+      },
+      "outcome": 1,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": 700,
+      "q_hat": 0.1875,
+      "sampler_seed": 1416,
+      "seed0": 3633127929000,
+      "state_id": "seed_1416"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "25c8456866cbd76fe2163703769edfac8758611865b3ebaba9dbefa1d0f20d07",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1417,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.76171875,
+        "memorization_score": 0.5625
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1417,
+      "seed0": 3286298609000,
+      "state_id": "seed_1417"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "ecd83f4aaa392a02e12d0933750d3fbf2ad3247e0d8ce81a06f29afe5b5c07bc",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1418,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.69140625,
+        "memorization_score": 0.5714285714285714
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1418,
+      "seed0": 3988776294000,
+      "state_id": "seed_1418"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "506729852fde8749941ca8e553dd18c4502a2a8c1beccdd8719b548d7cc4cd08",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1419,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.6953125,
+        "memorization_score": 0.5803571428571429
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1419,
+      "seed0": 3856988308000,
+      "state_id": "seed_1419"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "02c62b3c6c0bc7934cb070a1c7c096c74192ca80a008121f89aaf27719e45dbf",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1420,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.697265625,
+        "memorization_score": 0.5982142857142857
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1420,
+      "seed0": 4200857985000,
+      "state_id": "seed_1420"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "ab7eefdf96f4e16544668342d061935f7e0f23de7134915a5c0905ca6468906a",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1421,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.701171875,
+        "memorization_score": 0.5892857142857143
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1421,
+      "seed0": 3694080908000,
+      "state_id": "seed_1421"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "1db8f55c54fcf214890fc722c5a4efec12f46974fec70ea39ee5ef684cbc9731",
+      "checkpoint_step": 100,
+      "ci": [
+        0.857,
+        1.0
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 700,
+      "init_seed": 1422,
+      "k": 16,
+      "metrics": {
+        "icl_score": 0.7392578125,
+        "memorization_score": 0.5625
+      },
+      "outcome": 1,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": 300,
+      "q_hat": 1.0,
+      "sampler_seed": 1422,
+      "seed0": 3426207531000,
+      "state_id": "seed_1422"
+    },
+    {
+      "B": 16,
+      "checkpoint_sha256": "2a04ff2f29e649a03b00653e24bf2aaf8c7e3981137f81beff3bbe5712f5fe0b",
+      "checkpoint_step": 100,
+      "ci": [
+        0.0,
+        0.143
+      ],
+      "config_hash": "eda2cd564908",
+      "final_step": 10400,
+      "init_seed": 1423,
+      "k": 0,
+      "metrics": {
+        "icl_score": 0.6884765625,
+        "memorization_score": 0.625
+      },
+      "outcome": 0,
+      "outcome_horizon": 10000,
+      "own_icl_acquired_at": null,
+      "q_hat": 0.0,
+      "sampler_seed": 1423,
+      "seed0": 3256736921000,
+      "state_id": "seed_1423"
+    }
+  ]
+}

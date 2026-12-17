@@ -1,0 +1,2165 @@
+{
+ "branches": [
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 0.9381715616429114,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -4.3136,
+     -4.1759
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270001,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -5.2517715616429115,
+   "event_at_endpoint": true,
+   "parent_seed": 1,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.625428707041639,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.512633952688663,
+     "positions": 3008,
+     "score_nats": -0.1127947543529757,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.704751035000415,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.0053372383117676,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.586808062614278,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.11794297238613716,
+     "training_loss": 5.010338187217712
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.505405669516705,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.3072930574417114,
+     "induction_accuracy": 0.0003324468085106383,
+     "induction_nll": 12.751407055144615,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -1.7539986143720903,
+     "training_loss": 4.580196410417557
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.912283227798786,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.3169829845428467,
+     "induction_accuracy": 0.00964095744680851,
+     "induction_nll": 11.42091613120221,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -3.4913670965965764,
+     "training_loss": 4.4314268827438354
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.894185005350316,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.5033503770828247,
+     "induction_accuracy": 0.03889627659574468,
+     "induction_nll": 9.642413443707404,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -5.2517715616429115,
+     "training_loss": 4.343911737203598
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "51cdec145e6694b2f6b2ecbc0c55d9c335edcd49536702eaa23fdf149d1dfe17",
+    "elapsed_seconds": 1574.2447683466598,
+    "final_working_state_sha256": "8353bb395dad7416fda10b4284c5c240423be728723b85cc73face961033e371",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 0.9994765062697377,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -4.3136,
+     -4.1759
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270002,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -5.313076506269738,
+   "event_at_endpoint": true,
+   "parent_seed": 1,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.625428707041639,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.512633952688663,
+     "positions": 3008,
+     "score_nats": -0.1127947543529757,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.71789047565866,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.52790105342865,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.597372826109542,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.12051764954911803,
+     "training_loss": 4.983179003000259
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.337091486504738,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.358380675315857,
+     "induction_accuracy": 0.0019946808510638296,
+     "induction_nll": 12.616638345921293,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -1.7204531405834445,
+     "training_loss": 4.541971772909164
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.663556362720247,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.500827431678772,
+     "induction_accuracy": 0.015292553191489361,
+     "induction_nll": 10.981731090139835,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -3.6818252725804115,
+     "training_loss": 4.433995991945267
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.929847230302526,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.2396750450134277,
+     "induction_accuracy": 0.03789893617021277,
+     "induction_nll": 9.616770724032788,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -5.313076506269738,
+     "training_loss": 4.292356312274933
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "af1fefcc9365d85b871a6858f08fd4d25dad2ca95306daeddba830b274b92a9d",
+    "elapsed_seconds": 1573.7661317922175,
+    "final_working_state_sha256": "25d97eebae9edcab5f9e31ebe2f0e8a584b3dd442f321edebe7de2d2198012be",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 0.8996057839251561,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -4.3136,
+     -4.1759
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270003,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -5.213205783925156,
+   "event_at_endpoint": true,
+   "parent_seed": 1,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.625428707041639,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.512633952688663,
+     "positions": 3008,
+     "score_nats": -0.1127947543529757,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.721624983117936,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.5366274118423462,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.589323814879073,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.13230116823886284,
+     "training_loss": 5.028337717056274
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.438397995969082,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.2340123653411865,
+     "induction_accuracy": 0.0009973404255319148,
+     "induction_nll": 12.719355644063747,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -1.719042351905335,
+     "training_loss": 4.622464030981064
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.709526873649434,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.3804857730865479,
+     "induction_accuracy": 0.00964095744680851,
+     "induction_nll": 10.990013041394823,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -3.719513832254611,
+     "training_loss": 4.468306124210358
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.991577960075215,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.0662199258804321,
+     "induction_accuracy": 0.0339095744680851,
+     "induction_nll": 9.778372176150059,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -5.213205783925156,
+     "training_loss": 4.331461161375046
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "818ee9eb33dde4f9fee42ac433b5c415dc8bbf21475a98a4ea825e5b62fe5689",
+    "elapsed_seconds": 1574.4607222490013,
+    "final_working_state_sha256": "806c2036a3cd8cc00db04cb114bf4e0f44559ea249b7bb52f554e2c5f33beeec",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 0.9678985234686666,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -4.3136,
+     -4.1759
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270004,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -5.281498523468667,
+   "event_at_endpoint": true,
+   "parent_seed": 1,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.625428707041639,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.512633952688663,
+     "positions": 3008,
+     "score_nats": -0.1127947543529757,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.665948259069564,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.4726322889328003,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.557856458298703,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.10809180077086111,
+     "training_loss": 5.050945311784744
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.432424667033743,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.6955935955047607,
+     "induction_accuracy": 0.0013297872340425532,
+     "induction_nll": 12.78384026060713,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -1.6485844064266129,
+     "training_loss": 4.599648356437683
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.670098974349651,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.3595157861709595,
+     "induction_accuracy": 0.01163563829787234,
+     "induction_nll": 10.906080124226023,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -3.7640188501236285,
+     "training_loss": 4.515203922986984
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.965838817839927,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.1725313663482666,
+     "induction_accuracy": 0.04055851063829787,
+     "induction_nll": 9.68434029437126,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -5.281498523468667,
+     "training_loss": 4.315855890512466
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "f951ce731c8e3d5ce76150a583ccb157943794cdedd2406ba0b85bbc8977974f",
+    "elapsed_seconds": 1573.4551552720368,
+    "final_working_state_sha256": "99e78d42021bd65a32f7c56f09121e2839b6988d0cbd54d003223f340c72a8b9",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 0.9520049607297203,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -3.833,
+     -3.7048
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270005,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -4.7850049607297205,
+   "event_at_endpoint": true,
+   "parent_seed": 2,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.491996927464262,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.384245202896443,
+     "positions": 3008,
+     "score_nats": -0.10775172456781945,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.723832475378158,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.5956140756607056,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.618100592430602,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.10573188294755553,
+     "training_loss": 5.0016597509384155
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.486619340612533,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.3048646450042725,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.787024640022441,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -0.699594700590092,
+     "training_loss": 4.667473375797272
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.675787093791556,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.6137176752090454,
+     "induction_accuracy": 0.003989361702127659,
+     "induction_nll": 11.984473045836104,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -2.6913140479554514,
+     "training_loss": 4.4835734367370605
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 15.049932763931599,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 0.945671796798706,
+     "induction_accuracy": 0.030252659574468085,
+     "induction_nll": 10.264927803201878,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -4.7850049607297205,
+     "training_loss": 4.331381291151047
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "90f5226ee523ff67a78b8c54cc7c2a4e4eced6a9ac3314ecc528e0897149350a",
+    "elapsed_seconds": 1579.722128879017,
+    "final_working_state_sha256": "0a35b404b9d6e3fa7ba8afb465bdc0dc8266512fa95835b6eca3e9d54170b79e",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 0.9517079824894026,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -3.833,
+     -3.7048
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270006,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -4.784707982489403,
+   "event_at_endpoint": true,
+   "parent_seed": 2,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.491996927464262,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.384245202896443,
+     "positions": 3008,
+     "score_nats": -0.10775172456781945,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.715592079974236,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.4374955892562866,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.618163413189826,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.09742866678440976,
+     "training_loss": 5.0258543491363525
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.53628361478765,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.2891250848770142,
+     "induction_accuracy": 0.0003324468085106383,
+     "induction_nll": 13.798298774881566,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -0.7379848399060833,
+     "training_loss": 4.672815501689911
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.762299070967005,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.1760648488998413,
+     "induction_accuracy": 0.005651595744680851,
+     "induction_nll": 12.132029269603972,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -2.630269801363033,
+     "training_loss": 4.476580828428268
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 15.01503932222407,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.3429635763168335,
+     "induction_accuracy": 0.02726063829787234,
+     "induction_nll": 10.230331339734667,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -4.784707982489403,
+     "training_loss": 4.339558511972427
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "9d8d61e6e802214086ec89136afa0c38d4447932971ac06c5354c5882befcf64",
+    "elapsed_seconds": 1577.8119108000246,
+    "final_working_state_sha256": "94f5b96609a0f41d2dde477c882c26f631350813b052d3746f333707b3bc54de",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 0.9056017657340831,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -3.833,
+     -3.7048
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270007,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -4.738601765734083,
+   "event_at_endpoint": true,
+   "parent_seed": 2,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.491996927464262,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.384245202896443,
+     "positions": 3008,
+     "score_nats": -0.10775172456781945,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.76017322946102,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.4978996515274048,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.652674248877991,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.10749898058302954,
+     "training_loss": 5.02744847536087
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.468576634183844,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.5379588603973389,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.725556880869764,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -0.7430197533140799,
+     "training_loss": 4.632853746414185
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.712306245844415,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.0176664590835571,
+     "induction_accuracy": 0.006981382978723404,
+     "induction_nll": 12.010985191832198,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -2.701321054012217,
+     "training_loss": 4.521135628223419
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.974065740057762,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.410108208656311,
+     "induction_accuracy": 0.030252659574468085,
+     "induction_nll": 10.235463974323679,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -4.738601765734083,
+     "training_loss": 4.301153123378754
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "8561587e6f5e22bb65f271ca072c9538904df65b7c978e8be1346696cab86c76",
+    "elapsed_seconds": 1577.8039724639966,
+    "final_working_state_sha256": "fc5d7e7e01863a4d08c9d83e3f6ef473d49225070afacba631a71527d30c7ee9",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 0.898493442616564,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -3.833,
+     -3.7048
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270008,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -4.731493442616564,
+   "event_at_endpoint": true,
+   "parent_seed": 2,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.491996927464262,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.384245202896443,
+     "positions": 3008,
+     "score_nats": -0.10775172456781945,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.757840420337434,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.5200518369674683,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.662378838721741,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.09546158161569274,
+     "training_loss": 5.018321752548218
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.429952905533161,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.077873945236206,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.707341782590175,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -0.7226111229429861,
+     "training_loss": 4.658848434686661
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.839435009246177,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.0801607370376587,
+     "induction_accuracy": 0.004986702127659575,
+     "induction_nll": 12.220426194211269,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -2.619008815034908,
+     "training_loss": 4.436411887407303
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 15.006663707976646,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.5981183052062988,
+     "induction_accuracy": 0.02759308510638298,
+     "induction_nll": 10.275170265360082,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -4.731493442616564,
+     "training_loss": 4.355790942907333
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "3a1e41c26796311864e6617452d02ffae960fdc673e46107d68683f1f221b851",
+    "elapsed_seconds": 1577.7931034210196,
+    "final_working_state_sha256": "7e7d8baf44b413f34ceda0534642506f855984b24a518f9706d2e80245d5fcde",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 0.5356884601998839,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -5.5062,
+     -5.3262
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270009,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -6.041888460199884,
+   "event_at_endpoint": true,
+   "parent_seed": 3,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.800372022263547,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.712456236494349,
+     "positions": 3008,
+     "score_nats": -0.0879157857691979,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.736321469570727,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.8938249349594116,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.64170139393908,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.09462007563164754,
+     "training_loss": 5.016254961490631
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.512288844331781,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.716805100440979,
+     "induction_accuracy": 0.003324468085106383,
+     "induction_nll": 12.249339002244016,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -2.2629498420877656,
+     "training_loss": 4.611253470182419
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.835843025369847,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.4290443658828735,
+     "induction_accuracy": 0.02559840425531915,
+     "induction_nll": 10.159659852372839,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -4.676183172997009,
+     "training_loss": 4.408975422382355
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 15.00731967357879,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.3231428861618042,
+     "induction_accuracy": 0.059507978723404256,
+     "induction_nll": 8.965431213378906,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -6.041888460199884,
+     "training_loss": 4.359970897436142
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "291d3ceeee437b87cbbb3965f989f052720f0d1615e49608a1f2a216018756a0",
+    "elapsed_seconds": 1576.7893072171137,
+    "final_working_state_sha256": "b9a6fbdb9b3ba8d1685dc9dc11dd81091a844057b14fdb97722b9623c53ab38b",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 0.6771848344518787,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -5.5062,
+     -5.3262
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270010,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -6.1833848344518785,
+   "event_at_endpoint": true,
+   "parent_seed": 3,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.800372022263547,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.712456236494349,
+     "positions": 3008,
+     "score_nats": -0.0879157857691979,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.7014674734562,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.3680813312530518,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.595327174409906,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.10614029904629341,
+     "training_loss": 5.022809952497482
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.434080732629655,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.6813905239105225,
+     "induction_accuracy": 0.003989361702127659,
+     "induction_nll": 12.088270633778674,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -2.345810098850981,
+     "training_loss": 4.5765975415706635
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.692474040579288,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.2560994625091553,
+     "induction_accuracy": 0.02327127659574468,
+     "induction_nll": 10.1109942172436,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -4.5814798233356875,
+     "training_loss": 4.443597048521042
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.948335201182264,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.1642152070999146,
+     "induction_accuracy": 0.07247340425531915,
+     "induction_nll": 8.764950366730385,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -6.1833848344518785,
+     "training_loss": 4.306840538978577
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "a2ebc5760906289ede123123ceb2363c3dfed6bc5c2108af7d03690b46e05729",
+    "elapsed_seconds": 1573.9304795940407,
+    "final_working_state_sha256": "cafd77d040de1f206e8f36246ed9a08f8974180b6c288910f242a318a0abec80",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 0.7835150567237381,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -5.5062,
+     -5.3262
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270011,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -6.289715056723738,
+   "event_at_endpoint": true,
+   "parent_seed": 3,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.800372022263547,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.712456236494349,
+     "positions": 3008,
+     "score_nats": -0.0879157857691979,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.634500057139295,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.6190996170043945,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.520699845983627,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.11380021115566841,
+     "training_loss": 5.029539585113525
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.427314758300781,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.5698922872543335,
+     "induction_accuracy": 0.004321808510638298,
+     "induction_nll": 12.165044581636469,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -2.2622701766643125,
+     "training_loss": 4.5731997191905975
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.869073421397108,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.3183971643447876,
+     "induction_accuracy": 0.018949468085106384,
+     "induction_nll": 10.301810487787774,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -4.567262933609333,
+     "training_loss": 4.435225486755371
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 15.078385048724236,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.2018178701400757,
+     "induction_accuracy": 0.06515957446808511,
+     "induction_nll": 8.788669992000498,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -6.289715056723738,
+     "training_loss": 4.3351320922374725
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "0222061af387683316d8fc3d21197f7420fb64a8036ec459a83d97d6a8b4c5e5",
+    "elapsed_seconds": 1573.2909932169132,
+    "final_working_state_sha256": "9be5f81a3d12b9c3b49d9ba9e81640dc87b620517ff5d139553f531f7e1e2046",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 0.7242470792729812,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -5.5062,
+     -5.3262
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270012,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -6.230447079272981,
+   "event_at_endpoint": true,
+   "parent_seed": 3,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.800372022263547,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.712456236494349,
+     "positions": 3008,
+     "score_nats": -0.0879157857691979,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.634097647159658,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.241206407546997,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.514735607390708,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.11936203976894966,
+     "training_loss": 5.039031773805618
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.555171073751247,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.39024019241333,
+     "induction_accuracy": 0.003989361702127659,
+     "induction_nll": 12.255951090061918,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -2.299219983689328,
+     "training_loss": 4.550480961799622
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.70823425942279,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.4495652914047241,
+     "induction_accuracy": 0.026595744680851064,
+     "induction_nll": 10.104126707036444,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -4.6041075523863455,
+     "training_loss": 4.367661893367767
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 15.051327644510472,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.5581525564193726,
+     "induction_accuracy": 0.06449468085106383,
+     "induction_nll": 8.820880565237491,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -6.230447079272981,
+     "training_loss": 4.268540054559708
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "c94224b22b1fcd8cc432ddfb8654459ab905b73860c0e35921801d45e1dfc128",
+    "elapsed_seconds": 1573.1058440753259,
+    "final_working_state_sha256": "4808f1537b94560fb442e30735ad4ca28cdfa558cbd6c2473090a6d4bed6bf1d",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 1.1615210651803525,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -1.2766,
+     -1.2261
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270013,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -2.4381210651803524,
+   "event_at_endpoint": false,
+   "parent_seed": 4,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.56192844472033,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.489724666514295,
+     "positions": 3008,
+     "score_nats": -0.07220377820603474,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.758667803825215,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.323034644126892,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.696563233720495,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.06210457010472048,
+     "training_loss": 5.017363041639328
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.372207641601562,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.2300283908843994,
+     "induction_accuracy": 0.0,
+     "induction_nll": 14.03381396354513,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -0.3383936780564323,
+     "training_loss": 4.683342754840851
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.58062695442362,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.1868146657943726,
+     "induction_accuracy": 0.0019946808510638296,
+     "induction_nll": 13.609414607920545,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -0.9712123465030746,
+     "training_loss": 4.591881692409515
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.863913028798205,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.265419840812683,
+     "induction_accuracy": 0.007646276595744681,
+     "induction_nll": 12.425791963617852,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -2.4381210651803524,
+     "training_loss": 4.38333335518837
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "dc253e0892bd0caeea414915425c3dcb03defc1823ff803c2528ca361639f974",
+    "elapsed_seconds": 1573.3948074919172,
+    "final_working_state_sha256": "768d437133ae91d5407d647c3d3fe2707dc7455c18c45995a1c7e89476f57754",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 1.0716742309570313,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -1.2766,
+     -1.2261
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270014,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -2.3482742309570312,
+   "event_at_endpoint": false,
+   "parent_seed": 4,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.56192844472033,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.489724666514295,
+     "positions": 3008,
+     "score_nats": -0.07220377820603474,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.646386329163896,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.5566158294677734,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.574065025816573,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.0723213033473229,
+     "training_loss": 4.994769871234894
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.457869671760722,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.4965113401412964,
+     "induction_accuracy": 0.0,
+     "induction_nll": 14.115312616875832,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -0.34255705488489063,
+     "training_loss": 4.696913868188858
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.773494314640127,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.4789326190948486,
+     "induction_accuracy": 0.0009973404255319148,
+     "induction_nll": 13.917648153102144,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -0.8558461615379827,
+     "training_loss": 4.575990706682205
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.823641026273688,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.1040178537368774,
+     "induction_accuracy": 0.008311170212765957,
+     "induction_nll": 12.475366795316656,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -2.3482742309570312,
+     "training_loss": 4.376715928316116
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "5b12b773b1b36fe4d03be0170bfb4e9896ce0885ff8c9f55e251f95a9eddfc93",
+    "elapsed_seconds": 1569.790530749131,
+    "final_working_state_sha256": "89477603a40fae0e16f8b0529851e0f765889171e7aaae1c7fb95c29ab028bd5",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  },
+  {
+   "cluster_assessment": {
+    "distance_to_paper_wave1_cluster_nats": 1.2490753475108056,
+    "inside_paper_wave1_cluster": false,
+    "paper_wave1_cluster": [
+     -1.2766,
+     -1.2261
+    ],
+    "within_0_1424_nats_of_paper_wave1_cluster": false
+   },
+   "config": {
+    "adam_eps": 1e-08,
+    "attention_implementation": "sdpa",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "branch_updates": 750,
+    "clip_grad": 1.0,
+    "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+    "data_dtype": "little-endian uint16",
+    "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+    "data_slice_bytes": 12884901888,
+    "endpoint_step": 1750,
+    "global_batch_sequences": 512,
+    "initial_loss_scale": 4096.0,
+    "master_dtype": "float32",
+    "micro_batch_sequences": 32,
+    "min_lr": 0.0001,
+    "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+    "parent_step": 1000,
+    "peak_lr": 0.001,
+    "probe_half_length": 48,
+    "probe_n_sequences": 64,
+    "probe_seed": 1729,
+    "score_rule": "mean induction NLL minus mean first-copy NLL",
+    "sequence_length": 2048,
+    "threshold_nats": -2.5,
+    "threshold_rule": "score <= -2.5 nats at global step 1750",
+    "train_steps": 143000,
+    "training_rng_seed": 1729,
+    "vocab_size": 50304,
+    "warmup_steps": 1430,
+    "weight_decay": 0.1,
+    "working_dtype": "float16"
+   },
+   "data_order_seed": 20270015,
+   "ended_at_global_step": 1750,
+   "endpoint_score_nats": -2.5256753475108056,
+   "event_at_endpoint": true,
+   "parent_seed": 4,
+   "schema_version": 1,
+   "started_from_global_step": 1000,
+   "threshold_nats": -2.5,
+   "trajectory": [
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.56192844472033,
+     "global_step": 1000,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.489724666514295,
+     "positions": 3008,
+     "score_nats": -0.07220377820603474,
+     "training_loss": null
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 13.622043690782911,
+     "global_step": 1125,
+     "gradient_norm_before_clip": 1.3444744348526,
+     "induction_accuracy": 0.0,
+     "induction_nll": 13.544823829163896,
+     "learning_rate": 0.0007867132867132868,
+     "positions": 3008,
+     "score_nats": -0.07721986161901562,
+     "training_loss": 5.017199873924255
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.349077427640875,
+     "global_step": 1500,
+     "gradient_norm_before_clip": 1.1495387554168701,
+     "induction_accuracy": 0.0,
+     "induction_nll": 14.006386939515458,
+     "learning_rate": 0.0009999994570800603,
+     "positions": 3008,
+     "score_nats": -0.3426904881254167,
+     "training_loss": 4.663084119558334
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.840562861016457,
+     "global_step": 1625,
+     "gradient_norm_before_clip": 1.3645572662353516,
+     "induction_accuracy": 0.0013297872340425532,
+     "induction_nll": 13.913521299970911,
+     "learning_rate": 0.000999995786836196,
+     "positions": 3008,
+     "score_nats": -0.9270415610455451,
+     "training_loss": 4.543284773826599
+    },
+    {
+     "baseline_accuracy": 0.0,
+     "baseline_nll": 14.955945278735872,
+     "global_step": 1750,
+     "gradient_norm_before_clip": 1.129789113998413,
+     "induction_accuracy": 0.008643617021276596,
+     "induction_nll": 12.430269931225066,
+     "learning_rate": 0.0009999886541266591,
+     "positions": 3008,
+     "score_nats": -2.5256753475108056,
+     "training_loss": 4.39715850353241
+    }
+   ],
+   "verification": {
+    "adam_state_empty_before_first_update": true,
+    "data_order_sha256": "d79c798adf9245887ff1d27954d1e6a0228ba5339c727a839253084d2808f2bb",
+    "elapsed_seconds": 1569.8607522947714,
+    "final_working_state_sha256": "45cab582dde61d4eac6ab03beada8acacd4c058d2a3a1b5cd3b257e802d7cbb2",
+    "loss_scale": 4096.0,
+    "optimizer_step_values_at_end": [
+     750
+    ],
+    "records_consumed": 384000,
+    "tokens_consumed": 786432000,
+    "working_dtype_effective": "float16"
+   },
+   "wave": 1
+  }
+ ],
+ "completed_branch_count": 15,
+ "completed_parent_counts": {
+  "1": 4,
+  "2": 4,
+  "3": 4,
+  "4": 3
+ },
+ "config": {
+  "adam_eps": 1e-08,
+  "attention_implementation": "sdpa",
+  "beta1": 0.9,
+  "beta2": 0.95,
+  "branch_updates": 750,
+  "clip_grad": 1.0,
+  "clock_rule": "learning-rate schedule and global iteration continue from step 1000",
+  "data_dtype": "little-endian uint16",
+  "data_record_rule": "contiguous 2048-token records; seeded permutation; no replacement",
+  "data_slice_bytes": 12884901888,
+  "endpoint_step": 1750,
+  "global_batch_sequences": 512,
+  "initial_loss_scale": 4096.0,
+  "master_dtype": "float32",
+  "micro_batch_sequences": 32,
+  "min_lr": 0.0001,
+  "optimizer_rule": "new AdamW moments and new Adam step counter per branch",
+  "parent_step": 1000,
+  "peak_lr": 0.001,
+  "probe_half_length": 48,
+  "probe_n_sequences": 64,
+  "probe_seed": 1729,
+  "score_rule": "mean induction NLL minus mean first-copy NLL",
+  "sequence_length": 2048,
+  "threshold_nats": -2.5,
+  "threshold_rule": "score <= -2.5 nats at global step 1750",
+  "train_steps": 143000,
+  "training_rng_seed": 1729,
+  "vocab_size": 50304,
+  "warmup_steps": 1430,
+  "weight_decay": 0.1,
+  "working_dtype": "float16"
+ },
+ "config_sha256": "0189b648ada1937fb3ce53fa6903bc6075f269323e410368c9a29dc7cdd81720",
+ "environment": {
+  "numpy": "2.1.2",
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128"
+ },
+ "expected_branch_count": 15,
+ "experiment": "Pythia 14M restarts under a moment-zeroing reset",
+ "inputs": {
+  "data_bytes": 12884901888,
+  "data_file": "document-00000-of-00020.first-12GiB.bin",
+  "data_hash_skipped": true,
+  "data_sha256": null,
+  "models": {
+   "1": {
+    "config_sha256": "34ee3609513099b1218e616de24beda3b75560abb7ad2878f17cce57cd1b2274",
+    "weights_sha256": "2e5fef3fe783401bc470f3c6cfc1b4e72b4a031aa405cba30cb8d39155ce0827"
+   },
+   "2": {
+    "config_sha256": "34ee3609513099b1218e616de24beda3b75560abb7ad2878f17cce57cd1b2274",
+    "weights_sha256": "8dca46e0a6aa82109e138c06a51d500405dab1bd7cf36285adcbc5d74c365b14"
+   },
+   "3": {
+    "config_sha256": "34ee3609513099b1218e616de24beda3b75560abb7ad2878f17cce57cd1b2274",
+    "weights_sha256": "0073a3a3ee306f43824a79aae861d774b0d7c110563d21f9601a654defa58ee2"
+   },
+   "4": {
+    "config_sha256": "34ee3609513099b1218e616de24beda3b75560abb7ad2878f17cce57cd1b2274",
+    "weights_sha256": "a3240468736a1a61292a53bc3ab77e5e012ae5a03191e80e52b598fabdc901f8"
+   }
+  }
+ },
+ "launch_specs": [
+  {
+   "data_order_seed": 20270001,
+   "parent_seed": 1
+  },
+  {
+   "data_order_seed": 20270002,
+   "parent_seed": 1
+  },
+  {
+   "data_order_seed": 20270003,
+   "parent_seed": 1
+  },
+  {
+   "data_order_seed": 20270004,
+   "parent_seed": 1
+  },
+  {
+   "data_order_seed": 20270005,
+   "parent_seed": 2
+  },
+  {
+   "data_order_seed": 20270006,
+   "parent_seed": 2
+  },
+  {
+   "data_order_seed": 20270007,
+   "parent_seed": 2
+  },
+  {
+   "data_order_seed": 20270008,
+   "parent_seed": 2
+  },
+  {
+   "data_order_seed": 20270009,
+   "parent_seed": 3
+  },
+  {
+   "data_order_seed": 20270010,
+   "parent_seed": 3
+  },
+  {
+   "data_order_seed": 20270011,
+   "parent_seed": 3
+  },
+  {
+   "data_order_seed": 20270012,
+   "parent_seed": 3
+  },
+  {
+   "data_order_seed": 20270013,
+   "parent_seed": 4
+  },
+  {
+   "data_order_seed": 20270014,
+   "parent_seed": 4
+  },
+  {
+   "data_order_seed": 20270015,
+   "parent_seed": 4
+  }
+ ],
+ "mode": "full",
+ "paper_reference_only": {
+  "wave1_clusters": {
+   "1": [
+    -4.3136,
+    -4.1759
+   ],
+   "2": [
+    -3.833,
+    -3.7048
+   ],
+   "3": [
+    -5.5062,
+    -5.3262
+   ],
+   "4": [
+    -1.2766,
+    -1.2261
+   ]
+  },
+  "wave1_counts": {
+   "1": {
+    "events": 4,
+    "total": 4
+   },
+   "2": {
+    "events": 4,
+    "total": 4
+   },
+   "3": {
+    "events": 4,
+    "total": 4
+   },
+   "4": {
+    "events": 0,
+    "total": 3
+   }
+  }
+ },
+ "run_status": "complete",
+ "schema_version": 1,
+ "test_only": false,
+ "wave": 1,
+ "wave_summary": {
+  "homogeneity_exact": {
+   "enumerated_tables": 10,
+   "event_total": 13,
+   "exact_fraction": "1/35",
+   "method": "two-sided Fisher-Freeman-Halton conditional exact test",
+   "nonevent_total": 2,
+   "observed_probability": 0.02857142857142857,
+   "p_value": 0.02857142857142857,
+   "row_events": [
+    4,
+    4,
+    4,
+    1
+   ],
+   "row_totals": [
+    4,
+    4,
+    4,
+    3
+   ],
+   "two_sided_rule": "sum tables with probability <= observed probability"
+  },
+  "per_parent": {
+   "1": {
+    "all_inside_paper_wave1_cluster": false,
+    "all_within_0_1424": false,
+    "endpoint_max": -5.213205783925156,
+    "endpoint_min": -5.313076506269738,
+    "event_fraction": 1.0,
+    "events": 4,
+    "jeffreys_95": [
+     0.5552373823423603,
+     1.0
+    ],
+    "total": 4
+   },
+   "2": {
+    "all_inside_paper_wave1_cluster": false,
+    "all_within_0_1424": false,
+    "endpoint_max": -4.731493442616564,
+    "endpoint_min": -4.7850049607297205,
+    "event_fraction": 1.0,
+    "events": 4,
+    "jeffreys_95": [
+     0.5552373823423603,
+     1.0
+    ],
+    "total": 4
+   },
+   "3": {
+    "all_inside_paper_wave1_cluster": false,
+    "all_within_0_1424": false,
+    "endpoint_max": -6.041888460199884,
+    "endpoint_min": -6.289715056723738,
+    "event_fraction": 1.0,
+    "events": 4,
+    "jeffreys_95": [
+     0.5552373823423603,
+     1.0
+    ],
+    "total": 4
+   },
+   "4": {
+    "all_inside_paper_wave1_cluster": false,
+    "all_within_0_1424": false,
+    "endpoint_max": -2.3482742309570312,
+    "endpoint_min": -2.5256753475108056,
+    "event_fraction": 0.3333333333333333,
+    "events": 1,
+    "jeffreys_95": [
+     0.038747617785165174,
+     0.8232639028687426
+    ],
+    "total": 3
+   }
+  }
+ }
+}

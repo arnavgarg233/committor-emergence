@@ -1,0 +1,10 @@
+{
+  "rule": "stop after four branches when all four agree, otherwise draw all 16",
+  "horizon": 1000,
+  "full_16_auc": 1.0,
+  "mean_branches_per_parent": 5.811166666666667,
+  "auc": 0.9901596989966553,
+  "expected_acquisitions_57_slots": 63.0,
+  "cost_fraction_of_full_forecast": 0.033354910714285715,
+  "multiple_of_waiting_rule_pulse_updates": 164.96243478260868
+}

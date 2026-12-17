@@ -1,0 +1,365 @@
+{
+  "loso": {
+    "modadd_mlp": {
+      "loso_R2": 0.993917,
+      "loso_RMSE": 0.032901,
+      "master_shape_from_train": {
+        "a": 0.000248,
+        "b_steepness": 1.001946
+      },
+      "paramfree_sigma_R2": 0.993882,
+      "paramfree_sigma_RMSE": 0.032996,
+      "self_R2": 0.993882,
+      "train_systems": [
+        "modadd_transformer",
+        "parity",
+        "s5"
+      ]
+    },
+    "modadd_transformer": {
+      "loso_R2": 0.958465,
+      "loso_RMSE": 0.070424,
+      "master_shape_from_train": {
+        "a": 0.085787,
+        "b_steepness": 1.088678
+      },
+      "paramfree_sigma_R2": 0.958316,
+      "paramfree_sigma_RMSE": 0.070551,
+      "self_R2": 0.958316,
+      "train_systems": [
+        "modadd_mlp",
+        "parity",
+        "s5"
+      ]
+    },
+    "parity": {
+      "loso_R2": 0.928879,
+      "loso_RMSE": 0.094521,
+      "master_shape_from_train": {
+        "a": -0.011936,
+        "b_steepness": 1.071055
+      },
+      "paramfree_sigma_R2": 0.929153,
+      "paramfree_sigma_RMSE": 0.094339,
+      "self_R2": 0.929153,
+      "train_systems": [
+        "modadd_transformer",
+        "modadd_mlp",
+        "s5"
+      ]
+    },
+    "real_lm": {
+      "loso_R2": 0.858764,
+      "loso_RMSE": 0.176189,
+      "master_shape_from_train": {
+        "a": 0.009335,
+        "b_steepness": 1.044067
+      },
+      "paramfree_sigma_R2": 0.856829,
+      "paramfree_sigma_RMSE": 0.177392,
+      "self_R2": 0.856829,
+      "train_systems": [
+        "modadd_transformer",
+        "modadd_mlp",
+        "parity",
+        "s5"
+      ]
+    },
+    "s5": {
+      "loso_R2": 0.978037,
+      "loso_RMSE": 0.047773,
+      "master_shape_from_train": {
+        "a": 0.0127,
+        "b_steepness": 1.052694
+      },
+      "paramfree_sigma_R2": 0.979917,
+      "paramfree_sigma_RMSE": 0.045684,
+      "self_R2": 0.979917,
+      "train_systems": [
+        "modadd_transformer",
+        "modadd_mlp",
+        "parity"
+      ]
+    }
+  },
+  "loso_summary": {
+    "core_mean_loso_R2": 0.964825,
+    "core_min_loso_R2": 0.928879,
+    "master_steepness_b_across_folds": {
+      "modadd_mlp": 1.001946,
+      "modadd_transformer": 1.088678,
+      "parity": 1.071055,
+      "real_lm": 1.044067,
+      "s5": 1.052694
+    },
+    "real_lm_loso_R2": 0.858764
+  },
+  "n_systems": 5,
+  "per_system_fit": {
+    "modadd_mlp": {
+      "n_obs": 12,
+      "n_trials": 96,
+      "nll": 11.17352,
+      "self_R2": 0.993882,
+      "self_RMS": 0.032996,
+      "theta_c": 0.277278,
+      "w": 0.000987
+    },
+    "modadd_transformer": {
+      "n_obs": 13,
+      "n_trials": 148,
+      "nll": 55.62202,
+      "self_R2": 0.958316,
+      "self_RMS": 0.070551,
+      "theta_c": 0.193471,
+      "w": 0.005744
+    },
+    "parity": {
+      "n_obs": 7,
+      "n_trials": 88,
+      "nll": 25.329603,
+      "self_R2": 0.929153,
+      "self_RMS": 0.094339,
+      "theta_c": 0.119578,
+      "w": 0.024259
+    },
+    "real_lm": {
+      "excluded": {
+        "init7": "no_midline_crossing (q in [0.75,1.00])"
+      },
+      "mode": "per-init-centered (independent replicate runs)",
+      "n_inits_excluded": 1,
+      "n_inits_used": 7,
+      "n_obs": 224,
+      "n_trials": 3584,
+      "naive_pooled_contrast": {
+        "note": "one logistic fit to all inits by raw step; smeared by replicate heterogeneity",
+        "self_R2": 0.423563,
+        "theta_c": 87.223111,
+        "w": 31.392571
+      },
+      "per_init": {
+        "init0": {
+          "self_R2": 0.788169,
+          "theta_c": 96.947882,
+          "w": 3.532866
+        },
+        "init1": {
+          "self_R2": 0.664709,
+          "theta_c": 128.307946,
+          "w": 40.277178
+        },
+        "init2": {
+          "self_R2": 0.99957,
+          "theta_c": 107.472987,
+          "w": 3.629876
+        },
+        "init3": {
+          "self_R2": 0.917657,
+          "theta_c": 76.798956,
+          "w": 3.297384
+        },
+        "init4": {
+          "self_R2": 0.953494,
+          "theta_c": 93.566105,
+          "w": 7.346931
+        },
+        "init5": {
+          "self_R2": 0.767743,
+          "theta_c": 118.802448,
+          "w": 12.590711
+        },
+        "init6": {
+          "self_R2": 0.799853,
+          "theta_c": 112.944157,
+          "w": 9.792324
+        }
+      },
+      "self_R2": 0.856829,
+      "self_RMS": 0.177392,
+      "theta_c": 107.472987,
+      "theta_c_range": [
+        76.798956,
+        128.307946
+      ],
+      "w": 7.346931,
+      "w_range": [
+        3.297384,
+        40.277178
+      ]
+    },
+    "s5": {
+      "n_obs": 4,
+      "n_trials": 41,
+      "nll": 19.030212,
+      "self_R2": 0.979917,
+      "self_RMS": 0.045684,
+      "theta_c": 0.474891,
+      "w": 0.013457
+    }
+  },
+  "pooled_collapse": {
+    "all_5_systems": {
+      "n_obs": 260,
+      "obs_weighted_R2": 0.865591,
+      "obs_weighted_RMS": 0.1701,
+      "per_system_mean_R2": 0.943619,
+      "per_system_mean_RMS": 0.084192
+    },
+    "core_4_grokking_systems": {
+      "n_obs": 36,
+      "obs_weighted_R2": 0.971146,
+      "obs_weighted_RMS": 0.067707,
+      "per_system_mean_R2": 0.965317,
+      "per_system_mean_RMS": 0.060892
+    },
+    "n_obs": 260,
+    "n_trials": 3957,
+    "note": "obs_weighted metrics are dominated by real_lm (many per-branch rows); per_system_mean is the equal-weight-per-system summary.",
+    "per_system": {
+      "modadd_mlp": {
+        "collapse_R2_vs_sigmoid": 0.993882,
+        "collapse_RMS_vs_sigmoid": 0.032996
+      },
+      "modadd_transformer": {
+        "collapse_R2_vs_sigmoid": 0.958316,
+        "collapse_RMS_vs_sigmoid": 0.070551
+      },
+      "parity": {
+        "collapse_R2_vs_sigmoid": 0.929153,
+        "collapse_RMS_vs_sigmoid": 0.094339
+      },
+      "real_lm": {
+        "collapse_R2_vs_sigmoid": 0.856829,
+        "collapse_RMS_vs_sigmoid": 0.177392
+      },
+      "s5": {
+        "collapse_R2_vs_sigmoid": 0.979917,
+        "collapse_RMS_vs_sigmoid": 0.045684
+      }
+    }
+  },
+  "pre_rescale_distinctness": {
+    "control_by_system": {
+      "modadd_mlp": "train_frac",
+      "modadd_transformer": "train_frac",
+      "parity": "train_frac",
+      "real_lm": "ckpt_step",
+      "s5": "train_frac"
+    },
+    "note": "real_lm is indexed by step, not train_frac, so not directly comparable",
+    "real_lm_per_init_steps": {
+      "theta_c_range": [
+        76.798956,
+        128.307946
+      ],
+      "w_range": [
+        3.297384,
+        40.277178
+      ]
+    },
+    "theta_c_by_system": {
+      "modadd_mlp": 0.277278,
+      "modadd_transformer": 0.193471,
+      "parity": 0.119578,
+      "s5": 0.474891
+    },
+    "train_frac_systems": {
+      "theta_c_range": [
+        0.119578,
+        0.474891
+      ],
+      "theta_c_ratio_max_over_min": 3.971397,
+      "w_range": [
+        0.000987,
+        0.024259
+      ],
+      "w_ratio_max_over_min": 24.569269
+    },
+    "w_by_system": {
+      "modadd_mlp": 0.000987,
+      "modadd_transformer": 0.005744,
+      "parity": 0.024259,
+      "s5": 0.013457
+    }
+  },
+  "provenance": {
+    "modadd_mlp": [
+      "mlp_calibration",
+      "mlp_refinement"
+    ],
+    "modadd_transformer": [
+      "fraction_ladder",
+      "critical_window",
+      "fraction_sweep",
+      "prior_cohort"
+    ],
+    "parity": [
+      "parity_calibrate",
+      "parity_cohort"
+    ],
+    "real_lm": [
+      "logical:released-lm-committor/fullB/init{0..7}_qH.csv"
+    ],
+    "s5": [
+      "s5_cohort_score",
+      "permcomp_committor/harden"
+    ]
+  },
+  "real_lm_per_init_committor_vs_step": {
+    "init0": {
+      "100": 0.7031,
+      "125": 1.0,
+      "175": 1.0,
+      "50": 0.0
+    },
+    "init1": {
+      "150": 0.9141,
+      "200": 0.9453,
+      "275": 0.8125,
+      "75": 0.0
+    },
+    "init2": {
+      "125": 0.9922,
+      "150": 1.0,
+      "50": 0.0,
+      "75": 0.0
+    },
+    "init3": {
+      "125": 1.0,
+      "150": 1.0,
+      "50": 0.0,
+      "75": 0.3672
+    },
+    "init4": {
+      "125": 0.9844,
+      "150": 1.0,
+      "50": 0.0,
+      "75": 0.0781
+    },
+    "init5": {
+      "100": 0.0781,
+      "125": 0.6719,
+      "175": 1.0,
+      "50": 0.0469
+    },
+    "init6": {
+      "100": 0.1641,
+      "125": 0.8281,
+      "175": 0.9844,
+      "50": 0.0078
+    },
+    "init7": {
+      "25": 0.9375,
+      "50": 1.0,
+      "75": 1.0
+    }
+  },
+  "systems": [
+    "modadd_transformer",
+    "modadd_mlp",
+    "parity",
+    "s5",
+    "real_lm"
+  ]
+}

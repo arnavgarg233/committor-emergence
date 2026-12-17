@@ -1,0 +1,160 @@
+{
+  "design": {
+    "branch_protocol": "carry",
+    "branches_per_arm": 16,
+    "horizon": 9900,
+    "n_parents": 8,
+    "parent_unit": "independently trained state"
+  },
+  "parents": [
+    {
+      "carry_full": {
+        "B": 16,
+        "k": 16,
+        "q_hat": 1.0
+      },
+      "effect": 0.5,
+      "parent_id": "seed_1500",
+      "positive": true,
+      "reset_full": {
+        "B": 16,
+        "k": 8,
+        "q_hat": 0.5
+      },
+      "selection_q_hat": 0.4375
+    },
+    {
+      "carry_full": {
+        "B": 16,
+        "k": 2,
+        "q_hat": 0.125
+      },
+      "effect": 0.125,
+      "parent_id": "seed_1505",
+      "positive": true,
+      "reset_full": {
+        "B": 16,
+        "k": 0,
+        "q_hat": 0.0
+      },
+      "selection_q_hat": 0.125
+    },
+    {
+      "carry_full": {
+        "B": 16,
+        "k": 15,
+        "q_hat": 0.9375
+      },
+      "effect": 0.4375,
+      "parent_id": "seed_1506",
+      "positive": true,
+      "reset_full": {
+        "B": 16,
+        "k": 8,
+        "q_hat": 0.5
+      },
+      "selection_q_hat": 0.625
+    },
+    {
+      "carry_full": {
+        "B": 16,
+        "k": 4,
+        "q_hat": 0.25
+      },
+      "effect": 0.25,
+      "parent_id": "seed_1507",
+      "positive": true,
+      "reset_full": {
+        "B": 16,
+        "k": 0,
+        "q_hat": 0.0
+      },
+      "selection_q_hat": 0.0625
+    },
+    {
+      "carry_full": {
+        "B": 16,
+        "k": 0,
+        "q_hat": 0.0
+      },
+      "effect": 0.0,
+      "parent_id": "seed_1512",
+      "positive": false,
+      "reset_full": {
+        "B": 16,
+        "k": 0,
+        "q_hat": 0.0
+      },
+      "selection_q_hat": 0.0625
+    },
+    {
+      "carry_full": {
+        "B": 16,
+        "k": 3,
+        "q_hat": 0.1875
+      },
+      "effect": 0.1875,
+      "parent_id": "seed_1513",
+      "positive": true,
+      "reset_full": {
+        "B": 16,
+        "k": 0,
+        "q_hat": 0.0
+      },
+      "selection_q_hat": 0.0625
+    },
+    {
+      "carry_full": {
+        "B": 16,
+        "k": 1,
+        "q_hat": 0.0625
+      },
+      "effect": 0.0625,
+      "parent_id": "seed_1514",
+      "positive": true,
+      "reset_full": {
+        "B": 16,
+        "k": 0,
+        "q_hat": 0.0
+      },
+      "selection_q_hat": 0.0625
+    },
+    {
+      "carry_full": {
+        "B": 16,
+        "k": 16,
+        "q_hat": 1.0
+      },
+      "effect": 0.125,
+      "parent_id": "seed_1523",
+      "positive": true,
+      "reset_full": {
+        "B": 16,
+        "k": 14,
+        "q_hat": 0.875
+      },
+      "selection_q_hat": 0.6875
+    }
+  ],
+  "passes_sign_test": true,
+  "protocol_sha256": "099faf079d5b3edee916f1d496b72e5f541e95cd209aec21dd419381dd567701",
+  "schema": "committor-iclr2027-carry-reset-results/1",
+  "sign_test": {
+    "max_one_sided_sign_p": 0.05,
+    "min_positive_parents": 7,
+    "n_negative": 0,
+    "n_parents": 8,
+    "n_positive": 7,
+    "n_tied": 1,
+    "one_sided_sign_p": 0.03515625,
+    "passes": true,
+    "tie_rule": "zero and negative effects are failures",
+    "unit": "parent"
+  },
+  "snapshot_sha256": "26c2af1753adc36579ce9e37cf093c970f6136ce0f9bb15db49cf072bf624110",
+  "status": "complete",
+  "summary": {
+    "mean_parent_effect": 0.2109375,
+    "median_parent_effect": 0.15625
+  }
+}

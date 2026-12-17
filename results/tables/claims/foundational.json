@@ -1,0 +1,939 @@
+{
+  "schema": "committor-iclr2027-claims/1",
+  "claims": [
+    {
+      "id": "C-PRED-CAL",
+      "family": "C-PRED",
+      "status": "main",
+      "label": "Held-out forecast, 93 parents: AUC and Brier",
+      "artifacts": [
+        "core/forecast_rows.csv",
+        "core/x30_committor_validity.json"
+      ],
+      "derivation": "core_forecast",
+      "expected": {
+        "pooled_n": 93,
+        "pooled_positives": 31,
+        "pooled_auc": 0.9625390218522373,
+        "pooled_brier": 0.045572916666666664,
+        "n_systems": 5
+      },
+      "tolerance": {
+        "pooled_auc": 1e-12,
+        "pooled_brier": 1e-12
+      },
+      "locations": [
+        "Section 4.1",
+        "Figure 2",
+        "Appendix B.1",
+        "Table 4"
+      ]
+    },
+    {
+      "id": "C-PRED-BASELINE",
+      "family": "C-PRED",
+      "status": "appendix",
+      "label": "Pooled forecast versus constant and base-rate Brier baselines",
+      "artifacts": [
+        "core/forecast_rows.csv"
+      ],
+      "derivation": "forecast_beats_baselines",
+      "expected": {
+        "brier_constant_half": 0.25,
+        "beats_constant_half": true,
+        "beats_base_rate": true
+      },
+      "tolerance": {
+        "brier_constant_half": 1e-12
+      },
+      "locations": [
+        "Appendix B.1",
+        "Table 4",
+        "Appendix B.2"
+      ]
+    },
+    {
+      "id": "C-PRED-SYSTEMS",
+      "family": "C-PRED",
+      "status": "appendix",
+      "label": "Per-system held-out AUC, five controlled systems",
+      "artifacts": [
+        "core/forecast_rows.csv"
+      ],
+      "derivation": "core_forecast",
+      "expected": {
+        "min_system_auc": 0.8403361344537815,
+        "systems": [
+          "icl_full",
+          "icl_panel",
+          "icl_repl",
+          "modadd",
+          "s5_permcomp"
+        ]
+      },
+      "tolerance": {
+        "min_system_auc": 1e-12
+      },
+      "locations": [
+        "Section 4.1",
+        "Appendix B.1",
+        "Table 4"
+      ]
+    },
+    {
+      "id": "C-LOSS-MODADD",
+      "family": "C-LOSS",
+      "status": "main",
+      "label": "Committor versus loss features, 32 modular-arithmetic states",
+      "artifacts": [
+        "core/loss_rows.csv",
+        "core/loss_falsification_results.json"
+      ],
+      "derivation": "loss_falsification",
+      "expected": {
+        "modadd_n": 32,
+        "modadd_q_auc": 1.0,
+        "modadd_loss_auc": 0.41295546558704455
+      },
+      "tolerance": {
+        "modadd_q_auc": 1e-12,
+        "modadd_loss_auc": 1e-12
+      },
+      "locations": [
+        "Section 4.1",
+        "Table 2",
+        "Appendix C"
+      ]
+    },
+    {
+      "id": "C-LOSS-ICL",
+      "family": "C-LOSS",
+      "status": "main",
+      "label": "Committor versus loss features, 72 in-context-learning states",
+      "artifacts": [
+        "core/loss_rows.csv",
+        "core/loss_falsification_results.json"
+      ],
+      "derivation": "loss_falsification",
+      "expected": {
+        "icl_n": 72,
+        "icl_q_auc": 0.9274553571428571,
+        "icl_loss_auc": 0.5111607142857143
+      },
+      "tolerance": {
+        "icl_q_auc": 1e-12,
+        "icl_loss_auc": 1e-12
+      },
+      "locations": [
+        "Section 4.1",
+        "Table 2",
+        "Appendix C"
+      ]
+    },
+    {
+      "id": "C-LOSS-POOLED",
+      "family": "C-LOSS",
+      "status": "main",
+      "label": "Committor versus loss features, pooled: paired AUC gap",
+      "artifacts": [
+        "core/loss_rows.csv",
+        "core/loss_falsification_results.json"
+      ],
+      "derivation": "loss_falsification",
+      "expected": {
+        "pooled_n": 104,
+        "pooled_q_auc": 0.967287784679089,
+        "pooled_loss_auc": 0.6906832298136646,
+        "pooled_gap": 0.2766753701214505,
+        "pooled_gap_ci_lo": 0.15961658621027874,
+        "pooled_gap_ci_hi": 0.4008423162368396,
+        "pooled_gap_excludes_zero": true,
+        "gap_matches_auc_difference_to_3dp": true
+      },
+      "tolerance": {
+        "pooled_q_auc": 1e-12,
+        "pooled_loss_auc": 1e-12,
+        "pooled_gap": 1e-12,
+        "pooled_gap_ci_lo": 1e-12,
+        "pooled_gap_ci_hi": 1e-12
+      },
+      "locations": [
+        "Section 4.1",
+        "Table 2",
+        "Appendix C"
+      ]
+    },
+    {
+      "id": "C-WHETHER-PARITY",
+      "family": "C-WHETHER",
+      "status": "main",
+      "label": "Sparse parity at fraction 0.07: no acquisition through 80,000 steps",
+      "artifacts": [
+        "core/hardening_metrics.json"
+      ],
+      "derivation": "whether_not_when",
+      "expected": {
+        "parity_frac007_never_grok": 8,
+        "parity_frac007_total": 8,
+        "parity_frac007_grok": 0,
+        "parity_horizon_steps": 80000,
+        "parity_fastest_grok_hard_regime": 2300,
+        "horizon_multiple_of_fastest_grok": 35,
+        "permanent_failures_total": 64,
+        "cohort_runs_total": 276,
+        "permanent_failures_all_parity": true,
+        "claims_mathematical_permanence": false
+      },
+      "tolerance": {},
+      "locations": [
+        "Appendix A.1"
+      ]
+    },
+    {
+      "id": "C-WHETHER-MODADD",
+      "family": "C-WHETHER",
+      "status": "appendix",
+      "label": "Modular arithmetic at fraction 0.20: delayed acquirers",
+      "artifacts": [
+        "core/hardening_metrics.json"
+      ],
+      "derivation": "whether_not_when",
+      "expected": {
+        "modadd_frac020_q_at_30000": 0.071429,
+        "modadd_frac020_q_at_80000": 0.893617,
+        "modadd_non_acquirers_are_mostly_delayed": true
+      },
+      "tolerance": {
+        "modadd_frac020_q_at_30000": 1e-12,
+        "modadd_frac020_q_at_80000": 1e-12
+      },
+      "locations": [
+        "Appendix A.1"
+      ]
+    },
+    {
+      "id": "C-WHETHER-STABLE",
+      "family": "C-WHETHER",
+      "status": "appendix",
+      "label": "Fate label stability, half versus full horizon",
+      "artifacts": [
+        "core/hardening_metrics.json"
+      ],
+      "derivation": "whether_not_when",
+      "expected": {
+        "fate_label_stability_half_vs_full": 0.902
+      },
+      "tolerance": {
+        "fate_label_stability_half_vs_full": 1e-12
+      },
+      "locations": [
+        "Appendix A.1"
+      ]
+    },
+    {
+      "id": "C-DYN-CELL",
+      "family": "C-DYN",
+      "status": "main",
+      "label": "Non-lumpability of coarse weight-space cells, 32 anchors",
+      "artifacts": [
+        "core/nonlumpability_rows.csv",
+        "core/x16_lumpability_certificate.json"
+      ],
+      "derivation": "nonlumpability",
+      "expected": {
+        "n_anchors": 32,
+        "n_grok": 19,
+        "non_lumpable_certified": true,
+        "mixed_cells": 2,
+        "mixed_cell_runs": 31
+      },
+      "tolerance": {},
+      "locations": [
+        "Section 4.1",
+        "Appendix B.5"
+      ]
+    },
+    {
+      "id": "C-DYN-SIBLING",
+      "family": "C-DYN",
+      "status": "appendix",
+      "label": "Non-lumpability after collapsing siblings to 16 initializations",
+      "artifacts": [
+        "core/x16_lumpability_certificate.json"
+      ],
+      "derivation": "nonlumpability",
+      "expected": {
+        "sibling_collapse_inits": 16,
+        "sibling_inits_with_any_grok": 14
+      },
+      "tolerance": {},
+      "locations": [
+        "Appendix B.5"
+      ]
+    },
+    {
+      "id": "C-POP-INCIDENCE",
+      "family": "C-POP",
+      "status": "main",
+      "label": "PolyPythias BLiMP: all 47 seeds acquire",
+      "artifacts": [
+        "released/polypythias_committor_stats.json"
+      ],
+      "derivation": "population_incidence",
+      "expected": {
+        "capability": "blimp",
+        "n_sizes": 5,
+        "total_seeds": 47,
+        "all_sizes_fully_acquire": true,
+        "is_checkpoint_branched": false,
+        "scope": "population_incidence"
+      },
+      "tolerance": {},
+      "locations": [
+        "Appendix F.2"
+      ]
+    },
+    {
+      "id": "C-SCALE-PYTHIA",
+      "family": "C-SCALE",
+      "status": "main",
+      "label": "Pythia onset versus size: power law and held-out onsets",
+      "artifacts": [
+        "released/onset_scaling_metrics.json"
+      ],
+      "derivation": "pythia_scaling",
+      "expected": {
+        "exponent_standard": 0.15243771191480876,
+        "r2_standard": 0.9611017781837358,
+        "heldout_sizes": [
+          6900000000,
+          12000000000
+        ],
+        "heldout_error_factors": [
+          1.0346895619484053,
+          1.0643337492835383
+        ],
+        "beats_null": true
+      },
+      "tolerance": {
+        "exponent_standard": 1e-09,
+        "r2_standard": 1e-09,
+        "heldout_error_factors": 1e-09
+      },
+      "locations": [
+        "Section 4.6",
+        "Figure 3",
+        "Appendix F.2"
+      ]
+    },
+    {
+      "id": "C-SCALE-DEDUP",
+      "family": "C-SCALE",
+      "status": "appendix",
+      "label": "Deduplicated Pythia ladder: onset law replication",
+      "artifacts": [
+        "released/onset_scaling_metrics.json"
+      ],
+      "derivation": "pythia_scaling",
+      "expected": {
+        "exponent_deduped": 0.16127114074132445,
+        "r2_deduped": 0.9585251239508854,
+        "dedup_heldout_error_factors": [
+          1.0796465997879585,
+          1.04005732774819
+        ],
+        "dedup_beats_null": true
+      },
+      "tolerance": {
+        "exponent_deduped": 1e-09,
+        "r2_deduped": 1e-09,
+        "dedup_heldout_error_factors": 1e-09
+      },
+      "locations": [
+        "Appendix F.2"
+      ]
+    },
+    {
+      "id": "C-SCALE-SEED",
+      "family": "C-SCALE",
+      "status": "appendix",
+      "label": "Seed scatter of onset versus model size",
+      "artifacts": [
+        "released/onset_scaling_metrics.json"
+      ],
+      "derivation": "pythia_scaling",
+      "expected": {
+        "seed_onset_cv_14m_percent": 20.06605221316081,
+        "seed_onset_cv_410m_percent": 5.458255987236604,
+        "seed_scatter_shrinks_with_scale": true
+      },
+      "tolerance": {
+        "seed_onset_cv_14m_percent": 1e-09,
+        "seed_onset_cv_410m_percent": 1e-09
+      },
+      "locations": [
+        "Appendix F.2"
+      ]
+    },
+    {
+      "id": "C-SCALE-DD",
+      "family": "C-SCALE",
+      "status": "appendix",
+      "label": "DataDecide arc_easy onset versus model size",
+      "artifacts": [
+        "released/datadecide_onset_results.json"
+      ],
+      "derivation": "datadecide_scaling",
+      "expected": {
+        "axis": "tokens",
+        "headline_task": "arc_easy",
+        "n_usable_sizes": 7,
+        "n_non_truncated_sizes": 6,
+        "truncated_labels": [
+          "750M"
+        ],
+        "spearman_size_onset": 1.0,
+        "heldout_sizes": [
+          1000000000
+        ],
+        "beats_null": true,
+        "exponent_differs_from_pythia": true
+      },
+      "tolerance": {
+        "spearman_size_onset": 1e-12
+      },
+      "locations": [
+        "Appendix F.2",
+        "Figure 5"
+      ]
+    },
+    {
+      "id": "C-65B-BREADTH",
+      "family": "C-65B",
+      "status": "main",
+      "label": "65B model family: onset overlay across benchmarks",
+      "artifacts": [
+        "released/k2_analysis.json",
+        "released/rescale_fits.json"
+      ],
+      "derivation": "released_breadth",
+      "expected": {
+        "k2_checkpoints_65b": 163,
+        "k2_checkpoints_v2": 248,
+        "k2_core_benchmarks": 7,
+        "k2_core_pooled_r2": 0.9014646755328448,
+        "is_checkpoint_branched": false,
+        "scope": "single_trajectory_onset"
+      },
+      "tolerance": {
+        "k2_core_pooled_r2": 1e-12
+      },
+      "locations": [
+        "Appendix F.2",
+        "Figure 5"
+      ]
+    },
+    {
+      "id": "C-65B-RESCALE",
+      "family": "C-65B",
+      "status": "appendix",
+      "label": "Leave-one-family-out rescaling versus self fit",
+      "artifacts": [
+        "released/rescale_fits.json"
+      ],
+      "derivation": "released_breadth",
+      "expected": {
+        "loso_families": [
+          "k2",
+          "olmo2",
+          "pythia"
+        ],
+        "loso_matches_self_fit": true,
+        "rescaling_transfer_is_vacuous": true
+      },
+      "tolerance": {},
+      "locations": [
+        "Not reported in the paper"
+      ]
+    },
+    {
+      "id": "C-MASTER-LOSO",
+      "family": "C-DYN",
+      "status": "appendix",
+      "label": "Five-system threshold collapse, leave-one-system-out R-squared",
+      "artifacts": [
+        "released/loso_metrics.json"
+      ],
+      "derivation": "master_curve",
+      "expected": {
+        "n_systems": 5,
+        "min_loso_r2": 0.858764,
+        "loso_equals_self_fit": true
+      },
+      "tolerance": {
+        "min_loso_r2": 1e-12
+      },
+      "locations": [
+        "Not reported in the paper"
+      ]
+    },
+    {
+      "id": "C-PICO-CURVE",
+      "family": "C-PICO",
+      "status": "main",
+      "label": "Pico-decoder-65M committor curve, steps 2000 to 4000",
+      "artifacts": [
+        "intervention/pico_branches.csv",
+        "intervention/pico_native_curve_summary.json"
+      ],
+      "derivation": "pico_intervention",
+      "expected": {
+        "natural_2000": [
+          0,
+          16
+        ],
+        "natural_3000": [
+          0,
+          16
+        ],
+        "natural_4000": [
+          16,
+          16
+        ],
+        "derivation_matches_recorded_curve": true
+      },
+      "tolerance": {},
+      "locations": [
+        "Section 4.6",
+        "Appendix F.3",
+        "Table 15"
+      ]
+    },
+    {
+      "id": "C-PICO-INT",
+      "family": "C-PICO",
+      "status": "main",
+      "label": "Pico data intervention at step 3000 versus matched control",
+      "artifacts": [
+        "intervention/pico_branches.csv"
+      ],
+      "derivation": "pico_intervention",
+      "expected": {
+        "steered_1p4": [
+          8,
+          8
+        ],
+        "control_1p4": [
+          0,
+          8
+        ],
+        "all_thresholds_pass": true,
+        "fisher_one_sided": 7.77000777000777e-05,
+        "fisher_one_sided_max": 7.77000777000777e-05,
+        "complete_separation_of_finals": true
+      },
+      "tolerance": {
+        "fisher_one_sided": 1e-15,
+        "fisher_one_sided_max": 1e-15
+      },
+      "locations": [
+        "Section 4.6",
+        "Appendix F.3"
+      ]
+    },
+    {
+      "id": "C-PICO-SCOPE",
+      "family": "C-PICO",
+      "status": "scope",
+      "label": "Pico natural step-3000 committor across capability bars",
+      "artifacts": [
+        "intervention/pico_branches.csv",
+        "intervention/pico_native_curve_summary.json"
+      ],
+      "derivation": "pico_intervention",
+      "expected": {
+        "natural_3000_zero_above_0p6": true,
+        "natural_3000_at_0p6": [
+          1,
+          16
+        ]
+      },
+      "tolerance": {},
+      "locations": [
+        "Appendix F.3"
+      ]
+    },
+    {
+      "id": "C-PICO-LOSSNULL",
+      "family": "C-PICO",
+      "status": "appendix",
+      "label": "Reduced-context Pico cohort: loss versus capability signal",
+      "artifacts": [
+        "intervention/pico_loss_null_n6.json"
+      ],
+      "derivation": "pico_loss_null",
+      "expected": {
+        "n": 6,
+        "n_acquirers": 3,
+        "loss_auc_min": 0.1111,
+        "loss_auc_max": 0.3333,
+        "capability_auc_min": 0.5556,
+        "capability_auc_max": 0.7778,
+        "loss_never_beats_chance": true,
+        "capability_beats_loss_everywhere": true
+      },
+      "tolerance": {
+        "loss_auc_min": 1e-12,
+        "loss_auc_max": 1e-12,
+        "capability_auc_min": 1e-12,
+        "capability_auc_max": 1e-12
+      },
+      "locations": [
+        "Not reported in the paper"
+      ]
+    },
+    {
+      "id": "C-PARITY-INT-EXIST",
+      "family": "C-PARITY-INT",
+      "status": "main",
+      "label": "Parity intervention from a zero-committor checkpoint",
+      "artifacts": [
+        "intervention/parity_branches.csv",
+        "intervention/parity_intervention.json"
+      ],
+      "derivation": "parity_intervention",
+      "expected": {
+        "steered": [
+          6,
+          8
+        ],
+        "control": [
+          0,
+          8
+        ],
+        "n_parents": 1,
+        "fisher_two_sided": 0.006993006993006993,
+        "deposited_value_is_two_sided": true,
+        "is_single_parent_existence_result": true
+      },
+      "tolerance": {
+        "fisher_two_sided": 1e-15
+      },
+      "locations": [
+        "Appendix D.4"
+      ]
+    },
+    {
+      "id": "C-COST-FRONTIER",
+      "family": "C-COST",
+      "status": "appendix",
+      "label": "Two children versus sixteen: committor agreement and cost",
+      "artifacts": [
+        "estimator/reduced_committor_results.json"
+      ],
+      "derivation": "estimator_cost",
+      "expected": {
+        "n_runs": 65,
+        "n_clusters": 26,
+        "n_dropped": 0,
+        "k2_cost_fraction": 0.125,
+        "k2_r2": 0.9982713685442264,
+        "k2_spearman": 0.9801157480998437,
+        "full_horizon_auc_is_direct_measurement": true
+      },
+      "tolerance": {
+        "k2_r2": 1e-12,
+        "k2_spearman": 1e-12
+      },
+      "locations": [
+        "Appendix E.3"
+      ]
+    },
+    {
+      "id": "C-COST-HORIZON",
+      "family": "C-COST",
+      "status": "appendix",
+      "label": "Forecast AUC at shortened branch horizons",
+      "artifacts": [
+        "estimator/reduced_committor_results.json"
+      ],
+      "derivation": "estimator_cost",
+      "expected": {
+        "horizon_fractions": [
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "horizon_auc": [
+          0.5263157894736842,
+          0.6578947368421053,
+          0.868421052631579,
+          1.0
+        ],
+        "horizon_truncation_degrades": true,
+        "shortened_horizon_fails": true
+      },
+      "tolerance": {
+        "horizon_auc": 1e-12,
+        "horizon_fractions": 1e-12
+      },
+      "locations": [
+        "Appendix E.1"
+      ]
+    },
+    {
+      "id": "C-REP-LLPS",
+      "family": "C-REP",
+      "status": "main",
+      "label": "Representation probe transfer to 143 held-out runs",
+      "artifacts": [
+        "representation/llps_results.json",
+        "representation/llps_run_features.csv"
+      ],
+      "derivation": "llps",
+      "expected": {
+        "n_runs": 143,
+        "n_clusters": 44,
+        "n_positive": 98,
+        "auc": 0.9256235827664399,
+        "auc_matches_deposited": true,
+        "ci_excludes_chance": true,
+        "single_checkpoint_is_not_the_signal": true
+      },
+      "tolerance": {
+        "auc": 1e-12
+      },
+      "locations": [
+        "Appendix B.5"
+      ]
+    },
+    {
+      "id": "C-REP-CONFOUND",
+      "family": "C-REP",
+      "status": "appendix",
+      "label": "Representation probe versus training-fraction baseline",
+      "artifacts": [
+        "representation/llps_results.json",
+        "representation/llps_run_features.csv"
+      ],
+      "derivation": "llps",
+      "expected": {
+        "train_frac_auc": 0.8284580498866213,
+        "residual_auc": 0.9285714285714286,
+        "incremental_auc": 0.1001133786848073,
+        "fixed_fraction_auc": 0.7758152173913043,
+        "fixed_fraction_n": 62,
+        "earliest_checkpoint_only_auc": 0.2233560090702948,
+        "contaminated_dropped": 24,
+        "censored_dropped": 161
+      },
+      "tolerance": {
+        "train_frac_auc": 1e-12,
+        "residual_auc": 1e-12,
+        "incremental_auc": 1e-12,
+        "fixed_fraction_auc": 1e-12,
+        "earliest_checkpoint_only_auc": 1e-12
+      },
+      "locations": [
+        "Appendix B.5"
+      ]
+    },
+    {
+      "id": "C-PRED-INTERMEDIATE",
+      "family": "C-PRED",
+      "status": "main",
+      "label": "Intermediate forecasts, 18 parents: AUC and Brier",
+      "artifacts": [
+        "core/forecast_rows.csv"
+      ],
+      "derivation": "intermediate_forecasts",
+      "expected": {
+        "n_intermediate": 18,
+        "positives": 10,
+        "auc": 0.975,
+        "brier": 0.12434895833333333,
+        "zero_forecasts": [
+          56,
+          2
+        ],
+        "one_forecasts": [
+          19,
+          19
+        ]
+      },
+      "tolerance": {
+        "auc": 1e-12,
+        "brier": 1e-12
+      },
+      "locations": [
+        "Section 4.1",
+        "Appendix B.2"
+      ]
+    },
+    {
+      "id": "C-CAL-FEWER-BRANCHES",
+      "family": "C-CAL",
+      "status": "appendix",
+      "label": "Ranking and calibration with forecasts from 8, 4 or 2 branches",
+      "artifacts": [
+        "core/forecast_rows.csv"
+      ],
+      "derivation": "reduced_budget",
+      "expected": {
+        "budgets": [
+          16,
+          8,
+          4,
+          2
+        ],
+        "spearman_with_16_branch_forecast": [
+          1.0,
+          0.9618913947042814,
+          0.9352179417560108,
+          0.9110171641540649
+        ],
+        "budget_scaled_calibration_rejected_fraction": [
+          0.0,
+          0.0066,
+          0.0082,
+          0.0078
+        ],
+        "max_rejected_fraction": 0.0082
+      },
+      "locations": [
+        "Appendix B.2"
+      ]
+    },
+    {
+      "id": "C-SCALE-SUBBILLION",
+      "family": "C-SCALE",
+      "status": "main",
+      "label": "Pythia onset fitted up to 1B predicts the four larger models",
+      "artifacts": [
+        "released/onset_scaling_metrics.json"
+      ],
+      "derivation": "subbillion_extrapolation",
+      "expected": {
+        "fit_sizes": [
+          70000000,
+          160000000,
+          410000000,
+          1000000000
+        ],
+        "heldout_sizes": [
+          1400000000,
+          2800000000,
+          6900000000,
+          12000000000
+        ],
+        "heldout_error_factors": [
+          1.1364157460114501,
+          1.0210282534696755,
+          1.008775892362029,
+          1.1168426460259495
+        ],
+        "null_error_factors": [
+          1.4355481387815483,
+          1.3622421691942785,
+          1.590342648617645,
+          1.9013800596258583
+        ],
+        "beats_null": true,
+        "dedup_heldout_error_factors": [
+          1.0298583205182066,
+          1.0629889673821769,
+          1.0528262588200492,
+          1.071072546717233
+        ]
+      },
+      "tolerance": {
+        "heldout_error_factors": 1e-09,
+        "null_error_factors": 1e-09,
+        "dedup_heldout_error_factors": 1e-09
+      },
+      "locations": [
+        "Section 4.6",
+        "Appendix F.2"
+      ]
+    },
+    {
+      "id": "C-PRED-S5-SECOND",
+      "family": "C-PRED",
+      "status": "appendix",
+      "label": "Second S5 cohort at training fraction 0.45, 16 states in 8 initializations",
+      "artifacts": [
+        "core/s5_second_cohort.csv",
+        "core/hardening_metrics.json"
+      ],
+      "derivation": "s5_second_cohort",
+      "expected": {
+        "n_states": 16,
+        "n_acquired": 2,
+        "branches": [
+          16
+        ],
+        "forecasts_match_record": true,
+        "auc": 1.0,
+        "state_level_p": 0.008333333333333333,
+        "n_initializations": 8,
+        "acquiring_initializations": [
+          "init_605"
+        ],
+        "initialization_level_p": 0.125,
+        "initializations_shared_with_fraction_050": [
+          "600",
+          "601",
+          "602",
+          "603",
+          "604",
+          "605",
+          "606",
+          "607"
+        ]
+      },
+      "locations": [
+        "Appendix B"
+      ]
+    },
+    {
+      "id": "C-POP-DATADECIDE-SPLIT",
+      "family": "C-POP",
+      "status": "appendix",
+      "label": "DataDecide: released runs with the same recipe split on acquisition in 11 percent of task cells",
+      "artifacts": [
+        "released/datadecide_run_triples.csv"
+      ],
+      "derivation": "datadecide_split",
+      "expected": {
+        "run_triples": 350,
+        "recipes": 25,
+        "sizes": 14,
+        "task_cells": 3500,
+        "split_cells": 397,
+        "split_fraction": 0.11342857142857142,
+        "split_fraction_ci95": [
+          0.10514285714285715,
+          0.12171428571428572
+        ],
+        "triples_with_any_split": 265,
+        "any_split_fraction": 0.7571428571428571,
+        "any_split_fraction_ci95": [
+          0.7171428571428572,
+          0.7942857142857143
+        ],
+        "peak_split_size": "10M",
+        "peak_split_fraction": 0.208,
+        "split_fraction_1b": 0.032,
+        "acquisition_prevalence_1b": 0.9826666666666667
+      },
+      "tolerance": {
+        "split_fraction_ci95": 1e-09,
+        "any_split_fraction_ci95": 1e-09
+      },
+      "locations": [
+        "Appendix F.2"
+      ]
+    }
+  ]
+}
